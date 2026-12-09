@@ -1,0 +1,547 @@
+[LCP214:art.342] Art. 342. A transição para o IBS atenderá aos critérios estabelecidos nesta Seção e nos seguintes dispositivos:
+[LCP214:art.342:inc.I] I - art. 501 desta Lei Complementar, no que diz respeito à redução das alíquotas do imposto previsto no art. 155, II, da Constituição Federal , e à redução dos benefícios fiscais relacionados a este imposto entre 2029 e 2032;
+[LCP214:art.342:inc.II] II - art. 508 desta Lei Complementar, no que diz respeito à redução das alíquotas do imposto previsto no art. 156, III, da Constituição Federal , e à redução dos benefícios fiscais relacionados a este imposto entre 2029 e 2032;
+[LCP214:art.342:inc.III] III - arts. 361 a 365 desta Lei Complementar, no que diz respeito à fixação das alíquotas de referência do IBS de 2029 a 2033; e
+[LCP214:art.342:inc.IV] IV - arts. 366 e 369 desta Lei Complementar, no que diz respeito à fixação das alíquotas de referência do IBS em 2034 e 2035.
+[LCP214:art.343] Art. 343. Em relação aos fatos geradores ocorridos de 1º de janeiro a 31 de dezembro de 2026, o IBS será cobrado mediante aplicação da alíquota estadual de 0,1% (um décimo por cento).
+[LCP214:art.343:par.unico] Parágrafo único. Durante o período indicado no caput deste artigo a arrecadação do IBS não observará as vinculações, repartições e destinações previstas na Constituição Federal , devendo ser aplicada, integral e sucessivamente, para:
+[LCP214:art.343:par.unico:inc.I] I - o financiamento do Comitê Gestor do IBS, nos termos do art. 156-B, § 2º, III, da Constituição Federal ; e
+[LCP214:art.343:par.unico:inc.II] II - compor o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscais do ICMS.
+[LCP214:art.344] Art. 344. Em relação aos fatos geradores ocorridos de 1º de janeiro de 2027 a 31 de dezembro de 2028, o IBS será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento) e à alíquota municipal de 0,05% (cinco centésimos por cento).
+[LCP214:art.344:par.unico] Parágrafo único. As alíquotas previstas no caput :
+[LCP214:art.344:par.unico:inc.I] I - serão aplicadas com a respectiva redução no caso das operações sujeitas a alíquota reduzida, no âmbito de regimes diferenciados de tributação;
+[LCP214:art.344:par.unico:inc.II] II - serão aplicadas em relação aos regimes específicos de que trata esta Lei Complementar, observadas as respectivas bases de cálculo, exceto em relação aos combustíveis sujeitos ao regime específico de que tratam os arts. 172 a 180 desta Lei Complementar; e
+[LCP214:art.344:par.unico:inc.III] III - em relação aos combustíveis sujeitos ao regime específico de que tratam os arts. 172 a 180 desta Lei Complementar, as alíquotas de que trata o caput deste artigo serão aplicadas sobre o valor da operação no momento da incidência da CBS.
+[LCP214:art.344:par.unico:inc.IV] IV - serão consideradas como alíquotas de referência do IBS para fins do disposto no § 2º do art. 189, no § 8º do art. 485, no § 13 do art. 486 e no § 12 do art. 487. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.345] Art. 345. A transição para a CBS atenderá aos critérios estabelecidos nesta Seção e nos seguintes dispositivos:
+[LCP214:art.345:inc.I] I - arts. 353 a 359 desta Lei Complementar, no que diz respeito à fixação da alíquota de referência da CBS de 2027 a 2033, observado o disposto no art. 368 para o período de 2030 a 2033; e
+[LCP214:art.345:inc.II] II - arts. 366 e 369 desta Lei Complementar, no que diz respeito à fixação da alíquota de referência da CBS em 2034 e 2035.
+[LCP214:art.346] Art. 346. Em relação aos fatos geradores ocorridos de 1º de janeiro a 31 de dezembro de 2026, a CBS será cobrada mediante aplicação da alíquota de 0,9% (nove décimos por cento).
+[LCP214:art.347] Art. 347. Em relação aos fatos geradores ocorridos de 1º de janeiro de 2027 a 31 de dezembro de 2028, a alíquota da CBS será aquela fixada nos termos do inciso I do caput e dos §§ 2º e 3º, todos do art. 14, reduzida em 0,1 (um décimo) ponto percentual, exceto em relação aos combustíveis sujeitos ao regime específico de que tratam os arts. 172 a 180 desta Lei Complementar.
+[LCP214:art.347:par.1] § 1º A redução da alíquota prevista no caput será:
+[LCP214:art.347:par.1:inc.I] I - proporcional à respectiva redução no caso das operações sujeitas a alíquota reduzida, no âmbito de regimes diferenciados de tributação;
+[LCP214:art.347:par.1:inc.II] II - aplicada em relação aos regimes específicos de que trata essa Lei Complementar, observadas as respectivas bases de cálculo.
+[LCP214:art.347:par.2] § 2º Durante o período de que trata o caput deste artigo, o montante de IBS recolhido nos termos do inciso III do parágrafo único do art. 344 poderá ser deduzido do montante da CBS a recolher pelos contribuintes sujeitos ao regime específico de combustíveis de que tratam os arts. 172 a 180 desta Lei Complementar.
+[LCP214:art.348] Art. 348. Em relação aos fatos geradores ocorridos de 1º de janeiro a 31 de dezembro de 2026:
+[LCP214:art.348:inc.I] I - o montante recolhido do IBS e da CBS será compensado com o valor devido, no mesmo período de apuração, das contribuições previstas no art. 195, inciso I, alínea “b” , e inciso IV , e da contribuição para o PIS a que se refere o art. 239, ambos da Constituição Federal ;
+[LCP214:art.348:inc.II] II - caso o contribuinte não possua débitos suficientes para efetuar a compensação de que trata o inciso I, o valor recolhido poderá ser:
+[LCP214:art.348:inc.II:al.a] a) compensado com qualquer outro tributo federal, nos termos da legislação; ou
+[LCP214:art.348:inc.II:al.b] b) ressarcido em até 60 (sessenta) dias, mediante requerimento;
+[LCP214:art.348:inc.III] III - as alíquotas do IBS e da CBS previstas nos arts. 343 e 346 desta Lei Complementar:
+[LCP214:art.348:inc.III:al.a] a) serão aplicadas com a respectiva redução no caso das operações sujeitas a alíquota reduzida, no âmbito de regimes diferenciados de tributação;
+[LCP214:art.348:inc.III:al.b] b) serão aplicadas em relação aos regimes específicos de que trata esta Lei Complementar, observadas as respectivas bases de cálculo, exceto em relação aos combustíveis e biocombustíveis de que tratam os arts. 172 a 180;
+[LCP214:art.348:inc.III:al.c] c) não serão aplicadas em relação às operações dos contribuintes optantes pelo Simples Nacional.
+[LCP214:art.348:par.1] § 1º Fica dispensado o recolhimento do IBS e da CBS relativo aos fatos geradores ocorridos no período indicado no caput em relação aos sujeitos passivos que cumprirem as obrigações acessórias previstas na legislação.
+[LCP214:art.348:par.2] § 2º O sujeito passivo dispensado do recolhimento na forma do § 1º permanece obrigado ao pagamento integral das Contribuições previstas no art. 195, inciso I, alínea “b”, e inciso IV , e da contribuição para o Programa de Integração Social a que se refere o art. 239, ambos da Constituição Federal .
+[LCP214:art.348:par.3] § 3º Durante o período a que se refere o caput deste artigo, caso seja lavrado auto de infração por descumprimento das obrigações acessórias relativas ao IBS e à CBS previstas no art. 341-G desta Lei Complementar, o sujeito passivo será intimado para, no prazo de 60 (sessenta) dias contado da intimação, suprir a omissão apontada pela fiscalização. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.348:par.4] § 4º O atendimento à intimação a que se refere o § 3º deste artigo importa extinção da penalidade imposta ao sujeito passivo. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.349] Art. 349. Observadas a forma de cálculo e os limites previstos nesta Seção, resolução do Senado Federal fixará:
+[LCP214:art.349:inc.I] I - para os anos de 2027 a 2033, a alíquota de referência da CBS;
+[LCP214:art.349:inc.II] II - para os anos de 2029 a 2033:
+[LCP214:art.349:inc.II:al.a] a) a alíquota de referência do IBS para os Estados;
+[LCP214:art.349:inc.II:al.b] b) a alíquota de referência do IBS para os Municípios;
+[LCP214:art.349:inc.II:al.c] c) a alíquota de referência do IBS para o Distrito Federal, que corresponderá à soma das alíquotas de referência previstas nas alíneas “a” e “b” deste inciso;
+[LCP214:art.349:inc.III] III - para os anos de 2027 a 2033, o redutor a ser aplicado sobre as alíquotas da CBS e do IBS nas operações contratadas pela administração pública direta, por autarquias e por fundações públicas, inclusive suas importações.
+[LCP214:art.349:par.1] § 1º As alíquotas de referência e o redutor de que trata o inciso III do caput serão fixados no ano anterior ao de sua vigência, com base em cálculos realizados pelo Tribunal de Contas da União, observado o seguinte:
+[LCP214:art.349:par.1:inc.I] I - o Tribunal de Contas da União enviará ao Senado Federal os cálculos a que se refere este parágrafo até o dia 15 de setembro do ano anterior ao de vigência das alíquotas de referência e do redutor;
+[LCP214:art.349:par.1:inc.II] II - o Senado Federal fixará as alíquotas de referência e o redutor até o dia 31 de outubro do ano anterior ao de sua vigência, não se aplicando o disposto no art. 150, inciso III, alínea “c”, da Constituição Federal.
+[LCP214:art.349:par.2] § 2º Caso o prazo previsto no inciso II do § 1º ultrapasse a data de 22 de dezembro do ano anterior ao de sua vigência, enquanto não ocorrer a fixação das alíquotas pelo Senado Federal ou sua vigência serão utilizadas as alíquotas de referência calculadas pelo Tribunal de Contas da União, observadas as seguintes condições:
+[LCP214:art.349:par.2:inc.I] I - as alíquotas fixadas pelo Senado Federal vigerão a partir do início do segundo mês subsequente àquele em que ocorrer sua fixação;
+[LCP214:art.349:par.2:inc.II] II - deverá ser observado o disposto no art. 150, inciso III, alínea “b”, da Constituição Federal .
+[LCP214:art.349:par.3] § 3º Os cálculos atribuídos ao Tribunal de Contas da União nos termos do § 1º serão realizados com base em propostas encaminhadas:
+[LCP214:art.349:par.3:inc.I] I - pelo Poder Executivo da União, para os cálculos relativos à alíquota de referência da CBS;
+[LCP214:art.349:par.3:inc.II] II - pelo Comitê Gestor do IBS, para os cálculos relativos às alíquotas de referência do IBS;
+[LCP214:art.349:par.3:inc.III] III - em ato conjunto do Poder Executivo da União e do Comitê Gestor do IBS, para o redutor de que trata o inciso III do caput .
+[LCP214:art.349:par.4] § 4º O Poder Executivo da União e o Comitê Gestor do IBS atuarão em conjunto para harmonizar a metodologia dos cálculos a que se referem os incisos do § 3º.
+[LCP214:art.349:par.5] § 5º As propostas de que tratam os incisos do § 3º:
+[LCP214:art.349:par.5:inc.I] I - serão elaboradas com base na metodologia homologada nos termos do § 7º;
+[LCP214:art.349:par.5:inc.II] II - deverão ser enviadas ao Tribunal de Contas da União até o dia 31 de julho do ano anterior ao da vigência das alíquotas de referência e do redutor;
+[LCP214:art.349:par.5:inc.III] III - serão acompanhadas dos dados e informações necessários ao cálculo das alíquotas de referência e do redutor, que deverão ser complementados em tempo hábil, caso assim solicitado pelo Tribunal de Contas da União.
+[LCP214:art.349:par.6] § 6º Caso as propostas de que tratam os incisos do § 3º não sejam encaminhadas no prazo previsto no inciso II do § 5º, o Tribunal de Contas da União realizará os cálculos necessários à fixação das alíquotas de referência e do redutor de que trata o inciso III do caput com base nas informações a que tiver acesso.
+[LCP214:art.349:par.7] § 7º A metodologia de cálculo de que trata o inciso I do § 5º:
+[LCP214:art.349:par.7:inc.I] I - será elaborada pelo Comitê Gestor do IBS e pelo Poder Executivo da União, no âmbito das respectivas competências, com base nos critérios constantes dos arts. 350 a 369 desta Lei Complementar; e
+[LCP214:art.349:par.7:inc.II] II - será homologada pelo Tribunal de Contas da União.
+[LCP214:art.349:par.8] § 8º Na definição da metodologia de que trata o § 7º, o Poder Executivo da União e o Comitê Gestor do IBS poderão propor ajustes nos critérios constantes dos arts. 350 a 369 desta Lei Complementar, desde que estes sejam justificados.
+[LCP214:art.349:par.9] § 9º No processo de homologação da metodologia de que trata o § 7º:
+[LCP214:art.349:par.9:inc.I] I - o Comitê Gestor do IBS e o Poder Executivo da União deverão encaminhar ao Tribunal de Contas da União a proposta de metodologia a ser adotada até o final do mês de junho do segundo ano anterior àquele de vigência da alíquota de referência calculada com base na metodologia a ser homologada;
+[LCP214:art.349:par.9:inc.II] II - o Tribunal de Contas da União deverá homologar a metodologia no prazo de 180 (cento e oitenta) dias;
+[LCP214:art.349:par.9:inc.III] III - o Tribunal de Contas da União poderá solicitar ajustes na metodologia ao Comitê Gestor do IBS e ao Poder Executivo da União, que deverão, no prazo de 30 (trinta) dias:
+[LCP214:art.349:par.9:inc.III:al.a] a) implementar os ajustes; ou
+[LCP214:art.349:par.9:inc.III:al.b] b) apresentar ao Tribunal de Contas da União alternativa aos ajustes propostos.
+[LCP214:art.349:par.10] § 10. O Tribunal de Contas da União, e, no âmbito das respectivas competências, o Comitê Gestor do IBS e o Poder Executivo da União, poderão, de comum acordo, implementar ajustes posteriores na metodologia homologada nos termos do § 9º.
+[LCP214:art.349:par.11] § 11. Os entes federativos e o Comitê Gestor do IBS fornecerão ao Tribunal de Contas da União as informações necessárias para a elaboração dos cálculos a que se refere este artigo.
+[LCP214:art.349:par.12] § 12. O Poder Executivo da União e o Comitê Gestor do IBS fornecerão ao Tribunal de Contas da União todos os subsídios necessários à homologação da metodologia e à elaboração dos cálculos a que se refere este artigo, mediante compartilhamento de dados e informações.
+[LCP214:art.349:par.13] § 13. O compartilhamento de dados e informações de que trata este artigo observará o disposto no art. 198 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional.
+[LCP214:art.349:par.14] § 14. Na fixação da alíquota de referência da CBS e das alíquotas de referência estadual, distrital e municipal do IBS, os valores calculados nos termos desta Seção deverão ser arredondados para o décimo de ponto percentual superior ou inferior que seja mais próximo.
+[LCP214:art.350] Art. 350. Na elaboração dos cálculos para a fixação das alíquotas de referência entende-se por:
+[LCP214:art.350:inc.I] I - receita de referência da União, a soma da receita, antes da compensação de que tratam os incisos I e II do caput do art. 348 desta Lei Complementar:
+[LCP214:art.350:inc.I:al.a] a) das contribuições previstas no art. 195, inciso I, alínea “b”, e inciso IV e da contribuição para o PIS, de que trata o art. 239, todos da Constituição Federal;
+[LCP214:art.350:inc.I:al.b] b) do imposto previsto no art. 153, inciso IV, da Constituição Federal ; e
+[LCP214:art.350:inc.I:al.c] c) do imposto previsto no art. 153, inciso V, da Constituição Federal , sobre operações de seguros;
+[LCP214:art.350:inc.II] II - receita de referência dos Estados, a soma da receita dos Estados e do Distrito Federal:
+[LCP214:art.350:inc.II:al.a] a) com o imposto previsto no art. 155, inciso II, da Constituição Federal;
+[LCP214:art.350:inc.II:al.b] b) com as contribuições destinadas ao financiamento de fundos estaduais em funcionamento em 30 de abril de 2023 e estabelecidas como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado relativos ao imposto de que trata o art. 155, inciso II, da Constituição Federal ;
+[LCP214:art.350:inc.III] III - receita de referência dos Municípios, a soma da receita dos Municípios e do Distrito Federal com o imposto previsto no art. 156, inciso III, da Constituição Federal.
+[LCP214:art.350:par.1] § 1º Para fins do disposto neste artigo, a receita dos tributos referidos no caput será apurada de modo a incluir:
+[LCP214:art.350:par.1:inc.I] I - a receita obtida na forma da Lei Complementar nº 123, de 14 de dezembro de 2006 ;
+[LCP214:art.350:par.1:inc.II] II - a receita obtida na forma do art. 82 do Ato das Disposições Constitucionais Transitórias ; e
+[LCP214:art.350:par.1:inc.III] III - o montante total da arrecadação, incluindo os juros e multas, oriunda de valores inscritos ou não em dívida ativa.
+[LCP214:art.350:par.2] § 2º A receita das contribuições de que trata a alínea “b” do inciso II do caput :
+[LCP214:art.350:par.2:inc.I] I - não inclui a receita das contribuições sobre produtos primários e semielaborados substituídas por contribuições semelhantes, nos termos do art. 136 do Ato das Disposições Constitucionais Transitórias;
+[LCP214:art.350:par.2:inc.II] II - corresponderá, a cada período, ao valor médio das contribuições efetivamente arrecadadas de 2021 a 2023, corrigidas pela variação da receita do imposto de que trata o art. 155, inciso II, da Constituição Federal , do respectivo Estado ou Distrito Federal;
+[LCP214:art.350:par.2:inc.III] III - será calculada segundo metodologia a ser desenvolvida pelo Comitê Gestor do IBS e homologada pelo Tribunal de Contas da União.
+[LCP214:art.350:par.3] § 3º Para fins do disposto no inciso III do § 2º:
+[LCP214:art.350:par.3:inc.II] II - serão observados os procedimentos previstos nos §§ 9º e 10 do art. 349.
+[LCP214:art.351] Art. 351. Observada a disponibilidade de informações, os cálculos para a fixação da alíquota de referência considerarão a receita de IBS e de CBS discriminada entre:
+[LCP214:art.351:inc.I] I - a receita das operações e das importações sujeitas às normas gerais de incidências previstas no Título I deste Livro, discriminando:
+[LCP214:art.351:inc.I:al.a] a) operações e importações sujeitas à alíquota padrão;
+[LCP214:art.351:inc.I:al.b] b) operações e importações sujeitas à alíquota reduzida em 60% (sessenta por cento) da alíquota padrão;
+[LCP214:art.351:inc.I:al.c] c) operações e importações sujeitas à alíquota reduzida em 30% (trinta por cento) da alíquota padrão;
+[LCP214:art.351:inc.II] II - a receita das operações e das importações tributadas com base em cada um dos regimes específicos de tributação;
+[LCP214:art.351:inc.III] III - a receita das operações tributadas pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional, de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006 , se necessário discriminadas para cada uma das faixas das tabelas constantes dos anexos da referida Lei Complementar;
+[LCP214:art.351:inc.IV] IV - a receita auferida por cada esfera federativa nas aquisições de bens e serviços em que a receita é integralmente destinada ao ente federativo adquirente, nos termos do art. 473 desta Lei Complementar, discriminada para cada modalidade de operação e importação de que tratam os incisos I a III do caput deste artigo;
+[LCP214:art.351:inc.V] V - o valor da redução da receita em decorrência:
+[LCP214:art.351:inc.V:al.a] a) da concessão de créditos presumidos, discriminada para cada modalidade de crédito presumido prevista nesta Lei Complementar;
+[LCP214:art.351:inc.V:al.b] b) da devolução geral de IBS e da CBS a pessoas físicas, a que se refere o art. 118 desta Lei Complementar discriminada para cada modalidade de devolução;
+[LCP214:art.351:inc.VI] VI - outros fatores que elevem ou reduzam a receita de IBS e de CBS não considerados nos incisos anteriores, discriminados por categoria.
+[LCP214:art.351:par.1] § 1º As receitas de que tratam os incisos I a III do caput deste artigo :
+[LCP214:art.351:par.1:inc.I] I - não considerarão as operações contratadas pela administração pública direta, por autarquias e por fundações públicas, inclusive suas importações, e sujeitas ao regime de que trata o art. 473 desta Lei Complementar;
+[LCP214:art.351:par.1:inc.II] II - corresponderão ao valor do IBS e da CBS incidentes nas operações que não geram direito a crédito para os adquirentes.
+[LCP214:art.351:par.2] § 2º Para fins da fixação da alíquota de referência, o valor da receita de IBS e de CBS de que trata o caput :
+[LCP214:art.351:par.2:inc.I] I - será apurado de modo a incluir:
+[LCP214:art.351:par.2:inc.I:al.a] a) a receita obtida na forma da Lei Complementar nº 123, de 14 de dezembro de 2006 ;
+[LCP214:art.351:par.2:inc.I:al.b] b) a receita obtida na forma do art. 82 do Ato das Disposições Constitucionais Transitórias ; e
+[LCP214:art.351:par.2:inc.I:al.c] c) o montante total da arrecadação, incluindo os juros e multas, oriunda de valores inscritos ou não em dívida ativa;
+[LCP214:art.351:par.2:inc.II] II - não incluirá os valores de IBS retidos para posterior compensação ou ressarcimento.
+[LCP214:art.351:par.3] § 3º Os cálculos por categoria de receita ou de redução de receita de que tratam os incisos do caput poderão ser realizados com base nos valores constantes dos documentos fiscais, e ajustados posteriormente para que seu valor total corresponda ao apurado na forma do § 2º.
+[LCP214:art.352] Art. 352. O cálculo da alíquota de referência da CBS para cada ano de vigência de 2027 a 2033 será realizado, nos termos dos arts. 353 a 359 desta Lei Complementar, com base:
+[LCP214:art.352:inc.I] I - na receita de referência da União em anos-base anteriores;
+[LCP214:art.352:inc.II] II - em uma estimativa de qual seria a receita de CBS caso fosse aplicada, em cada um dos anos-base, a alíquota de referência, as alíquotas dos regimes específicos e a legislação da CBS no ano de vigência; e
+[LCP214:art.352:inc.III] III - em estimativas de qual seria a receita do Imposto Seletivo e do IPI, caso fossem aplicadas, em cada um dos anos-base, as alíquotas e a legislação desses impostos no ano de vigência.
+[LCP214:art.352:par.1] § 1º A estimativa da receita de CBS de que trata o inciso II do caput será calculada, em valores do ano-base, para cada categoria de receita ou de redução de receita de que tratam os incisos do caput do art. 351 desta Lei Complementar, através da aplicação da alíquota de referência e das demais alíquotas previstas na legislação da CBS para o ano de vigência, sobre uma estimativa da base de cálculo no ano-base.
+[LCP214:art.352:par.2] § 2º As estimativas da receita dos impostos que trata o inciso III do caput serão calculadas, em valores do ano-base, através da aplicação das alíquotas previstas na legislação desses impostos para o ano de vigência, sobre uma estimativa da base de cálculo no ano-base.
+[LCP214:art.352:par.3] § 3º Observados os critérios específicos previstos nos arts. 353 a 359 desta Lei Complementar, a estimativa da base de cálculo de cada categoria de que tratam os §§ 1º e 2º deste artigo poderá tomar por referência, entre outros:
+[LCP214:art.352:par.3:inc.I] I - dados obtidos no processo de arrecadação de tributos sobre bens e serviços no ano-base;
+[LCP214:art.352:par.3:inc.II] II - dados públicos relativos a agregados macroeconômicos no ano-base e, em caso de indisponibilidade de dados específicos, dados relativos a agregados macroeconômicos de anos anteriores, corrigidos a valores do ano-base pela variação do valor de agregados macroeconômicos ou de indicadores de preços e quantidades adequados;
+[LCP214:art.352:par.3:inc.III] III - a base de cálculo de cada categoria de receita da CBS em anos posteriores ao ano-base, apurada a partir de documentos fiscais e da escrituração da CBS, corrigida a valores do ano-base pela variação do valor de agregados macroeconômicos ou de indicadores de preços e quantidades adequados a cada categoria de receita; ou
+[LCP214:art.352:par.3:inc.IV] IV - a base de cálculo dos impostos a que se refere o inciso III do caput em anos posteriores ao ano-base, apurada a partir de documentos fiscais e da escrituração desses impostos, corrigida a valores do ano-base pela variação do valor de agregados macroeconômicos ou de indicadores de preços e quantidades específicos.
+[LCP214:art.352:par.4] § 4º No caso de alíquotas específicas ( ad rem ) ou de valores fixados em moeda corrente na legislação, os valores previstos na legislação para o ano de vigência serão corrigidos para valores do ano-base de modo a contemplar a variação de preços entre os dois períodos.
+[LCP214:art.353] Art. 353. A alíquota de referência da CBS para 2027 será fixada com base na estimativa, para cada um dos anos-base de 2024 e 2025:
+[LCP214:art.353:inc.I] I - da receita da CBS no ano-base, calculada nos termos do inciso II do caput do art. 352 desta Lei Complementar com base na alíquota de referência, nas alíquotas dos regimes específicos e na legislação da CBS de 2027;
+[LCP214:art.353:inc.II] II - da receita do Imposto Seletivo no ano-base, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2027; e
+[LCP214:art.353:inc.III] III - da receita do IPI no ano-base, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2027.
+[LCP214:art.353:par.1] § 1º A alíquota de referência da CBS para 2027 será fixada de forma a que haja equivalência entre:
+[LCP214:art.353:par.1:inc.I] I - a média da razão entre a soma dos valores de que tratam os incisos do caput e o Produto Interno Bruto (PIB) nos anos-base referidos no caput ; e
+[LCP214:art.353:par.1:inc.II] II - a média da razão entre a receita de referência da União e o PIB nos anos de 2012 a 2021.
+[LCP214:art.353:par.2] § 2º Para fins do disposto no inciso III do § 3º do art. 352 desta Lei Complementar, no ano de 2026, os prazos referidos nos incisos I e II do § 1º e no inciso II do § 5º, ambos do art. 349, serão prorrogados em 45 (quarenta e cinco) dias.
+[LCP214:art.354] Art. 354. A alíquota de referência da CBS para 2028 será fixada com base na estimativa, para cada um dos anos-base de 2025 e 2026:
+[LCP214:art.354:inc.I] I - da receita da CBS no ano-base, calculada nos termos do inciso II do caput do art. 352 desta Lei Complementar com base na alíquota de referência, nas alíquotas dos regimes específicos e na legislação da CBS de 2028;
+[LCP214:art.354:inc.II] II - da receita do Imposto Seletivo no ano-base, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2028; e
+[LCP214:art.354:inc.III] III - da receita do IPI no ano-base, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2028.
+[LCP214:art.354:par.unico] Parágrafo único. A alíquota de referência da CBS para 2028 será fixada de forma a que haja equivalência entre:
+[LCP214:art.354:par.unico:inc.I] I - a média da razão entre a soma dos valores de que tratam os incisos do caput e o PIB nos anos-base referidos no caput ; e
+[LCP214:art.354:par.unico:inc.II] II - a média da razão entre a receita de referência da União e ao PIB nos anos de 2012 a 2021.
+[LCP214:art.355] Art. 355. A alíquota de referência da CBS para 2029 será fixada com base na estimativa:
+[LCP214:art.355:inc.I] I - da receita da CBS em 2027, calculada nos termos do inciso II do caput do art. 352 desta Lei Complementar com base na alíquota de referência, nas alíquotas dos regimes específicos e na legislação da CBS de 2029;
+[LCP214:art.355:inc.II] II - da receita do Imposto Seletivo em 2027, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2029; e
+[LCP214:art.355:inc.III] III - da receita do IPI em 2027, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2029.
+[LCP214:art.355:par.unico] Parágrafo único. A alíquota de referência da CBS para 2029 será fixada de forma a que haja equivalência entre:
+[LCP214:art.355:par.unico:inc.I] I - a razão entre a soma dos valores de que tratam os incisos do caput e o PIB em 2027; e
+[LCP214:art.355:par.unico:inc.II] II - a média da razão entre a receita de referência da União e o PIB nos anos de 2012 a 2021.
+[LCP214:art.356] Art. 356. A alíquota de referência da CBS para 2030 será fixada com base na estimativa, para cada um dos anos-base de 2027 e 2028:
+[LCP214:art.356:inc.I] I - da receita da CBS no ano-base, calculada nos termos do inciso II do caput do art. 352 desta Lei Complementar com base na alíquota de referência, nas alíquotas dos regimes específicos e na legislação da CBS de 2030;
+[LCP214:art.356:inc.II] II - da receita do Imposto Seletivo no ano-base, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2030; e
+[LCP214:art.356:inc.III] III - da receita do IPI no ano-base, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2030.
+[LCP214:art.356:par.unico] Parágrafo único. A alíquota de referência da CBS para 2030 será fixada de forma a que haja equivalência entre:
+[LCP214:art.356:par.unico:inc.I] I - a média da razão entre a soma dos valores de que tratam os incisos do caput e o PIB nos anos-base referidos no caput ; e
+[LCP214:art.356:par.unico:inc.II] II - a média da razão entre a receita de referência da União e o PIB nos anos de 2012 a 2021.
+[LCP214:art.357] Art. 357. A alíquota de referência da CBS para 2031 será fixada com base na estimativa, para cada um dos anos-base de 2028 e 2029:
+[LCP214:art.357:inc.I] I - da receita da CBS no ano-base, calculada nos termos do inciso II do caput do art. 352 desta Lei Complementar com base na alíquota de referência, nas alíquotas dos regimes específicos e na legislação da CBS de 2031;
+[LCP214:art.357:inc.II] II - da receita do Imposto Seletivo no ano-base, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2031; e
+[LCP214:art.357:inc.III] III - da receita do IPI no ano-base, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2031.
+[LCP214:art.357:par.unico] Parágrafo único. A alíquota de referência da CBS para 2031 será fixada de forma a que haja equivalência entre:
+[LCP214:art.357:par.unico:inc.I] I - a média da razão entre a soma dos valores de que tratam os incisos do caput e o PIB nos anos-base referidos no caput ; e
+[LCP214:art.357:par.unico:inc.II] II - a média da razão entre a receita de referência da União e o PIB nos anos de 2012 a 2021.
+[LCP214:art.358] Art. 358. A alíquota de referência da CBS para 2032 será fixada com base na estimativa, para cada um dos anos-base de 2029 e 2030:
+[LCP214:art.358:inc.I] I - da receita da CBS no ano-base, calculada nos termos do inciso II do caput do art. 352 desta Lei Complementar com base na alíquota de referência, nas alíquotas dos regimes específicos e na legislação da CBS de 2032;
+[LCP214:art.358:inc.II] II - da receita do Imposto Seletivo no ano-base, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2032; e
+[LCP214:art.358:inc.III] III - da receita do IPI no ano-base, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2032.
+[LCP214:art.358:par.unico] Parágrafo único. A alíquota de referência da CBS para 2032 será fixada de forma a que haja equivalência entre:
+[LCP214:art.358:par.unico:inc.I] I - a média da razão entre a soma dos valores de que tratam os incisos do caput e o PIB nos anos-base referidos no caput ; e
+[LCP214:art.358:par.unico:inc.II] II - a média da razão entre a receita de referência da União e o PIB nos anos de 2012 a 2021.
+[LCP214:art.359] Art. 359. A alíquota de referência da CBS para 2033 será fixada com base na estimativa, para cada um dos anos-base de 2030 a 2031:
+[LCP214:art.359:inc.I] I - da receita da CBS no ano-base, calculada nos termos do inciso II do caput do art. 352 desta Lei Complementar com base na alíquota de referência, nas alíquotas dos regimes específicos e na legislação da CBS de 2033;
+[LCP214:art.359:inc.II] II - da receita do Imposto Seletivo no ano-base, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2033; e
+[LCP214:art.359:inc.III] III - da receita do IPI no ano-base, calculada nos termos do inciso III do caput do art. 352 desta Lei Complementar com base nas alíquotas de 2033.
+[LCP214:art.359:par.unico] Parágrafo único. A alíquota de referência da CBS para 2033 será fixada de forma a que haja equivalência entre:
+[LCP214:art.359:par.unico:inc.I] I - a média da razão entre a soma dos valores de que tratam os incisos do caput e o PIB nos anos-base referidos no caput ; e
+[LCP214:art.359:par.unico:inc.II] II - a média da razão entre a receita de referência da União e o PIB nos anos de 2012 a 2021.
+[LCP214:art.360] Art. 360. O cálculo das alíquotas de referência estadual e municipal do IBS para cada ano de vigência de 2029 a 2033 será realizado, nos termos dos arts. 361 a 365 desta Lei Complementar, com base:
+[LCP214:art.360:inc.I] I - na receita de referência da respectiva esfera federativa em anos-base anteriores; e
+[LCP214:art.360:inc.II] II - em uma estimativa de qual seria a receita de IBS caso fosse aplicada, em cada um dos anos-base, a alíquota de referência, as alíquotas dos regimes específicos e a legislação do IBS do ano de vigência.
+[LCP214:art.360:par.1] § 1º A estimativa da receita de IBS de que trata o inciso II do caput será calculada, em valores do ano-base, para cada categoria de receita ou de redução de receita de que tratam os incisos do caput do art. 351 desta Lei Complementar, através da aplicação da alíquota de referência e das demais alíquotas previstas na legislação do IBS para o ano de vigência, sobre uma estimativa da base de cálculo no ano-base.
+[LCP214:art.360:par.2] § 2º Observados os critérios específicos previstos nos arts. 361 a 365 desta Lei Complementar, a estimativa da base de cálculo de cada categoria de que trata o § 1º deste artigo poderá tomar por referência, entre outros:
+[LCP214:art.360:par.2:inc.I] I - a base de cálculo de cada categoria de receita e de redução de receita da CBS no ano-base, ajustada de modo a contemplar as diferenças entre a legislação da CBS no ano-base e a legislação do IBS no ano de vigência;
+[LCP214:art.360:par.2:inc.II] II - a base de cálculo de cada categoria de receita e de redução de receita do IBS no ano-base, ajustada de modo a contemplar as diferenças na legislação do IBS entre o ano-base e o ano de vigência.
+[LCP214:art.360:par.3] § 3º No caso de alíquotas específicas ( ad rem ) ou de valores fixados em moeda corrente na legislação, os valores previstos na legislação para o ano de vigência serão corrigidos para valores do ano-base de modo a contemplar a variação de preços entre os dois períodos.
+[LCP214:art.361] Art. 361. As alíquotas de referência estadual e municipal do IBS para 2029 serão fixadas com base na estimativa: (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:inc.I] I - da parcela estadual da receita do IBS em 2027, calculada com base na alíquota de referência estadual, nas alíquotas estaduais dos regimes específicos e na legislação do IBS de 2029, nos termos do art. 360 desta Lei Complementar; (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:inc.II] II - da parcela municipal da receita do IBS em 2027, calculada com base na alíquota de referência municipal, nas alíquotas municipais dos regimes específicos e na legislação do IBS de 2029, nos termos do art. 360 desta Lei Complementar; (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:inc.III] III - da receita de referência dos Estados para o ano de 2027 com efeitos da redução de alíquotas em 10% (dez por cento); (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:inc.IV] IV - da receita de referência dos Municípios para o ano de 2027 com efeitos da redução de alíquotas em 10% (dez por cento). (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:par.1] § 1º A alíquota de referência do IBS estadual para 2029 será fixada de forma que haja equivalência entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:par.1:inc.I] I - a razão entre a soma dos valores de que tratam os incisos I e III do caput deste artigo e o PIB em 2027; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:par.1:inc.II] II - a média da razão entre a receita de referência dos Estados e o PIB nos anos de 2024 a 2026. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:par.2] § 2º A alíquota de referência do IBS municipal para 2029 será fixada de forma que haja equivalência entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:par.2:inc.I] I - a razão entre a soma dos valores de que tratam os incisos II e IV do caput deste artigo e o PIB em 2027; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:par.2:inc.II] II - a média da razão entre a receita de referência dos Municípios e o PIB nos anos de 2024 a 2026. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:par.3] § 3º Na elaboração dos cálculos das alíquotas de referência previstas nos §§ 1º e 2º deste artigo, a base de cálculo a ser utilizada nas estimativas tomará por referência: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:par.3:inc.I] I - prioritariamente, a receita da CBS em 2027, ajustada de modo a contemplar diferenças entre a legislação da CBS em 2027 e a legislação do IBS em 2029; (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.361:par.3:inc.II] II - subsidiariamente, a receita do IBS em 2027, ajustada de modo a contemplar diferenças na legislação do IBS entre 2027 e 2029, ou outras fontes de informação. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362] Art. 362. As alíquotas de referência estadual e municipal do IBS para 2030 serão fixadas com base na estimativa, para cada um dos anos-base de 2027 e 2028: (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:inc.I] I - da parcela estadual da receita do IBS nos anos-base, calculada com base na alíquota de referência estadual, nas alíquotas estaduais dos regimes específicos e na legislação do IBS de 2030, nos termos do art. 360 desta Lei Complementar; (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:inc.II] II - da parcela municipal da receita do IBS nos anos-base, calculada com base na alíquota de referência municipal, nas alíquotas municipais dos regimes específicos e na legislação do IBS de 2030, nos termos do art. 360 desta Lei Complementar; (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:inc.III] III - da receita de referência dos Estados para os anos de 2027 e 2028 com efeitos da redução de alíquotas em 20% (vinte por cento); (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:inc.IV] IV - da receita de referência dos Municípios para os anos de 2027 e 2028 com efeitos da redução de alíquotas em 20% (vinte por cento). (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.1] § 1º A alíquota de referência do IBS estadual para 2030 será fixada de forma que haja equivalência entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.1:inc.I] I - a média da razão apurada em cada um dos anos-base referidos no caput deste artigo entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.1:inc.I:al.a] a) a soma dos valores de que tratam os incisos I e III do caput deste artigo; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.1:inc.I:al.b] b) o PIB; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.1:inc.II] II - a média da razão entre a receita de referência dos Estados e o PIB nos anos de 2024 a 2026. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.2] § 2º A alíquota de referência do IBS municipal para 2030 será fixada de forma que haja equivalência entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.2:inc.I] I - a média da razão apurada em cada um dos anos-base referidos no caput deste artigo entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.2:inc.I:al.a] a) a soma dos valores de que tratam os incisos II e IV do caput deste artigo; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.2:inc.I:al.b] b) o PIB; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.2:inc.II] II - a média da razão entre a receita de referência dos Municípios e o PIB nos anos de 2024 a 2026. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.3] § 3º Na elaboração dos cálculos das alíquotas de referência previstas nos §§ 1º e 2º deste artigo, a base de cálculo a ser utilizada nas estimativas tomará por referência: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.3:inc.I] I - prioritariamente, a receita da CBS em 2027 e 2028, ajustada de modo a contemplar diferenças entre a legislação da CBS em 2027 e em 2028 e a legislação do IBS em 2030; (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.362:par.3:inc.II] II - subsidiariamente, a receita do IBS em 2027 e 2028, ajustada de modo a contemplar diferenças na legislação do IBS entre esses anos e 2030, ou outras fontes de informação. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363] Art. 363. As alíquotas de referência estadual e municipal do IBS para 2031 serão fixadas com base na estimativa, para cada um dos anos-base de 2028 e 2029: (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:inc.I] I - da parcela estadual da receita do IBS nos anos-base, calculada com base na alíquota de referência estadual, nas alíquotas estaduais dos regimes específicos e na legislação do IBS de 2031, nos termos do art. 360 desta Lei Complementar; (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:inc.II] II - da parcela municipal da receita do IBS nos anos-base, calculada com base na alíquota de referência municipal, nas alíquotas municipais dos regimes específicos e na legislação do IBS de 2031, nos termos do art. 360 desta Lei Complementar; (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:inc.III] III - da receita de referência dos Estados: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:inc.III:al.a] a) para o ano de 2028, com efeitos da redução de alíquotas em 30% (trinta por cento); e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:inc.III:al.b] b) para o ano de 2029, ajustada de forma a excluir os efeitos da redução de alíquotas em 10% (dez por cento) e a incluir os efeitos da redução de alíquotas em 30% (trinta por cento); e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:inc.IV] IV - da receita de referência dos Municípios: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:inc.IV:al.a] a) para o ano de 2028, com efeitos da redução de alíquotas em 30% (trinta por cento); e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:inc.IV:al.b] b) para o ano de 2029, ajustada de forma a excluir os efeitos da redução de alíquotas em 10% (dez por cento) e a incluir os efeitos da redução de alíquotas em 30% (trinta por cento). (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.1] § 1º A alíquota de referência do IBS estadual para 2031 será fixada de forma que haja equivalência entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.1:inc.I] I - a média da razão apurada em cada um dos anos-base referidos no caput deste artigo entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.1:inc.I:al.a] a) a soma dos valores de que tratam os incisos I e III do caput deste artigo; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.1:inc.I:al.b] b) o PIB; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.1:inc.II] II - a média da razão entre a receita de referência dos Estados e o PIB nos anos de 2024 a 2026. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.2] § 2º A alíquota de referência do IBS municipal para 2031 será fixada de forma que haja equivalência entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.2:inc.I] I - a média da razão apurada em cada um dos anos-base referidos no caput deste artigo entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.2:inc.I:al.a] a) a soma dos valores de que tratam os incisos II e IV do caput deste artigo; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.2:inc.I:al.b] b) o PIB; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.2:inc.II] II - a média da razão entre a receita de referência dos Municípios e o PIB nos anos de 2024 a 2026. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.3] § 3º Na elaboração dos cálculos das alíquotas de referência previstas nos §§ 1º e 2º deste artigo, a base de cálculo a ser utilizada nas estimativas tomará por referência: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.3:inc.I] I - em 2028: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.3:inc.I:al.a] a) prioritariamente, a receita da CBS, ajustada de modo a contemplar diferenças entre a legislação da CBS em 2028 e a legislação do IBS em 2031; (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.3:inc.I:al.b] b) subsidiariamente, a receita do IBS em 2028, ajustada de modo a contemplar diferenças na legislação do IBS entre esse ano e 2031, ou outras fontes de informação; (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.363:par.3:inc.II] II - em 2029, prioritariamente a receita do IBS, ajustada de modo a contemplar diferenças na legislação do IBS entre esse ano e 2031, e, subsidiariamente, outras fontes de informação. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364] Art. 364. As alíquotas de referência estadual e municipal do IBS para 2032 serão fixadas com base na estimativa, para cada um dos anos-base de 2029 e 2030: (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:inc.I] I - da parcela estadual da receita do IBS nos anos-base, calculada com base na alíquota de referência estadual, nas alíquotas estaduais dos regimes específicos e na legislação do IBS de 2032, nos termos do art. 360 desta Lei Complementar; (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:inc.II] II - da parcela municipal da receita do IBS nos anos-base, calculada com base na alíquota de referência municipal, nas alíquotas municipais dos regimes específicos e na legislação do IBS de 2032, nos termos do art. 360 desta Lei Complementar; (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:inc.III] III - da receita de referência dos Estados: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:inc.III:al.a] a) para o ano de 2029, ajustada de forma a excluir os efeitos da redução de alíquotas em 10% (dez por cento) e a incluir os efeitos da redução de alíquotas em 40% (quarenta por cento); e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:inc.III:al.b] b) para o ano de 2030, ajustada de forma a excluir os efeitos da redução de alíquotas em 20% (vinte por cento) e a incluir os efeitos da redução de alíquotas em 40% (quarenta por cento); e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:inc.IV] IV - da receita de referência dos Municípios: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:inc.IV:al.a] a) para o ano de 2029, ajustada de forma a excluir os efeitos da redução de alíquotas em 10% (dez por cento) e a incluir os efeitos da redução de alíquotas em 40% (quarenta por cento); e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:inc.IV:al.b] b) para o ano de 2030, ajustada de forma a excluir os efeitos da redução de alíquotas em 20% (vinte por cento) e a incluir os efeitos da redução de alíquotas em 40% (quarenta por cento). (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:par.1] § 1º A alíquota de referência do IBS estadual para 2032 será fixada de forma que haja equivalência entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:par.1:inc.I] I - a média da razão apurada em cada um dos anos-base referidos no caput entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:par.1:inc.I:al.a] a) a soma dos valores de que tratam os incisos I e III do caput deste artigo; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:par.1:inc.I:al.b] b) o PIB; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:par.1:inc.II] II - a média da razão entre a receita de referência dos Estados e o PIB nos anos de 2024 a 2026. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:par.2] § 2º A alíquota de referência do IBS municipal para 2032 será fixada de forma que haja equivalência entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:par.2:inc.I] I - a média da razão apurada em cada um dos anos-base referidos no caput deste artigo entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:par.2:inc.I:al.a] a) a soma dos valores de que tratam os incisos II e IV do caput deste artigo; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:par.2:inc.I:al.b] b) o PIB; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:par.2:inc.II] II - a média da razão entre a receita de referência dos Municípios e o PIB nos anos de 2024 a 2026. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.364:par.3] § 3º Na elaboração dos cálculos das alíquotas de referência previstas nos §§ 1º e 2º deste artigo, a base de cálculo a ser utilizada nas estimativas tomará por referência em 2029 e 2030, prioritariamente, a receita do IBS, ajustada de modo a contemplar diferenças na legislação do IBS entre esses anos e 2032, e, subsidiariamente, outras fontes de informação. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.365] Art. 365. As alíquotas de referência estadual e municipal do IBS para 2033 serão fixadas com base na estimativa, para cada um dos anos-base de 2030 e 2031: (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.365:inc.I] I - da parcela estadual da receita do IBS nos anos-base, calculada com base na alíquota de referência estadual, nas alíquotas estaduais dos regimes específicos e na legislação do IBS de 2033, nos termos do art. 360 desta Lei Complementar; e (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.365:inc.II] II - da parcela municipal da receita do IBS nos anos-base, calculada com base na alíquota de referência municipal, nas alíquotas municipais dos regimes específicos e na legislação do IBS de 2033, nos termos do art. 360 desta Lei Complementar. (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.365:par.1] § 1º A alíquota de referência do IBS estadual para 2033 será fixada de forma que haja equivalência entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.365:par.1:inc.I] I - a média da razão entre o valor de que trata o inciso I do caput deste artigo e o PIB nos anos-base referidos no caput deste artigo; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.365:par.1:inc.II] II - a média da razão entre a receita de referência dos Estados e o PIB nos anos de 2024 a 2026. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.365:par.2] § 2º A alíquota de referência do IBS municipal para 2033 será fixada de forma que haja equivalência entre: (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.365:par.2:inc.I] I - a média da razão entre o valor de que trata o inciso II do caput deste artigo e o PIB nos anos-base referidos no caput deste artigo; e (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.365:par.2:inc.II] II - a média da razão entre a receita de referência dos Municípios e o PIB nos anos de 2024 a 2026. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.365:par.3] § 3º Na elaboração dos cálculos das alíquotas de referência previstas nos §§ 1º e 2º deste artigo, a base de cálculo a ser utilizada nas estimativas tomará por referência em 2030 e 2031, prioritariamente, a receita do IBS, ajustada de modo a contemplar diferenças na legislação do IBS entre esses anos e 2033, e, subsidiariamente, outras fontes de informação. (Incluído pela Lei Complementar nº 227, de 2026)
+[LCP214:art.366] Art. 366. Observado o disposto nos arts. 19 e 369 desta Lei Complementar, a alíquota de referência da CBS e as alíquotas de referência estadual e municipal do IBS em 2034 e 2035 serão aquelas fixadas para 2033.
+[LCP214:art.367] Art. 367. Para fins do disposto nos arts. 368 e 369 desta Lei Complementar, entende-se por:
+[LCP214:art.367:inc.I] I - Teto de Referência da União: a média da receita no período de 2012 a 2021, apurada como proporção do PIB, do imposto previsto no art. 153, inciso IV , das contribuições previstas no art. 195, inciso I, alínea “b” , e inciso IV , da contribuição para o PIS de que trata o art. 239 e do imposto previsto no art. 153, inciso V , sobre operações de seguro, todos da Constituição Federal;
+[LCP214:art.367:inc.II] II - Teto de Referência Total: a média da receita no período de 2012 a 2021, apurada como proporção do PIB, dos impostos previstos nos arts. 153, inciso IV , 155, inciso II , e 156, inciso III , das contribuições previstas no art. 195, inciso I, alínea “b” , e inciso IV , da contribuição para o PIS de que trata o art. 239 e do imposto previsto no art. 153, inciso V , sobre operações de seguro, todos da Constituição Federal ;
+[LCP214:art.367:inc.III] III - Receita-Base da União: a receita da União com a CBS e com o Imposto Seletivo, apurada como proporção do PIB;
+[LCP214:art.367:inc.IV] IV - Receita-Base dos Entes Subnacionais: a receita dos Estados, do Distrito Federal e dos Municípios com o IBS, deduzida da parcela a que se refere a alínea “b” do inciso II do caput do art. 350 desta Lei Complementar, apurada como proporção do PIB;
+[LCP214:art.367:inc.V] V - Receita-Base Total: a soma da Receita-Base da União com a Receita-Base dos Entes Subnacionais, sendo essa última:
+[LCP214:art.367:inc.V:al.a] a) multiplicada por 10 (dez) em 2029;
+[LCP214:art.367:inc.V:al.b] b) multiplicada por 5 (cinco) em 2030;
+[LCP214:art.367:inc.V:al.c] c) multiplicada por 10 (dez) e dividida por 3 (três) em 2031;
+[LCP214:art.367:inc.V:al.d] d) multiplicada por 10 (dez) e dividida por 4 (quatro) em 2032;
+[LCP214:art.367:inc.V:al.e] e) multiplicada por 1 (um) em 2033.
+[LCP214:art.368] Art. 368. A alíquota de referência da CBS em 2030 será reduzida caso a média da Receita-Base da União em 2027 e 2028 exceda o Teto de Referência da União.
+[LCP214:art.368:par.1] § 1º A redução de que trata esse artigo, caso existente:
+[LCP214:art.368:par.1:inc.I] I - será definida de forma a que, após sua aplicação, a média da Receita-Base da União em 2027 e 2028 seja igual ao Teto de Referência da União;
+[LCP214:art.368:par.1:inc.II] II - será fixada em pontos percentuais;
+[LCP214:art.368:par.1:inc.III] III - será aplicada sobre a alíquota de referência da União, apurada na forma dos arts. 356 a 359 desta Lei Complementar, para os anos de 2030 a 2033.
+[LCP214:art.368:par.2] § 2º O montante da redução de que trata esse artigo será fixado pelo Senado Federal no momento da fixação da alíquota de referência da CBS para os anos de 2030 a 2033, observados os critérios estabelecidos no art. 349 desta Lei Complementar.
+[LCP214:art.368:par.3] § 3º A revisão da alíquota de referência da CBS na forma deste artigo não implicará cobrança ou restituição da CBS relativa a anos anteriores.
+[LCP214:art.369] Art. 369. As alíquotas de referência da CBS e do IBS em 2035 serão reduzidas caso a média da Receita-Base Total entre 2029 e 2033 exceda o Teto de Referência Total.
+[LCP214:art.369:par.1] § 1º A redução de que trata esse artigo, caso existente:
+[LCP214:art.369:par.1:inc.I] I - será definida de forma a que, após sua aplicação, a média da Receita-Base Total entre 2029 e 2033 seja igual ao Teto de Referência Total;
+[LCP214:art.369:par.1:inc.II] II - será fixada em pontos percentuais;
+[LCP214:art.369:par.1:inc.III] III - será distribuída proporcionalmente entre as alíquotas de referência da CBS, e as alíquotas de referência estadual e municipal do IBS.
+[LCP214:art.369:par.2] § 2º O montante da redução de que trata esse artigo será fixado pelo Senado Federal para o ano de 2035, observados os critérios e os prazos estabelecidos no art. 349 desta Lei Complementar.
+[LCP214:art.369:par.3] § 3º A revisão da alíquota de referência da CBS e do IBS na forma deste artigo não implicará cobrança ou restituição de tributo relativo a anos anteriores ou transferência de recursos entre os entes federativos.
+[LCP214:art.370] Art. 370. O cálculo do redutor a ser aplicado, em cada ano de vigência, sobre as alíquotas da CBS e do IBS nas operações contratadas pela administração pública direta, por autarquias e por fundações públicas, inclusive suas importações tomará por referência:
+[LCP214:art.370:inc.I] I - estimativa da receita de CBS e de IBS nas operações de que trata o caput para cada ano-base de 2024 a 2026, calculada nos termos dos arts. 352 e 360 desta Lei Complementar, considerando:
+[LCP214:art.370:inc.I:al.a] a) estimativa da base de cálculo dessas operações em cada ano-base; e
+[LCP214:art.370:inc.I:al.b] b) as alíquotas de CBS e de IBS do ano de vigência; e
+[LCP214:art.370:inc.II] II - estimativa da receita da União com os tributos de que tratam as alíneas do inciso I do art. 350 desta Lei Complementar sobre as operações de que trata o caput deste artigo;
+[LCP214:art.370:inc.III] III - estimativa da receita dos Estados, do Distrito Federal e dos Municípios com os impostos de que tratam a alínea “a” do inciso II e o inciso III do art. 350 desta Lei Complementar sobre as operações de que trata o caput deste artigo.
+[LCP214:art.370:par.1] § 1º Para o ano de vigência de 2027, o redutor de que trata o caput será fixado de modo a que haja equivalência entre:
+[LCP214:art.370:par.1:inc.I] I - a média da estimativa da receita de CBS para os anos-base de 2024 e 2025, calculada nos termos do inciso I do caput , aplicando-se sobre as alíquotas da CBS o redutor a ser aplicado em 2027; e
+[LCP214:art.370:par.1:inc.II] II - a média da estimativa da receita da União para os anos-base de 2024 e 2025, calculada nos termos do inciso II do caput .
+[LCP214:art.370:par.2] § 2º Para o ano de vigência de 2028, o redutor de que trata o caput será fixado de modo a que haja equivalência entre:
+[LCP214:art.370:par.2:inc.I] I - a média da estimativa da receita de CBS para os anos-base de 2024 a 2026, calculada nos termos do inciso I do caput , aplicando-se sobre as alíquotas da CBS o redutor a ser aplicado em 2028; e
+[LCP214:art.370:par.2:inc.II] II - a média da estimativa da receita da União para os anos-base de 2024 a 2026, calculada nos termos do inciso II do caput .
+[LCP214:art.370:par.3] § 3º Para o ano de vigência de 2033, o redutor de que trata o caput será fixado de modo a que haja equivalência entre:
+[LCP214:art.370:par.3:inc.I] I - a média da estimativa da receita de CBS e IBS para os anos-base de 2024 a 2026, calculada nos termos do inciso I do caput , aplicando-se sobre as alíquotas da CBS e do IBS o redutor a ser aplicado em 2033; e
+[LCP214:art.370:par.3:inc.II] II - a média da estimativa da receita da União, dos Estados, do Distrito Federal e dos Municípios para os anos-base de 2024 a 2026, calculada nos termos dos incisos II e III do caput .
+[LCP214:art.370:par.4] § 4º Para os anos de vigência de 2029 a 2032, o redutor de que trata o caput será fixado com base em uma média ponderada dos cálculos realizados na forma estabelecida nos §§ 2º e 3º deste artigo, considerando a evolução das alíquotas da CBS e do IBS.
+[LCP214:art.542] Art. 542. Ficam revogados a partir de 1º de janeiro de 2027: Produção de efeitos
+[LCP214:art.542:inc.I] I - a alínea “b” do caput do art. 3º da Lei Complementar nº 7, de 7 de setembro de 1970;
+[LCP214:art.542:inc.II] II - o art. 1º da Lei Complementar nº 17, de 12 de dezembro de 1973;
+[LCP214:art.542:inc.III] III - os seguintes dispositivos da Lei Complementar nº 70, de 30 de dezembro de 1991:
+[LCP214:art.542:inc.III:al.a] a) os arts. 1º a 6º ; e
+[LCP214:art.542:inc.III:al.b] b) os arts. 9º e 10;
+[LCP214:art.542:inc.IV] IV - a Lei nº 9.363, de 13 de dezembro de 1996;
+[LCP214:art.542:inc.V] V - os seguintes dispositivos da Lei nº 9.430, de 27 de dezembro de 1996:
+[LCP214:art.542:inc.V:al.a] a) os §§ 7 e 8º do art. 64 ; e
+[LCP214:art.542:inc.V:al.b] b) o art. 66 ;
+[LCP214:art.542:inc.VI] VI - os arts. 53 e 54 da Lei nº 9.532, de 10 de dezembro de 1997;
+[LCP214:art.542:inc.VII] VII - os arts. 11-A a 11-C da Lei nº 9.440, de 14 de março 1997;
+[LCP214:art.542:inc.VIII] VIII - os arts. 1º a 4º da Lei nº 9.701, de 17 de novembro de 1998;
+[LCP214:art.542:inc.IX] IX - os seguintes dispositivos da Lei nº 9.715, de 25 de novembro de 1998:
+[LCP214:art.542:inc.IX:al.a] a) do art. 2º:
+[LCP214:art.542:inc.IX:al.b] b) o art. 3º ;
+[LCP214:art.542:inc.IX:al.c] c) os arts. 5º e 6º;
+[LCP214:art.542:inc.IX:al.d] d) os incisos I e II do caput do art. 8º ; e
+[LCP214:art.542:inc.IX:al.e] e) os arts. 12 e 13;
+[LCP214:art.542:inc.X] X - os arts. 2º a 8º-B da Lei nº 9.718, de 27 de novembro de 1998;
+[LCP214:art.542:inc.XI] XI - a Lei nº 10.147, de 21 de dezembro de 2000;
+[LCP214:art.542:inc.XII] XII - os seguintes dispositivos da Medida Provisória nº 2.158-35, de 24 de agosto de 2001:
+[LCP214:art.542:inc.XII:al.a] a) o art. 1º;
+[LCP214:art.542:inc.XII:al.b] b) os arts. 4º e 5º;
+[LCP214:art.542:inc.XII:al.c] c) os arts. 12 a 18;
+[LCP214:art.542:inc.XII:al.d] d) o art. 20;
+[LCP214:art.542:inc.XII:al.e] e) o inciso I do art. 23;
+[LCP214:art.542:inc.XII:al.f] f) os arts. 42 e 43 ; e
+[LCP214:art.542:inc.XII:al.g] g) o art. 81;
+[LCP214:art.542:inc.XIII] XIII - a Lei nº 10.276, de 10 de setembro de 2001 ;
+[LCP214:art.542:inc.XIV] XIV - a Lei nº 10.312, de 27 de novembro de 2001;
+[LCP214:art.542:inc.XV] XV - os seguintes dispositivos da Lei nº 10.336, de 19 de dezembro de 2001:
+[LCP214:art.542:inc.XV:al.a] a) o art. 8º ; e
+[LCP214:art.542:inc.XV:al.b] b) o art. 14 ;
+[LCP214:art.542:inc.XVI] XVI - os seguintes dispositivos da Lei nº 10.485, de 3 de julho de 2002:
+[LCP214:art.542:inc.XVI:al.a] a) os arts. 1º a 3º; e
+[LCP214:art.542:inc.XVI:al.b] b) os art. 5º e 6º;
+[LCP214:art.542:inc.XVII] XVII - os arts. 2º e 3º da Lei nº 10.560, de 13 de novembro de 2002;
+[LCP214:art.542:inc.XVIII] XVIII - os seguintes dispositivos da Lei nº 10.637, de 30 de dezembro de 2002:
+[LCP214:art.542:inc.XVIII:al.a] a) os arts. 1º a 5º-A;
+[LCP214:art.542:inc.XVIII:al.b] b) os arts. 7º e 8º;
+[LCP214:art.542:inc.XVIII:al.c] c) os arts. 10 a 12;
+[LCP214:art.542:inc.XVIII:al.d] d) o art. 32 ; e
+[LCP214:art.542:inc.XVIII:al.e] e) o art. 47;
+[LCP214:art.542:inc.XIX] XIX - a Lei nº 10.676, de 22 de maio de 2003;
+[LCP214:art.542:inc.XX] XX - os arts. 17 e 18 da Lei nº 10.684, de 30 de maio de 2003;
+[LCP214:art.542:inc.XXI] XXI - os seguintes dispositivos da Lei nº 10.833, de 29 de dezembro de 2003:
+[LCP214:art.542:inc.XXI:al.a] a) os arts. 1º a 16;
+[LCP214:art.542:inc.XXI:al.b] b) o art. 25;
+[LCP214:art.542:inc.XXI:al.c] c) o § 1º do art. 31;
+[LCP214:art.542:inc.XXI:al.d] d) os arts. 49 e 50;
+[LCP214:art.542:inc.XXI:al.e] e) o art. 52;
+[LCP214:art.542:inc.XXI:al.f] f) o art. 55;
+[LCP214:art.542:inc.XXI:al.g] g) os arts. 57 e 58; e
+[LCP214:art.542:inc.XXI:al.h] h) o art. 91;
+[LCP214:art.542:inc.XXII] XXII - o § 4º do art. 5º da Lei nº 10.848, de 15 de março de 2004;
+[LCP214:art.542:inc.XXIII] XXIII - os seguintes dispositivos da Lei nº 10.865, de 30 de abril de 2004 :
+[LCP214:art.542:inc.XXIII:al.a] a) os arts. 1º a 20;
+[LCP214:art.542:inc.XXIII:al.b] b) os arts. 22 e 23;
+[LCP214:art.542:inc.XXIII:al.c] c) os arts. 27 a 31;
+[LCP214:art.542:inc.XXIII:al.d] d) o art. 34;
+[LCP214:art.542:inc.XXIII:al.e] e) os arts. 36 a 38;
+[LCP214:art.542:inc.XXIII:al.f] f) o art. 40 e 40-A ; e
+[LCP214:art.542:inc.XXIII:al.g] g) o art. 42;
+[LCP214:art.542:inc.XXIV] XXIV - o art. 4º da Lei nº 10.892, de 13 de julho de 2004;
+[LCP214:art.542:inc.XXV] XXV - os seguintes dispositivos da Lei nº 10.925, de 23 de julho de 2004 :
+[LCP214:art.542:inc.XXV:al.a] a) o art. 1º;
+[LCP214:art.542:inc.XXV:al.b] b) os arts. 7º a 9º-A; e
+[LCP214:art.542:inc.XXV:al.c] c) os arts. 13 a 15;
+[LCP214:art.542:inc.XXVI] XXVI - os seguintes dispositivos da Lei nº 10.931, de 2 de agosto de 2004:
+[LCP214:art.542:inc.XXVI:al.a] a) os incisos II e IV do caput do art. 4º ; e
+[LCP214:art.542:inc.XXVI:al.b] b) do art. 8º:
+[LCP214:art.542:inc.XXVII] XXVII - os arts. 2º a 5º da Lei nº 10.996, de 15 de dezembro de 2004:
+[LCP214:art.542:inc.XXVIII] XXVIII - os seguintes dispositivos da Lei nº 11.033, de 21 de dezembro de 2004:
+[LCP214:art.542:inc.XXVIII:al.a] a) o § 2º do art. 14; e
+[LCP214:art.542:inc.XXVIII:al.b] b) o art. 17;
+[LCP214:art.542:inc.XXIX] XXIX - os seguintes dispositivos da Lei nº 11.051, de 29 de dezembro de 2004:
+[LCP214:art.542:inc.XXIX:al.a] a) o art. 2º;
+[LCP214:art.542:inc.XXIX:al.b] b) os arts. 7º a 10; e
+[LCP214:art.542:inc.XXIX:al.c] c) os arts. 30 e 30-A;
+[LCP214:art.542:inc.XXX] XXX - o inciso II do § 3º e o § 12 do art. 6º da Lei nº 11.079, de 30 de dezembro de 2004 ;
+[LCP214:art.542:inc.XXXI] XXXI - o inciso I do art. 50-A da Lei nº 11.101, de 9 de fevereiro de 2005;
+[LCP214:art.542:inc.XXXII] XXXII - os incisos III e IV do caput do art. 8º da Lei nº 11.096, de 13 de janeiro de 2005;
+[LCP214:art.542:inc.XXXIII] XXXIII - da Lei nº 11.116, de 18 de maio de 2005:
+[LCP214:art.542:inc.XXXIII:al.a] a) arts. 3º a 9º; e
+[LCP214:art.542:inc.XXXIII:al.b] b) o art. 16;
+[LCP214:art.542:inc.XXXIV] XXXIV - os seguintes dispositivos da Lei nº 11.196, de 21 de novembro de 2005:
+[LCP214:art.542:inc.XXXIV:al.a] a) o arts. 4º a 6º;
+[LCP214:art.542:inc.XXXIV:al.b] b) os §§ 1º , 3º e 5º do art. 8º;
+[LCP214:art.542:inc.XXXIV:al.c] c) o art. 9º;
+[LCP214:art.542:inc.XXXIV:al.d] d) os arts. 12 a 16;
+[LCP214:art.542:inc.XXXIV:al.e] e) os arts. 28 a 30;
+[LCP214:art.542:inc.XXXIV:al.f] f) do art. 31:
+[LCP214:art.542:inc.XXXIV:al.g] g) os arts. 41 a 51;
+[LCP214:art.542:inc.XXXIV:al.h] h) os arts. 55 a 59;
+[LCP214:art.542:inc.XXXIV:al.i] i) os arts. 62 a 65;
+[LCP214:art.542:inc.XXXIV:al.j] j) o art. 109 ; e
+[LCP214:art.542:inc.XXXIV:al.k] k) o § 4º do art. 110;
+[LCP214:art.542:inc.XXXV] XXXV - o art. 10 da Lei nº 11.371, de 28 de novembro de 2006;
+[LCP214:art.542:inc.XXXVI] XXXVI - os seguintes dispositivos da Lei Complementar nº 123, de 14 de dezembro de 2006:
+[LCP214:art.542:inc.XXXVI:al.a] a) os incisos IV e V do art. 13;
+[LCP214:art.542:inc.XXXVI:al.b] b) o parágrafo único do art. 22;
+[LCP214:art.542:inc.XXXVI:al.c] c) o inciso IV do § 4ºdo art. 23;
+[LCP214:art.542:inc.XXXVI:al.d] d) as alíneas “b” e “c” do inciso V do § 3º do art. 18-A ; e
+[LCP214:art.542:inc.XXXVI:al.e] e) os arts. 19 e 20;
+[LCP214:art.542:inc.XXXVI:al.f] f) o § 15-A do art. 18;
+[LCP214:art.542:inc.XXXVI:al.g] g) os §§ 3ºa 5º do art. 25;
+[LCP214:art.542:inc.XXXVI:al.h] h) do art. 38:
+[LCP214:art.542:inc.XXXVII] XXXVII - os seguintes dispositivos da Lei nº 11.484, de 31 de maio de 2007:
+[LCP214:art.542:inc.XXXVII:al.a] a) os incisos I e II do caput do art. 3º ;
+[LCP214:art.542:inc.XXXVII:al.b] b) a Seção II à Seção V do Capítulo II;
+[LCP214:art.542:inc.XXXVII:al.c] c) o inciso I do § 2º do art. 4º-B; e
+[LCP214:art.542:inc.XXXVII:al.d] d) o art. 21 ;
+[LCP214:art.542:inc.XXXVIII] XXXVIII - os seguintes dispositivos da Lei nº 11.488, de 15 de junho de 2007:
+[LCP214:art.542:inc.XXXVIII:al.a] a) os incisos I e II do caput do art. 3º; e
+[LCP214:art.542:inc.XXXVIII:al.b] b) os incisos I e II do caput do art. 4º;
+[LCP214:art.542:inc.XXXVIII:al.c] c) o art. 6º;
+[LCP214:art.542:inc.XXXIX] XXXIX - os seguintes dispositivos da Lei nº 11.508, de 20 de julho de 2007:
+[LCP214:art.542:inc.XXXIX:al.a] a) os incisos III a VI do caput do art. 6º-A;
+[LCP214:art.542:inc.XXXIX:al.b] b) os incisos III a VI do caput do art. 6º-B;
+[LCP214:art.542:inc.XXXIX:al.c] c) o art. 6º-D ; e
+[LCP214:art.542:inc.XXXIX:al.d] d) o inciso II do art. 6º-H;
+[LCP214:art.542:inc.XL] XL - os seguintes dispositivos da Lei nº 11.727, de 23 de junho de 2008:
+[LCP214:art.542:inc.XL:al.a] a) os arts. 5º a 7º;
+[LCP214:art.542:inc.XL:al.b] b) os arts. 9 a 12;
+[LCP214:art.542:inc.XL:al.c] c) os arts. 14 a 16;
+[LCP214:art.542:inc.XL:al.d] d) os arts. 24 e 25 ; e
+[LCP214:art.542:inc.XL:al.e] e) o art. 33;
+[LCP214:art.542:inc.XLI] XLI - os arts. 1º e 2º da Lei nº 11.774, de 17 de setembro de 2008;
+[LCP214:art.542:inc.XLII] XLII - a Lei nº 11.828, de 20 de novembro de 2008;
+[LCP214:art.542:inc.XLIII] XLIII - os seguintes dispositivos da Lei nº 11.898, de 8 de janeiro de 2009:
+[LCP214:art.542:inc.XLIII:al.a] a) os incisos III e IV do caput do art. 9º; e
+[LCP214:art.542:inc.XLIII:al.b] b) os incisos III e IV do § 1º do art. 10;
+[LCP214:art.542:inc.XLIV] XLIV - os seguintes dispositivos da Lei nº 11.945, de 4 de junho de 2009:
+[LCP214:art.542:inc.XLIV:al.a] a) o § 2º do art. 1º;
+[LCP214:art.542:inc.XLIV:al.b] b) o art. 5º;
+[LCP214:art.542:inc.XLIV:al.c] c) o inciso II do § 1º do art. 12;
+[LCP214:art.542:inc.XLIV:al.d] d) o art. 12-A ; e
+[LCP214:art.542:inc.XLIV:al.e] e) o art. 22;
+[LCP214:art.542:inc.XLV] XLV - o art. 4º da Lei nº 12.024, de 27 de agosto de 2009;
+[LCP214:art.542:inc.XLVI] XLVI - os arts. 32 a 37 da Lei nº 12.058, de 13 de outubro de 2009;
+[LCP214:art.542:inc.XLVII] XLVII - o art. 4º da Lei nº 12.096, de 24 de novembro de 2009;
+[LCP214:art.542:inc.XLVIII] XLVIII - os seguintes dispositivos da Lei nº 12.249, de 11 de junho de 2010:
+[LCP214:art.542:inc.XLVIII:al.a] a) os arts. 1º a 14;
+[LCP214:art.542:inc.XLVIII:al.b] b) o § 8º do art. 30;
+[LCP214:art.542:inc.XLVIII:al.c] c) do art. 31:
+[LCP214:art.542:inc.XLVIII:al.d] d) o art. 32;
+[LCP214:art.542:inc.XLIX] XLIX - os seguintes dispositivos da Lei nº 12.350, de 20 de dezembro de 2010:
+[LCP214:art.542:inc.XLIX:al.a] a) os arts. 1º a 29;
+[LCP214:art.542:inc.XLIX:al.b] b) o inciso II do § 2º do art. 30;
+[LCP214:art.542:inc.XLIX:al.c] c) o § 2º do art. 31 ; e
+[LCP214:art.542:inc.XLIX:al.d] d) os arts. 54 a 57;
+[LCP214:art.542:inc.L] L - os seguintes dispositivos da Lei nº 12.431, de 24 de junho de 2011:
+[LCP214:art.542:inc.L:al.a] a) os arts. 16-A a 16-C; e
+[LCP214:art.542:inc.L:al.b] b) o art. 51;
+[LCP214:art.542:inc.LI] LI - os seguintes dispositivos da Lei nº 12.546, de 14 de dezembro de 2011:
+[LCP214:art.542:inc.LI:al.a] a) os arts. 1º a 3º ; e
+[LCP214:art.542:inc.LI:al.b] b) os arts. 47-A e 47-B;
+[LCP214:art.542:inc.LII] LII - os seguintes dispositivos da Lei nº 12.598, de 21 de março de 2012:
+[LCP214:art.542:inc.LII:al.a] a) do art. 9º:
+[LCP214:art.542:inc.LII:al.b] b) o art. 9º-A; e
+[LCP214:art.542:inc.LII:al.c] c) o art. 10;
+[LCP214:art.542:inc.LIII] LIII - os seguintes dispositivos da Lei nº 12.599, de 23 de março de 2012:
+[LCP214:art.542:inc.LIII:al.a] a) os arts. 5º a 7º-A; e
+[LCP214:art.542:inc.LIII:al.b] b) do art. 14:
+[LCP214:art.542:inc.LIV] LIV - os seguintes dispositivos da Lei nº 12.715, de 17 de setembro de 2012:
+[LCP214:art.542:inc.LIV:al.a] a) o inciso II do caput do art. 18;
+[LCP214:art.542:inc.LIV:al.b] b) os arts. 24 a 33;
+[LCP214:art.542:inc.LIV:al.c] c) o inciso I do § 7º do art. 41 ; e
+[LCP214:art.542:inc.LIV:al.d] d) o art. 76;
+[LCP214:art.542:inc.LV] LV - os seguintes dispositivos da Lei nº 12.794, de 2 de abril de 2013:
+[LCP214:art.542:inc.LV:al.a] a) os arts. 5º a 11 ; e
+[LCP214:art.542:inc.LV:al.b] b) os arts. 14 a 17;
+[LCP214:art.542:inc.LVI] LVI - os seguintes dispositivos da Lei nº 12.839, de 9 de julho de 2013:
+[LCP214:art.542:inc.LVI:al.a] a) o art. 2º; e
+[LCP214:art.542:inc.LVI:al.b] b) o art. 8º;
+[LCP214:art.542:inc.LVII] LVII - os arts. 1º a 3º da Lei nº 12.859, de 10 de setembro de 2013;
+[LCP214:art.542:inc.LVIII] LVIII - a Lei nº 12.860, de 11 de setembro de 2013;
+[LCP214:art.542:inc.LIX] LIX - os arts. 29 a 32 da Lei nº 12.865, de 9 de outubro de 2013;
+[LCP214:art.542:inc.LX] LX - os seguintes dispositivos da Lei nº 12.973, de 13 de maio de 2014:
+[LCP214:art.542:inc.LX:al.a] a) os arts. 56 e 57; e
+[LCP214:art.542:inc.LX:al.b] b) o § 2º do art. 69;
+[LCP214:art.542:inc.LXI] LXI - os seguintes dispositivos da Lei nº 13.043, de 13 de novembro de 2014:
+[LCP214:art.542:inc.LXI:al.a] a) a Seção VI do Capítulo I;
+[LCP214:art.542:inc.LXI:al.b] b) a Seção XVI do Capítulo I ; e
+[LCP214:art.542:inc.LXI:al.c] c) o parágrafo único do art. 97;
+[LCP214:art.542:inc.LXII] LXII - os seguintes dispositivos da Lei nº 13.097, de 19 de janeiro de 2015:
+[LCP214:art.542:inc.LXII:al.a] a) os arts. 24 a 32;
+[LCP214:art.542:inc.LXII:al.b] b) o art. 34;
+[LCP214:art.542:inc.LXII:al.c] c) o art. 36;
+[LCP214:art.542:inc.LXII:al.d] d) o art. 147 ; e
+[LCP214:art.542:inc.LXII:al.e] e) o art. 153;
+[LCP214:art.542:inc.LXIII] LXIII - o art. 8º da Lei nº 13.169, de 6 de outubro de 2015;
+[LCP214:art.542:inc.LXIV] LXIV - os seguintes dispositivos da Lei nº 13.586, de 28 de dezembro de 2017:
+[LCP214:art.542:inc.LXIV:al.a] a) do art. 5º:
+[LCP214:art.542:inc.LXIV:al.b] b) do art. 6º:
+[LCP214:art.542:inc.LXV] LXV - o inciso II do § 12 do art. 11 da Lei nº 13.988, de 14 de abril de 2020;
+[LCP214:art.542:inc.LXVI] LXVI - os incisos I e II do caput do art. 4º da Lei nº 14.148, de 3 de maio de 2021;
+[LCP214:art.542:inc.LXVII] LXVII - os arts. 31 e 32 da Lei nº 14.193, de 6 de agosto de 2021;
+[LCP214:art.542:inc.LXVIII] LXVIII - os incisos III e IV do art. 13 da Lei nº 14.301, de 7 de janeiro de 2022;
+[LCP214:art.542:inc.LXIX] LXIX - o art. 4º da Lei nº 14.374, de 21 de junho de 2022;
+[LCP214:art.542:inc.LXX] LXX - os arts. 9º a 9º-B da Lei Complementar nº 192, de 11 de março de 2022 ; e
+[LCP214:art.542:inc.LXXI] LXXI - os arts. 2º a 5º da Lei nº 14.592, de 30 de maio de 2023.
+[LCP214:art.543] Art. 543. Ficam revogados a partir de 1º de janeiro de 2033: Produção de efeitos
+[LCP214:art.543:inc.I] I - o Decreto-lei nº 406, de 31 de dezembro de 1968 ;
+[LCP214:art.543:inc.II] II - os seguintes dispositivos da Lei Complementar nº 24, de 7 de janeiro de 1975:
+[LCP214:art.543:inc.II:al.a] a) os arts. 1º a 12 ; e
+[LCP214:art.543:inc.II:al.b] b) os arts. 14 e 15;
+[LCP214:art.543:inc.III] III - a Lei Complementar nº 87, de 13 de setembro de 1996;
+[LCP214:art.543:inc.IV] IV - a Lei Complementar nº 116, de 31 de julho de 2003;
+[LCP214:art.543:inc.V] V - os seguintes dispositivos da Lei Complementar nº 123, de 2006:
+[LCP214:art.543:inc.V:al.a] a) do art. 13:
+[LCP214:art.543:inc.V:al.b] b) do art. 18:
+[LCP214:art.543:inc.V:al.c] c) a alínea “e” do inciso V do § 3º do art. 18-A ;
+[LCP214:art.543:inc.V:al.d] d) os §§ 4º e § 4-A do art. 21;
+[LCP214:art.543:inc.V:al.e] e) o art. 21-B;
+[LCP214:art.543:inc.V:al.f] f) os incisos I e II do caput do art. 22;
+[LCP214:art.543:inc.V:al.g] g) o § 5º do art. 23;
+[LCP214:art.543:inc.V:al.h] h) os §§ 12 a 14 do art. 26;
+[LCP214:art.543:inc.V:al.i] i) o inciso V do § 5º do art. 41;
+[LCP214:art.543:inc.V:al.j] j) inciso II do § 4º do art. 65;
+[LCP214:art.543:inc.VI] VI - a Lei Complementar nº 160, de 7 de agosto de 2017 ; e
+[LCP214:art.543:inc.VII] VII - a Lei Complementar nº 192, de 11 de março de 2022.
+[LCP214:art.544] Art. 544. Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos: Produção de efeitos
+[LCP214:art.544:inc.I] I - a partir do primeiro dia do quarto mês subsequente ao da sua publicação, em relação aos arts. 537 a 540;
+[LCP214:art.544:inc.II] II - a partir de 1º de janeiro de 2025, em relação aos arts. 35, 58 , caput, 60, § 3º , 62 , 266 , 317 , 403 , 480 a 484 , 516 e 541;
+[LCP214:art.544:inc.III] III - a partir de 1º de janeiro de 2027, em relação aos arts. 168 a 171 , 309 a 315 , 444, 450 , exceto os §§ 1º e 5º, 461 , 462 , 467 , 499 , 500 , 502 , 504 a 507 , 509 a 515 , 517 , 519 a 534 e 542; (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.544:inc.IV] IV - a partir de 1º de janeiro de 2029, em relação aos arts. 446 , 447 , 449, 450, §§ 1º e 5º , 464 , 465 e 474;
+[LCP214:art.544:inc.V] V - a partir de 1º de janeiro de 2033, em relação aos arts. 518 e 543 ; e
+[LCP214:art.544:inc.VI] VI - a partir de 1º de janeiro de 2026, em relação aos demais dispositivos.
+[LCP214:art.544:q88.art.26] “Art. 26. .....................................................................................................................................
+[LCP214:art.544:q88.art.26:inc.V] V - fundos de investimento, observado o disposto nos §§ 5º a 8º deste artigo;
+[LCP214:art.544:q88.art.26:inc.X] X - fundos patrimoniais instituídos nos termos da Lei nº 13.800, de 4 de janeiro de 2019.

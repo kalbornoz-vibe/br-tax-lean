@@ -1,0 +1,2484 @@
+[
+  {
+    "source_id": "CTN:art.32:par.2",
+    "flag_type": "citation_check",
+    "text": "§ 2º A lei municipal pode considerar urbanas as áreas urbanizáveis, ou de expansão urbana, constantes de loteamentos aprovados pelos órgãos competentes, destinados à habitação, à indústria ou ao comércio, mesmo que localizados fora das zonas definidas nos têrmos do parágrafo anterior.",
+    "extracted_refs": [
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "CTN:art.36:par.2",
+    "flag_type": "citation_check",
+    "text": "§ 2º Se a pessoa jurídica adquirente iniciar suas atividades após a aquisição, ou menos de 2 (dois) anos antes dela, apurar-se-á a preponderância referida no parágrafo anterior levando em conta os 3 (três) primeiros anos seguintes à data da aquisição.",
+    "extracted_refs": [
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "CTN:art.36:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º Considera-se valor venal, para fins do caput deste artigo, o valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado. (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.36:par.1"
+  },
+  {
+    "source_id": "CTN:art.36:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º O valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado, a que se refere o § 1º deste artigo, será estimado por meio de critérios técnicos, considerando pelo menos um dos seguintes: (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.36:par.2"
+  },
+  {
+    "source_id": "CTN:art.36:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º As administrações tributárias dos Municípios e do Distrito Federal deverão divulgar os critérios utilizados para estimar o valor venal a que se refere o caput deste artigo, o qual poderá ser contestado pelo contribuinte mediante a apresentação de avaliação contraditória em procedimento específico, nos termos da legislação específica municipal ou distrital. (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.36:par.3"
+  },
+  {
+    "source_id": "CTN:art.36:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º Os serviços registrais e notariais deverão compartilhar as informações das operações realizadas com bens imóveis com as administrações tributárias dos Municípios e do Distrito Federal, sob pena de multa prevista em lei específica municipal ou distrital. (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.36:par.4"
+  },
+  {
+    "source_id": "CTN:art.83:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. O disposto neste artigo, aplica-se à arrecadação dos impostos de competência dos Estados, cujo produto êstes venham a distribuir, no todo ou em parte, aos respectivos Municípios.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.83:par.unico"
+  },
+  {
+    "source_id": "CTN:art.103:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - que instituem ou majoram tais impostos;",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.103:inc.I"
+  },
+  {
+    "source_id": "CTN:art.103:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - que definem novas hipóteses de incidência;",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.103:inc.II"
+  },
+  {
+    "source_id": "CTN:art.103:inc.III",
+    "flag_type": "duplicate_numbering",
+    "text": "III - que extinguem ou reduzem isenções, salvo se a lei dispuser de maneira mais favorável ao contribuinte, e observado o disposto no artigo 178.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.103:inc.III"
+  },
+  {
+    "source_id": "CTN:art.111:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - à capitulação legal do fato;",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.111:inc.I"
+  },
+  {
+    "source_id": "CTN:art.111:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - à natureza ou às circunstâncias materiais do fato, ou à natureza ou extensão dos seus efeitos;",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.111:inc.II"
+  },
+  {
+    "source_id": "CTN:art.111:inc.III",
+    "flag_type": "duplicate_numbering",
+    "text": "III - à autoria, imputabilidade, ou punibilidade;",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.111:inc.III"
+  },
+  {
+    "source_id": "CTN:art.127:par.2",
+    "flag_type": "citation_check",
+    "text": "§ 2º A autoridade administrativa pode recusar o domicílio eleito, quando impossibilite ou dificulte a arrecadação ou a fiscalização do tributo, aplicando-se então a regra do parágrafo anterior.",
+    "extracted_refs": [
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "CTN:art.130:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. O disposto neste artigo aplica-se aos casos de extinção de pessoas jurídicas de direito privado, quando a exploração da respectiva atividade seja continuada por qualquer sócio remanescente, ou seu espólio, sob a mesma ou outra razão social, ou sob firma individual.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.130:par.unico"
+  },
+  {
+    "source_id": "CTN:art.130:par.unico:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - integralmente, se o alienante cessar a exploração do comércio, indústria ou atividade;",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.130:par.unico:inc.I"
+  },
+  {
+    "source_id": "CTN:art.130:par.unico:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - subsidiàriamente com o alienante, se êste prosseguir na exploração ou iniciar dentro de seis meses a contar da data da alienação, nova atividade no mesmo ou em outro ramo de comércio, indústria ou profissão.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.130:par.unico:inc.II"
+  },
+  {
+    "source_id": "CTN:art.142:par.10:inc.I:al.f",
+    "flag_type": "citation_check",
+    "text": "f) pendência de julgamento sobre a matéria tratada no lançamento, em uma das hipóteses previstas pelo art. 927 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil); (Incluído pela Lei Complementar nº 236, de 2026)",
+    "extracted_refs": [
+      "art. 927"
+    ]
+  },
+  {
+    "source_id": "CTN:art.142:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º Aplica-se ao lançamento a legislação que, posteriormente à ocorrência do fato gerador da obrigação, tenha instituído novos critérios de apuração ou processos de fiscalização, ampliado os podêres de investigação das autoridades administrativas, ou outorgado ao crédito maiores garantias ou privilégios, exceto, neste último caso, para o efeito de atribuir responsabilidade tributária a terceiros.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.142:par.1"
+  },
+  {
+    "source_id": "CTN:art.142:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º O disposto neste artigo não se aplica aos impostos lançados por períodos certos de tempo, desde que a respectiva lei fixe expressamente a data em que o fato gerador se considera ocorrido.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.142:par.2"
+  },
+  {
+    "source_id": "CTN:art.149:par.3",
+    "flag_type": "citation_check",
+    "text": "§ 3º Os atos a que se refere o parágrafo anterior serão, porém, considerados na apuração do saldo porventura devido e, sendo o caso, na imposição de penalidade, ou sua graduação.",
+    "extracted_refs": [
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "CTN:art.152:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. A moratória não aproveita aos casos de dolo, fraude ou simulação do sujeito passivo ou do terceiro em benefício daquele.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.152:par.unico"
+  },
+  {
+    "source_id": "CTN:art.152:par.unico:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - com imposição da penalidade cabível, nos casos de dolo ou simulação do beneficiado, ou de terceiro em benefício daquele;",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.152:par.unico:inc.I"
+  },
+  {
+    "source_id": "CTN:art.152:par.unico:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - sem imposição de penalidade, nos demais casos.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.152:par.unico:inc.II"
+  },
+  {
+    "source_id": "CTN:art.152:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. No caso do inciso I dêste artigo, o tempo decorrido entre a concessão da moratória e sua revogação não se computa para efeito da prescrição do direito à cobrança do crédito; no caso do inciso II dêste artigo, a revogação só pode ocorrer antes de prescrito o referido direito.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.152:par.unico"
+  },
+  {
+    "source_id": "CTN:art.161:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º A legislação tributária pode determinar as garantias exigidas para o pagamento por cheque ou vale postal, desde que não o torne impossível ou mais oneroso que o pagamento em moeda corrente.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.161:par.1"
+  },
+  {
+    "source_id": "CTN:art.161:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º O crédito pago por cheque sòmente se considera extinto com o resgate dêste pelo sacado.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.161:par.2"
+  },
+  {
+    "source_id": "CTN:art.161:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º O crédito pagável em estampilha considera-se extinto com a inutilização regular daquela, ressalvado o disposto no art. 150.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.161:par.3"
+  },
+  {
+    "source_id": "CTN:art.161:par.5:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - de recusa de recebimento, ou subordinação dêste ao pagamento de outro tributo ou de penalidade, ou ao cumprimento de obrigação acessória;",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.161:par.5:inc.I"
+  },
+  {
+    "source_id": "CTN:art.161:par.5:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - de subordinação do recebimento ao cumprimento de exigências administrativas sem fundamento legal;",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.161:par.5:inc.II"
+  },
+  {
+    "source_id": "CTN:art.161:par.5:inc.III",
+    "flag_type": "duplicate_numbering",
+    "text": "III - de exigência, por mais de uma pessoa jurídica de direito público, de tributo idêntico sôbre um mesmo fato gerador.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.161:par.5:inc.III"
+  },
+  {
+    "source_id": "CTN:art.161:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º A consignação só pode versar sobre o crédito que o consignante se propõe pagar.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.161:par.1"
+  },
+  {
+    "source_id": "CTN:art.161:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º Julgada procedente a consignação, o pagamento se reputa efetuado e a importância consignada é convertida em renda; julgada improcedente a consignação no todo ou em parte, cobra-se o crédito acrescido de juros de mora, sem prejuízo das penalidades cabíveis.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.161:par.2"
+  },
+  {
+    "source_id": "CTN:art.171-C:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. O direito a que se refere êste artigo extingue-se definitivamente com o decurso do prazo nêle previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento.",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.171-C:par.unico"
+  },
+  {
+    "source_id": "CTN:art.180:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - em caráter geral;",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.180:inc.I"
+  },
+  {
+    "source_id": "CTN:art.180:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - limitadamente:",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.180:inc.II"
+  },
+  {
+    "source_id": "CTN:art.183:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. O disposto neste artigo não se aplica na hipótese de terem sido reservados, pelo devedor, bens ou rendas suficientes ao total pagamento da dívida inscrita. (Redação dada pela Lcp nº 118, de 2005)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.183:par.unico"
+  },
+  {
+    "source_id": "CTN:art.186:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. O concurso de preferência sòmente se verifica entre pessoas jurídicas de direito público, na seguinte ordem: (Vide ADPF 357)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.186:par.unico"
+  },
+  {
+    "source_id": "CTN:art.186:par.unico:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - União; (Vide ADPF 357)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.186:par.unico:inc.I"
+  },
+  {
+    "source_id": "CTN:art.186:par.unico:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - Estados, Distrito Federal e Territórios, conjuntamente e pró rata; (Vide ADPF 357)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.186:par.unico:inc.II"
+  },
+  {
+    "source_id": "CTN:art.186:par.unico:inc.III",
+    "flag_type": "duplicate_numbering",
+    "text": "III - Municípios, conjuntamente e pró rata. (Vide ADPF 357)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.186:par.unico:inc.III"
+  },
+  {
+    "source_id": "CTN:art.194-A:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º Os têrmos a que se refere êste artigo serão lavrados, sempre que possível, em um dos livros fiscais exibidos; quando lavrados em separado dêles se entregará, à pessoa sujeita à fiscalização, cópia autenticada pela autoridade a que se refere êste artigo. (Redação dada pela Lei Complementar nº 236, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.194-A:par.1"
+  },
+  {
+    "source_id": "CTN:art.194-A:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º O procedimento de fiscalização será precedido de emissão de documento que preveja o início da fiscalização, o qual deverá conter as seguintes informações: (Incluído pela Lei Complementar nº 236, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.194-A:par.2"
+  },
+  {
+    "source_id": "CTN:art.194-A:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º A realização de procedimento de fiscalização em estabelecimento ou domicílio do contribuinte deverá ser feita mediante a entrega de uma das vias do documento a que se refere o § 2º deste artigo ao contribuinte, seu representante legal ou preposto. (Incluído pela Lei Complementar nº 236, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.194-A:par.3"
+  },
+  {
+    "source_id": "CTN:art.201:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º A certidão conterá, além dos requisitos deste artigo, a indicação do livro e da folha da inscrição. (Redação dada pela Lei Complementar nº 236, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: CTN:art.201:par.1"
+  },
+  {
+    "source_id": "ADCT:art.7:inc.XXVIII:al.a",
+    "flag_type": "unclosed_parenthesis",
+    "text": "a) b)",
+    "context_snippet": "Open '('=0, Close ')'=1"
+  },
+  {
+    "source_id": "ADCT:art.12:inc.I:al.c",
+    "flag_type": "duplicate_numbering",
+    "text": "c) os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, desde que sejam registrados em repartição brasileira competente ou venham a residir na República Federativa do Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira; (Redação dada pela Emenda Constitucional nº 54, de 2007)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.12:inc.I:al.c"
+  },
+  {
+    "source_id": "ADCT:art.40:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º-A. Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar. (Incluído pela Emenda Constitucional nº 103, de 2019)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.40:par.4"
+  },
+  {
+    "source_id": "ADCT:art.40:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º-B. Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de ocupantes do cargo de agente penitenciário, de agente socioeducativo ou de policial dos órgãos de que tratam o inciso IV do caput do art. 51, o inciso XIII do caput do art. 52 e os incisos I a IV do caput do art. 144. (Incluído pela Emenda Constitucional nº 103, de 2019)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.40:par.4"
+  },
+  {
+    "source_id": "ADCT:art.40:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º-C. Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores cujas atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, vedada a caracterização por categoria profissional ou ocupação. (Incluído pela Emenda Constitucional nº 103, de 2019)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.40:par.4"
+  },
+  {
+    "source_id": "ADCT:art.40:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º-A. O requisito de idade a que se refere o inciso III do § 1º deste artigo será de 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, para o agente comunitário de saúde e o agente de combate às endemias que comprovem o mínimo de 25 (vinte e cinco) anos de tempo de contribuição e de efetivo exercício na respectiva atividade profissional. (Incluído pela Emenda Constitucional nº 140, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.40:par.5"
+  },
+  {
+    "source_id": "ADCT:art.64:par.3",
+    "flag_type": "citation_check",
+    "text": "§ 3º A apreciação das emendas do Senado Federal pela Câmara dos Deputados far-se-á no prazo de dez dias, observado quanto ao mais o disposto no parágrafo anterior.",
+    "extracted_refs": [
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "ADCT:art.71:par.2",
+    "flag_type": "citation_check",
+    "text": "§ 2º Se o Congresso Nacional ou o Poder Executivo, no prazo de noventa dias, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito.",
+    "extracted_refs": [
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "ADCT:art.92:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I-A o Conselho Nacional de Justiça; (Incluído pela Emenda Constitucional nº 45, de 2004)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.92:inc.I"
+  },
+  {
+    "source_id": "ADCT:art.96:inc.II:al.b",
+    "flag_type": "duplicate_numbering",
+    "text": "b) a criação e a extinção de cargos e a remuneração dos seus serviços auxiliares e dos juízos que lhes forem vinculados, bem como a fixação do subsídio de seus membros e dos juízes, inclusive dos tribunais inferiores, onde houver; (Redação dada pela Emenda Constitucional nº 41, 19.12.2003)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.96:inc.II:al.b"
+  },
+  {
+    "source_id": "ADCT:art.109:inc.V",
+    "flag_type": "duplicate_numbering",
+    "text": "V-A as causas relativas a direitos humanos a que se refere o § 5º deste artigo; (Incluído pela Emenda Constitucional nº 45, de 2004)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.109:inc.V"
+  },
+  {
+    "source_id": "ADCT:art.109:par.4",
+    "flag_type": "citation_check",
+    "text": "§ 4º Na hipótese do parágrafo anterior, o recurso cabível será sempre para o Tribunal Regional Federal na área de jurisdição do juiz de primeiro grau.",
+    "extracted_refs": [
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "ADCT:art.144:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º-A. O emprego da polícia rodoviária federal poderá ser autorizado ou determinado pela União, nos termos da lei, para: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.144:par.2"
+  },
+  {
+    "source_id": "ADCT:art.144:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º-A. Às polícias penais federal, estaduais e distrital, órgãos de natureza civil, estruturados em carreiras, vinculados ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabem a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei. (Redação dada pela Emenda Constitucional nº 142, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.144:par.5"
+  },
+  {
+    "source_id": "ADCT:art.144:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º-B. Aos órgãos do sistema socioeducativo dos Estados e do Distrito Federal cabem a segurança e a gestão das unidades socioeducativas. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.144:par.5"
+  },
+  {
+    "source_id": "ADCT:art.144:par.8",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 8º-A. Os Municípios poderão constituir polícias municipais, de natureza civil, organizadas em carreira, para a realização de ações de policiamento ostensivo e comunitário, obedecido o seguinte: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.144:par.8"
+  },
+  {
+    "source_id": "ADCT:art.144:par.8",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 8º-B. As guardas e as polícias municipais estão sujeitas ao controle externo pelo Ministério Público. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.144:par.8"
+  },
+  {
+    "source_id": "ADCT:art.149:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º-A. Quando houver deficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo. (Incluído pela Emenda Constitucional nº 103, de 2019) (Vigência)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.149:par.1"
+  },
+  {
+    "source_id": "ADCT:art.149:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º-B. Demonstrada a insuficiência da medida prevista no § 1º-A para equacionar o deficit atuarial, é facultada a instituição de contribuição extraordinária, no âmbito da União, dos servidores públicos ativos, dos aposentados e dos pensionistas. (Incluído pela Emenda Constitucional nº 103, de 2019) (Vigência)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.149:par.1"
+  },
+  {
+    "source_id": "ADCT:art.149:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º-C. A contribuição extraordinária de que trata o § 1º-B deverá ser instituída simultaneamente com outras medidas para equacionamento do deficit e vigorará por período determinado, contado da data de sua instituição. (Incluído pela Emenda Constitucional nº 103, de 2019) (Vigência)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.149:par.1"
+  },
+  {
+    "source_id": "ADCT:art.150:par.3",
+    "flag_type": "citation_check",
+    "text": "§ 3º - As vedações do inciso VI, \"a\", e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.",
+    "extracted_refs": [
+      "parágrafo anterior",
+      "inciso VI"
+    ]
+  },
+  {
+    "source_id": "ADCT:art.154:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I -",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.154:inc.I"
+  },
+  {
+    "source_id": "ADCT:art.154:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II -",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.154:inc.II"
+  },
+  {
+    "source_id": "ADCT:art.155:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º O imposto previsto no inciso II atenderá ao seguinte: (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.155:par.2"
+  },
+  {
+    "source_id": "ADCT:art.155:par.6:inc.III:al.d",
+    "flag_type": "unclosed_parenthesis",
+    "text": "d) tratores e máquinas agrícolas. (Incluído pela Emenda Constitucional nº 132, de 2023) e) veículos terrestres de passageiros, caminhonetes e mistos com 20 (vinte) anos ou mais de fabricação, excetuados os micro-ônibus, ônibus, reboques e semirreboques. (Incluído pela Emenda Constitucional nº 137, de 2025)",
+    "context_snippet": "Open '('=3, Close ')'=4"
+  },
+  {
+    "source_id": "ADCT:art.156:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º-A O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea \"b\" do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel. (Incluído pela Emenda Constitucional nº 116, de 2022)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.156:par.1"
+  },
+  {
+    "source_id": "ADCT:art.166:par.9",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 9º-A Do limite a que se refere o § 9º deste artigo, 1,55% (um inteiro e cinquenta e cinco centésimos por cento) caberá às emendas de Deputados e 0,45% (quarenta e cinco centésimos por cento) às de Senadores. (Incluído pela Emenda Constitucional nº 126, de 2022) (Vide ADI 7697)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.166:par.9"
+  },
+  {
+    "source_id": "ADCT:art.169:par.4",
+    "flag_type": "citation_check",
+    "text": "§ 4º Se as medidas adotadas com base no parágrafo anterior não forem suficientes para assegurar o cumprimento da determinação da lei complementar referida neste artigo, o servidor estável poderá perder o cargo, desde que ato normativo motivado de cada um dos Poderes especifique a atividade funcional, o órgão ou unidade administrativa objeto da redução de pessoal. (Incluído pela Emenda Constitucional nº 19, de 1998)",
+    "extracted_refs": [
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "ADCT:art.169:par.5",
+    "flag_type": "citation_check",
+    "text": "§ 5º O servidor que perder o cargo na forma do parágrafo anterior fará jus a indenização correspondente a um mês de remuneração por ano de serviço. (Incluído pela Emenda Constitucional nº 19, de 1998)",
+    "extracted_refs": [
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "ADCT:art.170:inc.IX",
+    "flag_type": "duplicate_numbering",
+    "text": "IX - tratamento favorecido para as empresas de pequeno porte constituídas sob as leis brasileiras e que tenham sua sede e administração no País. (Redação dada pela Emenda Constitucional nº 6, de 1995)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.170:inc.IX"
+  },
+  {
+    "source_id": "ADCT:art.174:par.4",
+    "flag_type": "citation_check",
+    "text": "§ 4º As cooperativas a que se refere o parágrafo anterior terão prioridade na autorização ou concessão para pesquisa e lavra dos recursos e jazidas de minerais garimpáveis, nas áreas onde estejam atuando, e naquelas fixadas de acordo com o art. 21, XXV, na forma da lei.",
+    "extracted_refs": [
+      "art. 21",
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "ADCT:art.177:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.177:par.3"
+  },
+  {
+    "source_id": "ADCT:art.188:par.2",
+    "flag_type": "citation_check",
+    "text": "§ 2º Excetuam-se do disposto no parágrafo anterior as alienações ou as concessões de terras públicas para fins de reforma agrária.",
+    "extracted_refs": [
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "ADCT:art.198:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º-A. É vedada a contratação temporária ou terceirizada de agentes comunitários de saúde e de agentes de combate às endemias, salvo a hipótese de emergência em saúde pública, na forma da lei. (Incluído pela Emenda Constitucional nº 140, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.198:par.4"
+  },
+  {
+    "source_id": "ADCT:art.198:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º-B. Os agentes de que trata o § 4º deste artigo submetem-se ao regime jurídico dos servidores nomeados para cargo de provimento efetivo. (Incluído pela Emenda Constitucional nº 140, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.198:par.4"
+  },
+  {
+    "source_id": "ADCT:art.201:par.8",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 8º-A. O requisito de idade a que se refere o inciso I do § 7º deste artigo será de 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, para o agente comunitário de saúde e o agente de combate às endemias que comprovem o mínimo de 25 (vinte e cinco) anos de tempo de contribuição e de efetivo exercício na respectiva atividade profissional. (Incluído pela Emenda Constitucional nº 140, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.201:par.8"
+  },
+  {
+    "source_id": "ADCT:art.201:par.9",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 9º-A. O tempo de serviço militar exercido nas atividades de que tratam os arts. 42, 142 e 143 e o tempo de contribuição ao Regime Geral de Previdência Social ou a regime próprio de previdência social terão contagem recíproca para fins de inativação militar ou aposentadoria, e a compensação financeira será devida entre as receitas de contribuição referentes aos militares e as receitas de contribuição aos demais regimes. (Incluído pela Emenda Constitucional nº 103, de 2019)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.201:par.9"
+  },
+  {
+    "source_id": "ADCT:art.220:par.4",
+    "flag_type": "citation_check",
+    "text": "§ 4º A propaganda comercial de tabaco, bebidas alcoólicas, agrotóxicos, medicamentos e terapias estará sujeita a restrições legais, nos termos do inciso II do parágrafo anterior, e conterá, sempre que necessário, advertência sobre os malefícios decorrentes de seu uso.",
+    "extracted_refs": [
+      "inciso II",
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "ADCT:art.239:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º-A. O limite para elegibilidade do benefício de que trata o § 3º deste artigo não será inferior ao valor equivalente ao salário mínimo do período trabalhado multiplicado pelo índice de 1,5 (um inteiro e cinco décimos). (Incluído pela Emenda Constitucional nº 135, de 2024)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.239:par.3"
+  },
+  {
+    "source_id": "ADCT:art.1",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 1º. O Presidente da República, o Presidente do Supremo Tribunal Federal e os membros do Congresso Nacional prestarão o compromisso de manter, defender e cumprir a Constituição, no ato e na data de sua promulgação.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.1"
+  },
+  {
+    "source_id": "ADCT:art.2",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 2º. No dia 7 de setembro de 1993 o eleitorado definirá, através de plebiscito, a forma (república ou monarquia constitucional) e o sistema de governo (parlamentarismo ou presidencialismo) que devem vigorar no País. (Vide emenda Constitucional nº 2, de 1992)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.2"
+  },
+  {
+    "source_id": "ADCT:art.3",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 3º. A revisão constitucional será realizada após cinco anos, contados da promulgação da Constituição, pelo voto da maioria absoluta dos membros do Congresso Nacional, em sessão unicameral.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.3"
+  },
+  {
+    "source_id": "ADCT:art.4",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 4º. O mandato do atual Presidente da República terminará em 15 de março de 1990.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.4"
+  },
+  {
+    "source_id": "ADCT:art.5",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 5º. Não se aplicam às eleições previstas para 15 de novembro de 1988 o disposto no art. 16 e as regras do art. 77 da Constituição.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.5"
+  },
+  {
+    "source_id": "ADCT:art.5:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º Para as eleições de 15 de novembro de 1988 será exigido domicílio eleitoral na circunscrição pelo menos durante os quatro meses anteriores ao pleito, podendo os candidatos que preencham este requisito, atendidas as demais exigências da lei, ter seu registro efetivado pela Justiça Eleitoral após a promulgação da Constituição.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.5:par.1"
+  },
+  {
+    "source_id": "ADCT:art.5:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º Na ausência de norma legal específica, caberá ao Tribunal Superior Eleitoral editar as normas necessárias à realização das eleições de 1988, respeitada a legislação vigente.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.5:par.2"
+  },
+  {
+    "source_id": "ADCT:art.5:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º Os atuais parlamentares federais e estaduais eleitos Vice-Prefeitos, se convocados a exercer a função de Prefeito, não perderão o mandato parlamentar.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.5:par.3"
+  },
+  {
+    "source_id": "ADCT:art.5:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º O número de vereadores por município será fixado, para a representação a ser eleita em 1988, pelo respectivo Tribunal Regional Eleitoral, respeitados os limites estipulados no art. 29, IV, da Constituição.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.5:par.4"
+  },
+  {
+    "source_id": "ADCT:art.6",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 6º. Nos seis meses posteriores à promulgação da Constituição, parlamentares federais, reunidos em número não inferior a trinta, poderão requerer ao Tribunal Superior Eleitoral o registro de novo partido político, juntando ao requerimento o manifesto, o estatuto e o programa devidamente assinados pelos requerentes.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.6"
+  },
+  {
+    "source_id": "ADCT:art.7",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 7º. O Brasil propugnará pela formação de um tribunal internacional dos direitos humanos.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.7"
+  },
+  {
+    "source_id": "ADCT:art.8",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 8º. É concedida anistia aos que, no período de 18 de setembro de 1946 até a data da promulgação da Constituição, foram atingidos, em decorrência de motivação exclusivamente política, por atos de exceção, institucionais ou complementares, aos que foram abrangidos pelo Decreto Legislativo nº 18, de 15 de dezembro de 1961 , e aos atingidos pelo Decreto-Lei nº 864, de 12 de setembro de 1969 , asseguradas as promoções, na inatividade, ao cargo, emprego, posto ou graduação a que teriam direito se estivessem em serviço ativo, obedecidos os prazos de permanência em atividade previstos nas leis e regulamentos vigentes, respeitadas as características e peculiaridades das carreiras dos servidores públicos civis e militares e observados os respectivos regimes jurídicos. (Regulamento)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.8"
+  },
+  {
+    "source_id": "ADCT:art.9",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 9º. Os que, por motivos exclusivamente políticos, foram cassados ou tiveram seus direitos políticos suspensos no período de 15 de julho a 31 de dezembro de 1969, por ato do então Presidente da República, poderão requerer ao Supremo Tribunal Federal o reconhecimento dos direitos e vantagens interrompidos pelos atos punitivos, desde que comprovem terem sido estes eivados de vício grave.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.9"
+  },
+  {
+    "source_id": "ADCT:art.10",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 10. Até que seja promulgada a lei complementar a que se refere o art. 7º, I, da Constituição:",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.10"
+  },
+  {
+    "source_id": "ADCT:art.11",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 11. Cada Assembléia Legislativa, com poderes constituintes, elaborará a Constituição do Estado, no prazo de um ano, contado da promulgação da Constituição Federal, obedecidos os princípios desta.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.11"
+  },
+  {
+    "source_id": "ADCT:art.12",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 12. Será criada, dentro de noventa dias da promulgação da Constituição, Comissão de Estudos Territoriais, com dez membros indicados pelo Congresso Nacional e cinco pelo Poder Executivo, com a finalidade de apresentar estudos sobre o território nacional e anteprojetos relativos a novas unidades territoriais, notadamente na Amazônia Legal e em áreas pendentes de solução.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.12"
+  },
+  {
+    "source_id": "ADCT:art.12:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º No prazo de um ano, a Comissão submeterá ao Congresso Nacional os resultados de seus estudos para, nos termos da Constituição, serem apreciados nos doze meses subseqüentes, extinguindo-se logo após.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.12:par.1"
+  },
+  {
+    "source_id": "ADCT:art.12:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º Os Estados e os Municípios deverão, no prazo de três anos, a contar da promulgação da Constituição, promover, mediante acordo ou arbitramento, a demarcação de suas linhas divisórias atualmente litigiosas, podendo para isso fazer alterações e compensações de área que atendam aos acidentes naturais, critérios históricos, conveniências administrativas e comodidade das populações limítrofes.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.12:par.2"
+  },
+  {
+    "source_id": "ADCT:art.12:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º Havendo solicitação dos Estados e Municípios interessados, a União poderá encarregar-se dos trabalhos demarcatórios.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.12:par.3"
+  },
+  {
+    "source_id": "ADCT:art.12:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º Se, decorrido o prazo de três anos, a contar da promulgação da Constituição, os trabalhos demarcatórios não tiverem sido concluídos, caberá à União determinar os limites das áreas litigiosas.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.12:par.4"
+  },
+  {
+    "source_id": "ADCT:art.12:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º Ficam reconhecidos e homologados os atuais limites do Estado do Acre com os Estados do Amazonas e de Rondônia, conforme levantamentos cartográficos e geodésicos realizados pela Comissão Tripartite integrada por representantes dos Estados e dos serviços técnico-especializados do Instituto Brasileiro de Geografia e Estatística.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.12:par.5"
+  },
+  {
+    "source_id": "ADCT:art.13",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 13. É criado o Estado do Tocantins, pelo desmembramento da área descrita neste artigo, dando-se sua instalação no quadragésimo sexto dia após a eleição prevista no § 3º, mas não antes de 1º de janeiro de 1989.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.13"
+  },
+  {
+    "source_id": "ADCT:art.13:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º O Estado do Tocantins integra a Região Norte e limita-se com o Estado de Goiás pelas divisas norte dos Municípios de São Miguel do Araguaia, Porangatu, Formoso, Minaçu, Cavalcante, Monte Alegre de Goiás e Campos Belos, conservando a leste, norte e oeste as divisas atuais de Goiás com os Estados da Bahia, Piauí, Maranhão, Pará e Mato Grosso.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.13:par.1"
+  },
+  {
+    "source_id": "ADCT:art.13:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º O Poder Executivo designará uma das cidades do Estado para sua Capital provisória até a aprovação da sede definitiva do governo pela Assembléia Constituinte.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.13:par.2"
+  },
+  {
+    "source_id": "ADCT:art.13:par.4",
+    "flag_type": "citation_check",
+    "text": "§ 4º Os mandatos do Governador, do Vice-Governador, dos Deputados Federais e Estaduais eleitos na forma do parágrafo anterior extinguir-se-ão concomitantemente aos das demais unidades da Federação; o mandato do Senador eleito menos votado extinguir-se-á nessa mesma oportunidade, e os dos outros dois, juntamente com os dos Senadores eleitos em 1986 nos demais Estados.",
+    "extracted_refs": [
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "ADCT:art.14",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 14. Os Territórios Federais de Roraima e do Amapá são transformados em Estados Federados, mantidos seus atuais limites geográficos.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.14"
+  },
+  {
+    "source_id": "ADCT:art.14:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º A instalação dos Estados dar-se-á com a posse dos governadores eleitos em 1990.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.14:par.1"
+  },
+  {
+    "source_id": "ADCT:art.14:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º Aplicam-se à transformação e instalação dos Estados de Roraima e Amapá as normas e critérios seguidos na criação do Estado de Rondônia, respeitado o disposto na Constituição e neste Ato.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.14:par.2"
+  },
+  {
+    "source_id": "ADCT:art.14:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º O Presidente da República, até quarenta e cinco dias após a promulgação da Constituição, encaminhará à apreciação do Senado Federal os nomes dos governadores dos Estados de Roraima e do Amapá que exercerão o Poder Executivo até a instalação dos novos Estados com a posse dos governadores eleitos.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.14:par.3"
+  },
+  {
+    "source_id": "ADCT:art.14:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º Enquanto não concretizada a transformação em Estados, nos termos deste artigo, os Territórios Federais de Roraima e do Amapá serão beneficiados pela transferência de recursos prevista nos arts. 159, I, \"a\", da Constituição, e 34, § 2º, II, deste Ato.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.14:par.4"
+  },
+  {
+    "source_id": "ADCT:art.15",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 15. Fica extinto o Território Federal de Fernando de Noronha, sendo sua área reincorporada ao Estado de Pernambuco.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.15"
+  },
+  {
+    "source_id": "ADCT:art.16",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 16. Até que se efetive o disposto no art. 32, § 2º, da Constituição, caberá ao Presidente da República, com a aprovação do Senado Federal, indicar o Governador e o Vice-Governador do Distrito Federal.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.16"
+  },
+  {
+    "source_id": "ADCT:art.17",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 17. Os vencimentos, a remuneração, as vantagens e os adicionais, bem como os proventos de aposentadoria que estejam sendo percebidos em desacordo com a Constituição serão imediatamente reduzidos aos limites dela decorrentes, não se admitindo, neste caso, invocação de direito adquirido ou percepção de excesso a qualquer título. (Vide Emenda Constitucional nº 41, 19.12.2003)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.17"
+  },
+  {
+    "source_id": "ADCT:art.17:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º É assegurado o exercício cumulativo de dois cargos ou empregos privativos de médico que estejam sendo exercidos por médico militar na administração pública direta ou indireta.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.17:par.1"
+  },
+  {
+    "source_id": "ADCT:art.17:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º É assegurado o exercício cumulativo de dois cargos ou empregos privativos de profissionais de saúde que estejam sendo exercidos na administração pública direta ou indireta.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.17:par.2"
+  },
+  {
+    "source_id": "ADCT:art.18",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 18. Ficam extintos os efeitos jurídicos de qualquer ato legislativo ou administrativo, lavrado a partir da instalação da Assembléia Nacional Constituinte, que tenha por objeto a concessão de estabilidade a servidor admitido sem concurso público, da administração direta ou indireta, inclusive das fundações instituídas e mantidas pelo Poder Público.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.18"
+  },
+  {
+    "source_id": "ADCT:art.19",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 19. Os servidores públicos civis da União, dos Estados, do Distrito Federal e dos Municípios, da administração direta, autárquica e das fundações públicas, em exercício na data da promulgação da Constituição, há pelo menos cinco anos continuados, e que não tenham sido admitidos na forma regulada no art. 37, da Constituição, são considerados estáveis no serviço público.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.19"
+  },
+  {
+    "source_id": "ADCT:art.20",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 20. Dentro de cento e oitenta dias, proceder-se-á à revisão dos direitos dos servidores públicos inativos e pensionistas e à atualização dos proventos e pensões a eles devidos, a fim de ajustá-los ao disposto na Constituição.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.20"
+  },
+  {
+    "source_id": "ADCT:art.21",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 21. Os juízes togados de investidura limitada no tempo, admitidos mediante concurso público de provas e títulos e que estejam em exercício na data da promulgação da Constituição, adquirem estabilidade, observado o estágio probatório, e passam a compor quadro em extinção, mantidas as competências, prerrogativas e restrições da legislação a que se achavam submetidos, salvo as inerentes à transitoriedade da investidura.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.21"
+  },
+  {
+    "source_id": "ADCT:art.22",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 22. É assegurado aos defensores públicos investidos na função até a data de instalação da Assembléia Nacional Constituinte o direito de opção pela carreira, com a observância das garantias e vedações previstas no art. 134, parágrafo único, da Constituição.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.22"
+  },
+  {
+    "source_id": "ADCT:art.23",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 23. Até que se edite a regulamentação do art. 21, XVI, da Constituição, os atuais ocupantes do cargo de censor federal continuarão exercendo funções com este compatíveis, no Departamento de Polícia Federal, observadas as disposições constitucionais.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.23"
+  },
+  {
+    "source_id": "ADCT:art.23:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. A lei referida disporá sobre o aproveitamento dos Censores Federais, nos termos deste artigo.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.23:par.unico"
+  },
+  {
+    "source_id": "ADCT:art.24",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 24. A União, os Estados, o Distrito Federal e os Municípios editarão leis que estabeleçam critérios para a compatibilização de seus quadros de pessoal ao disposto no art. 39 da Constituição e à reforma administrativa dela decorrente, no prazo de dezoito meses, contados da sua promulgação.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.24"
+  },
+  {
+    "source_id": "ADCT:art.25",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 25. Ficam revogados, a partir de cento e oitenta dias da promulgação da Constituição, sujeito este prazo a prorrogação por lei, todos os dispositivos legais que atribuam ou deleguem a órgão do Poder Executivo competência assinalada pela Constituição ao Congresso Nacional, especialmente no que tange a:",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.25"
+  },
+  {
+    "source_id": "ADCT:art.25:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º Os decretos-lei em tramitação no Congresso Nacional e por este não apreciados até a promulgação da Constituição terão seus efeitos regulados da seguinte forma:",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.25:par.1"
+  },
+  {
+    "source_id": "ADCT:art.25:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º Os decretos-lei editados entre 3 de setembro de 1988 e a promulgação da Constituição serão convertidos, nesta data, em medidas provisórias, aplicando-se-lhes as regras estabelecidas no art. 62, parágrafo único.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.25:par.2"
+  },
+  {
+    "source_id": "ADCT:art.26",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 26. No prazo de um ano a contar da promulgação da Constituição, o Congresso Nacional promoverá, através de Comissão mista, exame analítico e pericial dos atos e fatos geradores do endividamento externo brasileiro.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.26"
+  },
+  {
+    "source_id": "ADCT:art.27",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 27. O Superior Tribunal de Justiça será instalado sob a Presidência do Supremo Tribunal Federal.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.27"
+  },
+  {
+    "source_id": "ADCT:art.27:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º Até que se instale o Superior Tribunal de Justiça, o Supremo Tribunal Federal exercerá as atribuições e competências definidas na ordem constitucional precedente.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.27:par.1"
+  },
+  {
+    "source_id": "ADCT:art.27:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º A composição inicial do Superior Tribunal de Justiça far-se-á:",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.27:par.2"
+  },
+  {
+    "source_id": "ADCT:art.27:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º Para os efeitos do disposto na Constituição, os atuais Ministros do Tribunal Federal de Recursos serão considerados pertencentes à classe de que provieram, quando de sua nomeação.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.27:par.3"
+  },
+  {
+    "source_id": "ADCT:art.27:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º Instalado o Tribunal, os Ministros aposentados do Tribunal Federal de Recursos tornar-se-ão, automaticamente, Ministros aposentados do Superior Tribunal de Justiça.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.27:par.4"
+  },
+  {
+    "source_id": "ADCT:art.28",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 28. Os juízes federais de que trata o art. 123, § 2º, da Constituição de 1967, com a redação dada pela Emenda Constitucional nº 7, de 1977 , ficam investidos na titularidade de varas na Seção Judiciária para a qual tenham sido nomeados ou designados; na inexistência de vagas, proceder-se-á ao desdobramento das varas existentes.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.28"
+  },
+  {
+    "source_id": "ADCT:art.29",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 29. Enquanto não aprovadas as leis complementares relativas ao Ministério Público e à Advocacia-Geral da União, o Ministério Público Federal, a Procuradoria-Geral da Fazenda Nacional, as Consultorias Jurídicas dos Ministérios, as Procuradorias e Departamentos Jurídicos de autarquias federais com representação própria e os membros das Procuradorias das Universidades fundacionais públicas continuarão a exercer suas atividades na área das respectivas atribuições.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.29"
+  },
+  {
+    "source_id": "ADCT:art.30",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 30. A legislação que criar a justiça de paz manterá os atuais juízes de paz até a posse dos novos titulares, assegurando-lhes os direitos e atribuições conferidos a estes, e designará o dia para a eleição prevista no art. 98, II, da Constituição.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.30"
+  },
+  {
+    "source_id": "ADCT:art.31",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 31. Serão estatizadas as serventias do foro judicial, assim definidas em lei, respeitados os direitos dos atuais titulares.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.31"
+  },
+  {
+    "source_id": "ADCT:art.32",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 32. O disposto no art. 236 não se aplica aos serviços notariais e de registro que já tenham sido oficializados pelo Poder Público, respeitando-se o direito de seus servidores.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.32"
+  },
+  {
+    "source_id": "ADCT:art.33",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 33. Ressalvados os créditos de natureza alimentar, o valor dos precatórios judiciais pendentes de pagamento na data da promulgação da Constituição, incluído o remanescente de juros e correção monetária, poderá ser pago em moeda corrente, com atualização, em prestações anuais, iguais e sucessivas, no prazo máximo de oito anos, a partir de 1º de julho de 1989, por decisão editada pelo Poder Executivo até cento e oitenta dias da promulgação da Constituição. (Vide Emenda Constitucional nº 3, de 1993)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.33"
+  },
+  {
+    "source_id": "ADCT:art.34",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 34. O sistema tributário nacional entrará em vigor a partir do primeiro dia do quinto mês seguinte ao da promulgação da Constituição, mantido, até então, o da Constituição de 1967, com a redação dada pela Emenda nº 1, de 1969, e pelas posteriores.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.34"
+  },
+  {
+    "source_id": "ADCT:art.34:par.4",
+    "flag_type": "citation_check",
+    "text": "§ 4º As leis editadas nos termos do parágrafo anterior produzirão efeitos a partir da entrada em vigor do sistema tributário nacional previsto na Constituição.",
+    "extracted_refs": [
+      "parágrafo anterior"
+    ]
+  },
+  {
+    "source_id": "ADCT:art.35",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 35. O disposto no art. 165, § 7º, será cumprido de forma progressiva, no prazo de até dez anos, distribuindo-se os recursos entre as regiões macroeconômicas em razão proporcional à população, a partir da situação verificada no biênio 1986-87.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.35"
+  },
+  {
+    "source_id": "ADCT:art.36",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 36. Os fundos existentes na data da promulgação da Constituição, excetuados os resultantes de isenções fiscais que passem a integrar patrimônio privado e os que interessem à defesa nacional, extinguir-se-ão, se não forem ratificados pelo Congresso Nacional no prazo de dois anos. (Vide Decreto Legislativo nº 66, de 1990)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.36"
+  },
+  {
+    "source_id": "ADCT:art.37",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 37. A adaptação ao que estabelece o art. 167, III, deverá processar-se no prazo de cinco anos, reduzindo-se o excesso à base de, pelo menos, um quinto por ano.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.37"
+  },
+  {
+    "source_id": "ADCT:art.38",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 38. Até a promulgação da lei complementar referida no art. 169, a União, os Estados, o Distrito Federal e os Municípios não poderão despender com pessoal mais do que sessenta e cinco por cento do valor das respectivas receitas correntes.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.38"
+  },
+  {
+    "source_id": "ADCT:art.39",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 39. Para efeito do cumprimento das disposições constitucionais que impliquem variações de despesas e receitas da União, após a promulgação da Constituição, o Poder Executivo deverá elaborar e o Poder Legislativo apreciar projeto de revisão da lei orçamentária referente ao exercício financeiro de 1989.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.39"
+  },
+  {
+    "source_id": "ADCT:art.40",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 40. É mantida a Zona Franca de Manaus, com suas características de área livre de comércio, de exportação e importação, e de incentivos fiscais, pelo prazo de vinte e cinco anos, a partir da promulgação da Constituição. (Vide Decreto nº 7.212, de 2010)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.40"
+  },
+  {
+    "source_id": "ADCT:art.41",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 41. Os Poderes Executivos da União, dos Estados, do Distrito Federal e dos Municípios reavaliarão todos os incentivos fiscais de natureza setorial ora em vigor, propondo aos Poderes Legislativos respectivos as medidas cabíveis.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.41"
+  },
+  {
+    "source_id": "ADCT:art.41:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º Considerar-se-ão revogados após dois anos, a partir da data da promulgação da Constituição, os incentivos que não forem confirmados por lei.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.41:par.1"
+  },
+  {
+    "source_id": "ADCT:art.41:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º A revogação não prejudicará os direitos que já tiverem sido adquiridos, àquela data, em relação a incentivos concedidos sob condição e com prazo certo.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.41:par.2"
+  },
+  {
+    "source_id": "ADCT:art.41:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º Os incentivos concedidos por convênio entre Estados, celebrados nos termos do art. 23, § 6º, da Constituição de 1967 , com a redação da Emenda Constitucional nº 1, de 17 de outubro de 1969, também deverão ser reavaliados e reconfirmados nos prazos deste artigo.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.41:par.3"
+  },
+  {
+    "source_id": "ADCT:art.42",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 42. Durante 40 (quarenta) anos, a União aplicará dos recursos destinados à irrigação: (Redação dada pela Emenda Constitucional nº 89, de 2015)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.42"
+  },
+  {
+    "source_id": "ADCT:art.43",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 43. Na data da promulgação da lei que disciplinar a pesquisa e a lavra de recursos e jazidas minerais, ou no prazo de um ano, a contar da promulgação da Constituição, tornar-se-ão sem efeito as autorizações, concessões e demais títulos atributivos de direitos minerários, caso os trabalhos de pesquisa ou de lavra não hajam sido comprovadamente iniciados nos prazos legais ou estejam inativos. (Regulamento)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.43"
+  },
+  {
+    "source_id": "ADCT:art.44",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 44. As atuais empresas brasileiras titulares de autorização de pesquisa, concessão de lavra de recursos minerais e de aproveitamento dos potenciais de energia hidráulica em vigor terão quatro anos, a partir da promulgação da Constituição, para cumprir os requisitos do art. 176, § 1º.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.44"
+  },
+  {
+    "source_id": "ADCT:art.45",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 45. Ficam excluídas do monopólio estabelecido pelo art. 177, II, da Constituição as refinarias em funcionamento no País amparadas pelo art. 43 e nas condições do art. 45 da Lei nº 2.004, de 3 de outubro de 1953 .",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.45"
+  },
+  {
+    "source_id": "ADCT:art.46",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 46. São sujeitos à correção monetária desde o vencimento, até seu efetivo pagamento, sem interrupção ou suspensão, os créditos junto a entidades submetidas aos regimes de intervenção ou liquidação extrajudicial, mesmo quando esses regimes sejam convertidos em falência.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.46"
+  },
+  {
+    "source_id": "ADCT:art.47",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 47. Na liquidação dos débitos, inclusive suas renegociações e composições posteriores, ainda que ajuizados, decorrentes de quaisquer empréstimos concedidos por bancos e por instituições financeiras, não existirá correção monetária desde que o empréstimo tenha sido concedido:",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.47"
+  },
+  {
+    "source_id": "ADCT:art.48",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 48. O Congresso Nacional, dentro de cento e vinte dias da promulgação da Constituição, elaborará código de defesa do consumidor.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.48"
+  },
+  {
+    "source_id": "ADCT:art.49",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 49. A lei disporá sobre o instituto da enfiteuse em imóveis urbanos, sendo facultada aos foreiros, no caso de sua extinção, a remição dos aforamentos mediante aquisição do domínio direto, na conformidade do que dispuserem os respectivos contratos.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.49"
+  },
+  {
+    "source_id": "ADCT:art.50",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 50. Lei agrícola a ser promulgada no prazo de um ano disporá, nos termos da Constituição, sobre os objetivos e instrumentos de política agrícola, prioridades, planejamento de safras, comercialização, abastecimento interno, mercado externo e instituição de crédito fundiário.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.50"
+  },
+  {
+    "source_id": "ADCT:art.51",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 51. Serão revistos pelo Congresso Nacional, através de Comissão mista, nos três anos a contar da data da promulgação da Constituição, todas as doações, vendas e concessões de terras públicas com área superior a três mil hectares, realizadas no período de 1º de janeiro de 1962 a 31 de dezembro de 1987.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.51"
+  },
+  {
+    "source_id": "ADCT:art.52",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 52. Até que sejam fixadas as condições do art. 192, são vedados: (Redação dada pela Emenda Constitucional nº 40, de 2003)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.52"
+  },
+  {
+    "source_id": "ADCT:art.52:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - a instalação, no País, de novas agências de instituições financeiras domiciliadas no exterior;",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.52:inc.I"
+  },
+  {
+    "source_id": "ADCT:art.52:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. A vedação a que se refere este artigo não se aplica às autorizações resultantes de acordos internacionais, de reciprocidade, ou de interesse do Governo brasileiro.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.52:par.unico"
+  },
+  {
+    "source_id": "ADCT:art.53",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 53. Ao ex-combatente que tenha efetivamente participado de operações bélicas durante a Segunda Guerra Mundial, nos termos da Lei nº 5.315, de 12 de setembro de 1967 , serão assegurados os seguintes direitos:",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.53"
+  },
+  {
+    "source_id": "ADCT:art.54",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 54. Os seringueiros recrutados nos termos do Decreto-Lei nº 5.813, de 14 de setembro de 1943 , e amparados pelo Decreto-Lei nº 9.882, de 16 de setembro de 1946 , receberão, quando carentes, pensão mensal vitalícia no valor de dois salários mínimos.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.54"
+  },
+  {
+    "source_id": "ADCT:art.55",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 55. Até que seja aprovada a lei de diretrizes orçamentárias, trinta por cento, no mínimo, do orçamento da seguridade social, excluído o seguro-desemprego, serão destinados ao setor de saúde.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.55"
+  },
+  {
+    "source_id": "ADCT:art.56",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 56. Até que a lei disponha sobre o art. 195, I, a arrecadação decorrente de, no mínimo, cinco dos seis décimos percentuais correspondentes à alíquota da contribuição de que trata o Decreto-Lei nº 1.940, de 25 de maio de 1982 , alterada pelo Decreto-Lei nº 2.049, de 1º de agosto de 1983 , pelo Decreto nº 91.236, de 8 de maio de 1985 , e pela Lei nº 7.611, de 8 de julho de 1987 , passa a integrar a receita da seguridade social, ressalvados, exclusivamente no exercício de 1988, os compromissos assumidos com programas e projetos em andamento.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.56"
+  },
+  {
+    "source_id": "ADCT:art.57",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 57. Os débitos dos Estados e dos Municípios relativos às contribuições previdenciárias até 30 de junho de 1988 serão liquidados, com correção monetária, em cento e vinte parcelas mensais, dispensados os juros e multas sobre eles incidentes, desde que os devedores requeiram o parcelamento e iniciem seu pagamento no prazo de cento e oitenta dias a contar da promulgação da Constituição.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.57"
+  },
+  {
+    "source_id": "ADCT:art.57:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º O montante a ser pago em cada um dos dois primeiros anos não será inferior a cinco por cento do total do débito consolidado e atualizado, sendo o restante dividido em parcelas mensais de igual valor.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.57:par.1"
+  },
+  {
+    "source_id": "ADCT:art.57:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º A liquidação poderá incluir pagamentos na forma de cessão de bens e prestação de serviços, nos termos da Lei nº 7.578, de 23 de dezembro de 198 6.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.57:par.2"
+  },
+  {
+    "source_id": "ADCT:art.57:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º Em garantia do cumprimento do parcelamento, os Estados e os Municípios consignarão, anualmente, nos respectivos orçamentos as dotações necessárias ao pagamento de seus débitos.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.57:par.3"
+  },
+  {
+    "source_id": "ADCT:art.57:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º Descumprida qualquer das condições estabelecidas para concessão do parcelamento, o débito será considerado vencido em sua totalidade, sobre ele incidindo juros de mora; nesta hipótese, parcela dos recursos correspondentes aos Fundos de Participação, destinada aos Estados e Municípios devedores, será bloqueada e repassada à previdência social para pagamento de seus débitos.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.57:par.4"
+  },
+  {
+    "source_id": "ADCT:art.58",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 58. Os benefícios de prestação continuada, mantidos pela previdência social na data da promulgação da Constituição, terão seus valores revistos, a fim de que seja restabelecido o poder aquisitivo, expresso em número de salários mínimos, que tinham na data de sua concessão, obedecendo-se a esse critério de atualização até a implantação do plano de custeio e benefícios referidos no artigo seguinte.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.58"
+  },
+  {
+    "source_id": "ADCT:art.59",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 59. Os projetos de lei relativos à organização da seguridade social e aos planos de custeio e de benefício serão apresentados no prazo máximo de seis meses da promulgação da Constituição ao Congresso Nacional, que terá seis meses para apreciá-los.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.59"
+  },
+  {
+    "source_id": "ADCT:art.59:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. Aprovados pelo Congresso Nacional, os planos serão implantados progressivamente nos dezoito meses seguintes.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.59:par.unico"
+  },
+  {
+    "source_id": "ADCT:art.60",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 60. A complementação da União referida no inciso IV do caput do art. 212-A da Constituição Federal será implementada progressivamente até alcançar a proporção estabelecida no inciso V do caput do mesmo artigo, a partir de 1º de janeiro de 2021, nos seguintes valores mínimos: (Redação dada pela Emenda Constitucional nº 108, de 2020)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.60"
+  },
+  {
+    "source_id": "ADCT:art.60:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - 12% (doze por cento), no primeiro ano; (Redação dada pela Emenda Constitucional nº 108, de 2020)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.60:inc.I"
+  },
+  {
+    "source_id": "ADCT:art.60:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - 15% (quinze por cento), no segundo ano; (Redação dada pela Emenda Constitucional nº 108, de 2020)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.60:inc.II"
+  },
+  {
+    "source_id": "ADCT:art.60:inc.III",
+    "flag_type": "duplicate_numbering",
+    "text": "III - 17% (dezessete por cento), no terceiro ano; (Redação dada pela Emenda Constitucional nº 108, de 2020)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.60:inc.III"
+  },
+  {
+    "source_id": "ADCT:art.60:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º A parcela da complementação de que trata a alínea \"b\" do inciso V do caput do art. 212-A da Constituição Federal observará, no mínimo, os seguintes valores: (Redação dada pela Emenda Constitucional nº 108, de 2020)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.60:par.1"
+  },
+  {
+    "source_id": "ADCT:art.60:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º A parcela da complementação de que trata a alínea \"c\" do inciso V do caput do art. 212-A da Constituição Federal observará os seguintes valores: (Redação dada pela Emenda Constitucional nº 108, de 2020)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.60:par.2"
+  },
+  {
+    "source_id": "ADCT:art.61",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 61. As entidades educacionais a que se refere o art. 213, bem como as fundações de ensino e pesquisa cuja criação tenha sido autorizada por lei, que preencham os requisitos dos incisos I e II do referido artigo e que, nos últimos três anos, tenham recebido recursos públicos, poderão continuar a recebê-los, salvo disposição legal em contrário.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.61"
+  },
+  {
+    "source_id": "ADCT:art.62",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 62. A lei criará o Serviço Nacional de Aprendizagem Rural (SENAR) nos moldes da legislação relativa ao Serviço Nacional de Aprendizagem Industrial (SENAI) e ao Serviço Nacional de Aprendizagem do Comércio (SENAC), sem prejuízo das atribuições dos órgãos públicos que atuam na área.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.62"
+  },
+  {
+    "source_id": "ADCT:art.63",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 63. É criada uma Comissão composta de nove membros, sendo três do Poder Legislativo, três do Poder Judiciário e três do Poder Executivo, para promover as comemorações do centenário da proclamação da República e da promulgação da primeira Constituição republicana do País, podendo, a seu critério, desdobrar-se em tantas subcomissões quantas forem necessárias.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.63"
+  },
+  {
+    "source_id": "ADCT:art.64",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 64. A Imprensa Nacional e demais gráficas da União, dos Estados, do Distrito Federal e dos Municípios, da administração direta ou indireta, inclusive fundações instituídas e mantidas pelo Poder Público, promoverão edição popular do texto integral da Constituição, que será posta à disposição das escolas e dos cartórios, dos sindicatos, dos quartéis, das igrejas e de outras instituições representativas da comunidade, gratuitamente, de modo que cada cidadão brasileiro possa receber do Estado um exemplar da Constituição do Brasil.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.64"
+  },
+  {
+    "source_id": "ADCT:art.65",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 65. O Poder Legislativo regulamentará, no prazo de doze meses, o art. 220, § 4º.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.65"
+  },
+  {
+    "source_id": "ADCT:art.66",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 66. São mantidas as concessões de serviços públicos de telecomunicações atualmente em vigor, nos termos da lei.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.66"
+  },
+  {
+    "source_id": "ADCT:art.67",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 67. A União concluirá a demarcação das terras indígenas no prazo de cinco anos a partir da promulgação da Constituição. (Vide ADC 87) (Vide ADI 7582) (Vide ADI 7583) (Vide ADI 7586)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.67"
+  },
+  {
+    "source_id": "ADCT:art.68",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 68. Aos remanescentes das comunidades dos quilombos que estejam ocupando suas terras é reconhecida a propriedade definitiva, devendo o Estado emitir-lhes os títulos respectivos.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.68"
+  },
+  {
+    "source_id": "ADCT:art.69",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 69. Será permitido aos Estados manter consultorias jurídicas separadas de suas Procuradorias-Gerais ou Advocacias-Gerais, desde que, na data da promulgação da Constituição, tenham órgãos distintos para as respectivas funções.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.69"
+  },
+  {
+    "source_id": "ADCT:art.70",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 70. Fica mantida atual competência dos tribunais estaduais até que a mesma seja definida na Constituição do Estado, nos termos do art. 125, § 1º, da Constituição.",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.70"
+  },
+  {
+    "source_id": "ADCT:art.72",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 72. Integram o Fundo Social de Emergência: (Incluído pela Emenda Constitucional de Revisão nº 1, de 1994)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.72"
+  },
+  {
+    "source_id": "ADCT:art.72:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1.º As alíquotas e a base de cálculo previstas nos incisos III e V aplicar-se-ão a partir do primeiro dia do mês seguinte aos noventa dias posteriores à promulgação desta Emenda. (Incluído pela Emenda Constitucional de Revisão nº 1, de 1994)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.72:par.1"
+  },
+  {
+    "source_id": "ADCT:art.72:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º As parcelas de que tratam os incisos I, II, III e V serão previamente deduzidas da base de cálculo de qualquer vinculação ou participação constitucional ou legal, não se lhes aplicando o disposto nos artigos, 159, 212 e 239 da Constituição. (Redação dada pela Emenda Constitucional nº 10, de 1996)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.72:par.2"
+  },
+  {
+    "source_id": "ADCT:art.72:par.4",
+    "flag_type": "citation_check",
+    "text": "§ 4º O disposto no parágrafo anterior não se aplica aos recursos previstos nos Artigos 158, II e 159 da Constituição. (Redação dada pela Emenda Constitucional nº 10, de 1996)",
+    "extracted_refs": [
+      "parágrafo anterior",
+      "Artigos 158"
+    ]
+  },
+  {
+    "source_id": "ADCT:art.73",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 73. Na regulação do Fundo Social de Emergência não poderá ser utilizado o instrumento previsto no inciso V do art. 59 da Constituição. (Incluído pela Emenda Constitucional de Revisão nº 1, de 1994)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.73"
+  },
+  {
+    "source_id": "ADCT:art.74",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 74. A União poderá instituir contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira. (Incluído pela Emenda Constitucional nº 12, de 1996)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.74"
+  },
+  {
+    "source_id": "ADCT:art.74:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º A alíquota da contribuição de que trata este artigo não excederá a vinte e cinco centésimos por cento, facultado ao Poder Executivo reduzi-la ou restabelecê-la, total ou parcialmente, nas condições e limites fixados em lei. (Incluído pela Emenda Constitucional nº 12, de 1996)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.74:par.1"
+  },
+  {
+    "source_id": "ADCT:art.74:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º A contribuição de que trata este artigo não se aplica o disposto nos arts. 153, § 5º, e 154, I, da Constituição. (Incluído pela Emenda Constitucional nº 12, de 1996)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.74:par.2"
+  },
+  {
+    "source_id": "ADCT:art.75",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 75. É prorrogada, por trinta e seis meses, a cobrança da contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira de que trata o art. 74, instituída pela Lei nº 9.311, de 24 de outubro de 1996 , modificada pela Lei nº 9.539, de 12 de dezembro de 1997 , cuja vigência é também prorrogada por idêntico prazo. (Incluído pela Emenda Constitucional nº 21, de 1999)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.75"
+  },
+  {
+    "source_id": "ADCT:art.76",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 76. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) da arrecadação da União relativa às contribuições sociais, sem prejuízo do pagamento das despesas do Regime Geral de Previdência Social, às contribuições de intervenção no domínio econômico, às taxas e às receitas patrimoniais, já instituídas ou que vierem a ser criadas até a referida data. (Redação dada pela Emenda Constitucional nº 135, de 2024)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.76"
+  },
+  {
+    "source_id": "ADCT:art.77",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 77. Até o exercício financeiro de 2004, os recursos mínimos aplicados nas ações e serviços públicos de saúde serão equivalentes: (Incluído pela Emenda Constitucional nº 29, de 2000)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.77"
+  },
+  {
+    "source_id": "ADCT:art.77:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º Os Estados, o Distrito Federal e os Municípios que apliquem percentuais inferiores aos fixados nos incisos II e III deverão elevá-los gradualmente, até o exercício financeiro de 2004, reduzida a diferença à razão de, pelo menos, um quinto por ano, sendo que, a partir de 2000, a aplicação será de pelo menos sete por cento. (Incluído pela Emenda Constitucional nº 29, de 2000)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.77:par.1"
+  },
+  {
+    "source_id": "ADCT:art.77:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º Dos recursos da União apurados nos termos deste artigo, quinze por cento, no mínimo, serão aplicados nos Municípios, segundo o critério populacional, em ações e serviços básicos de saúde, na forma da lei. (Incluído pela Emenda Constitucional nº 29, de 2000)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.77:par.2"
+  },
+  {
+    "source_id": "ADCT:art.77:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º Os recursos dos Estados, do Distrito Federal e dos Municípios destinados às ações e serviços públicos de saúde e os transferidos pela União para a mesma finalidade serão aplicados por meio de Fundo de Saúde que será acompanhado e fiscalizado por Conselho de Saúde, sem prejuízo do disposto no art. 74 da Constituição Federal. (Incluído pela Emenda Constitucional nº 29, de 2000)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.77:par.3"
+  },
+  {
+    "source_id": "ADCT:art.77:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º Na ausência da lei complementar a que se refere o art. 198, § 3º, a partir do exercício financeiro de 2005, aplicar-se-á à União, aos Estados, ao Distrito Federal e aos Municípios o disposto neste artigo. (Incluído pela Emenda Constitucional nº 29, de 2000)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.77:par.4"
+  },
+  {
+    "source_id": "ADCT:art.79",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 79. É instituído, para vigorar até o ano de 2010, no âmbito do Poder Executivo Federal, o Fundo de Combate e Erradicação da Pobreza, a ser regulado por lei complementar com o objetivo de viabilizar a todos os brasileiros acesso a níveis dignos de subsistência, cujos recursos serão aplicados em ações suplementares de nutrição, habitação, educação, saúde, reforço de renda familiar e outros programas de relevante interesse social voltados para melhoria da qualidade de vida. (Incluído pela Emenda Constitucional nº 31, de 2000) (Vide Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 67, de 2010)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.79"
+  },
+  {
+    "source_id": "ADCT:art.79:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. O Fundo previsto neste artigo terá Conselho Consultivo e de Acompanhamento que conte com a participação de representantes da sociedade civil, nos termos da lei. (Incluído pela Emenda Constitucional nº 31, de 2000)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.79:par.unico"
+  },
+  {
+    "source_id": "ADCT:art.80",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 80. Compõem o Fundo de Combate e Erradicação da Pobreza: (Incluído pela Emenda Constitucional nº 31, de 2000) (Vide Emenda Constitucional nº 67, de 2010)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.80"
+  },
+  {
+    "source_id": "ADCT:art.81",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 81. É instituído Fundo constituído pelos recursos recebidos pela União em decorrência da desestatização de sociedades de economia mista ou empresas públicas por ela controladas, direta ou indiretamente, quando a operação envolver a alienação do respectivo controle acionário a pessoa ou entidade não integrante da Administração Pública, ou de participação societária remanescente após a alienação, cujos rendimentos, gerados a partir de 18 de junho de 2002, reverterão ao Fundo de Combate e Erradicação de Pobreza. (Incluído pela Emenda Constitucional nº 31, de 2000) (Vide Emenda Constitucional nº 67, de 2010)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.81"
+  },
+  {
+    "source_id": "ADCT:art.82",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 82. Os Estados, o Distrito Federal e os Municípios devem instituir Fundos de Combate à Pobreza, com os recursos de que trata este artigo e outros que vierem a destinar, devendo os referidos Fundos ser geridos por entidades que contem com a participação da sociedade civil. (Incluído pela Emenda Constitucional nº 31, de 2000)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.82"
+  },
+  {
+    "source_id": "ADCT:art.83",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 83. Lei federal definirá os produtos e serviços supérfluos a que se referem os arts. 80, II, e 82, § 2º. (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.83"
+  },
+  {
+    "source_id": "ADCT:art.88",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 88. Enquanto lei complementar não disciplinar o disposto nos incisos I e III do § 3º do art. 156 da Constituição Federal, o imposto a que se refere o inciso III do caput do mesmo artigo: (Incluído pela Emenda Constitucional nº 37, de 2002)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.88"
+  },
+  {
+    "source_id": "ADCT:art.89",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 89. Os integrantes da carreira policial militar e os servidores municipais do ex-Território Federal de Rondônia que, comprovadamente, se encontravam no exercício regular de suas funções prestando serviço àquele ex-Território na data em que foi transformado em Estado, bem como os servidores e os policiais militares alcançados pelo disposto no art. 36 da Lei Complementar nº 41, de 22 de dezembro de 1981 , e aqueles admitidos regularmente nos quadros do Estado de Rondônia até a data de posse do primeiro Governador eleito, em 15 de março de 1987, constituirão, mediante opção, quadro em extinção da administração federal, assegurados os direitos e as vantagens a eles inerentes, vedado o pagamento, a qualquer título, de diferenças remuneratórias. (Redação dada pela Emenda Constitucional nº 60, de 2009)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.89"
+  },
+  {
+    "source_id": "ADCT:art.93",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 93. A vigência do disposto no art. 159, III, e § 4º, iniciará somente após a edição da lei de que trata o referido inciso III. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.93"
+  },
+  {
+    "source_id": "ADCT:art.94",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 94. Os regimes especiais de tributação para microempresas e empresas de pequeno porte próprios da União, dos Estados, do Distrito Federal e dos Municípios cessarão a partir da entrada em vigor do regime previsto no art. 146, III, d, da Constituição. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.94"
+  },
+  {
+    "source_id": "ADCT:art.95",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 95. Os nascidos no estrangeiro entre 7 de junho de 1994 e a data da promulgação desta Emenda Constitucional, filhos de pai brasileiro ou mãe brasileira, poderão ser registrados em repartição diplomática ou consular brasileira competente ou em ofício de registro, se vierem a residir na República Federativa do Brasil. (Incluído pela Emenda Constitucional nº 54, de 2007)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.95"
+  },
+  {
+    "source_id": "ADCT:art.96",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 96. Ficam convalidados os atos de criação, fusão, incorporação e desmembramento de Municípios, cuja lei tenha sido publicada até 31 de dezembro de 2006, atendidos os requisitos estabelecidos na legislação do respectivo Estado à época de sua criação. (Incluído pela Emenda Constitucional nº 57, de 2008).",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.96"
+  },
+  {
+    "source_id": "ADCT:art.97",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 97. Até que seja editada a lei complementar de que trata o § 15 do art. 100 da Constituição Federal, os Estados, o Distrito Federal e os Municípios que, na data de publicação desta Emenda Constitucional, estejam em mora na quitação de precatórios vencidos, relativos às suas administrações direta e indireta, inclusive os emitidos durante o período de vigência do regime especial instituído por este artigo, farão esses pagamentos de acordo com as normas a seguir estabelecidas, sendo inaplicável o disposto no art. 100 desta Constituição Federal, exceto em seus §§ 2º, 3º, 9º, 10, 11, 12, 13 e 14, e sem prejuízo dos acordos de juízos conciliatórios já formalizados na data de promulgação desta Emenda Constitucional. (Incluído pela Emenda Constitucional nº 62, de 2009) (Vide Emenda Constitucional nº 62, de 2009)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.97"
+  },
+  {
+    "source_id": "ADCT:art.98",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 98. O número de defensores públicos na unidade jurisdicional será proporcional à efetiva demanda pelo serviço da Defensoria Pública e à respectiva população. (Incluído pela Emenda Constitucional nº 80, de 2014)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.98"
+  },
+  {
+    "source_id": "ADCT:art.98:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º No prazo de 8 (oito) anos, a União, os Estados e o Distrito Federal deverão contar com defensores públicos em todas as unidades jurisdicionais, observado o disposto no caput deste artigo. (Incluído pela Emenda Constitucional nº 80, de 2014)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.98:par.1"
+  },
+  {
+    "source_id": "ADCT:art.98:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º Durante o decurso do prazo previsto no § 1º deste artigo, a lotação dos defensores públicos ocorrerá, prioritariamente, atendendo as regiões com maiores índices de exclusão social e adensamento populacional. (Incluído pela Emenda Constitucional nº 80, de 2014)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.98:par.2"
+  },
+  {
+    "source_id": "ADCT:art.99",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 99. Para efeito do disposto no inciso VII do § 2º do art. 155, no caso de operações e prestações que destinem bens e serviços a consumidor final não contribuinte localizado em outro Estado, o imposto correspondente à diferença entre a alíquota interna e a interestadual será partilhado entre os Estados de origem e de destino, na seguinte proporção: (Incluído pela Emenda Constitucional nº 87, de 2015)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.99"
+  },
+  {
+    "source_id": "ADCT:art.100",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 100. Até que entre em vigor a lei complementar de que trata o inciso II do § 1º do art. 40 da Constituição Federal , os Ministros do Supremo Tribunal Federal, dos Tribunais Superiores e do Tribunal de Contas da União aposentar-se-ão, compulsoriamente, aos 75 (setenta e cinco) anos de idade, nas condições do art. 52 da Constituição Federal . (Incluído pela Emenda Constitucional nº 88, de 2015)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.100"
+  },
+  {
+    "source_id": "ADCT:art.101",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 101. Os Estados, o Distrito Federal e os Municípios que, em 25 de março de 2015, se encontravam em mora no pagamento de seus precatórios quitarão, até 31 de dezembro de 2029, seus débitos vencidos e os que vencerão dentro desse período, atualizados pelo Índice Nacional de Preços ao Consumidor Amplo Especial (IPCA-E), ou por outro índice que venha a substituí-lo, depositando mensalmente em conta especial do Tribunal de Justiça local, sob única e exclusiva administração deste, 1/12 (um doze avos) do valor calculado percentualmente sobre suas receitas correntes líquidas apuradas no segundo mês anterior ao mês de pagamento, em percentual suficiente para a quitação de seus débitos e, ainda que variável, nunca inferior, em cada exercício, ao percentual praticado na data da entrada em vigor do regime especial a que se refere este artigo, em conformidade com plano de pagamento a ser anualmente apresentado ao Tribunal de Justiça local. (Redação dada pela Emenda Constitucional nº 109, de 2021)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.101"
+  },
+  {
+    "source_id": "ADCT:art.113",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 113. A proposição legislativa que crie ou altere despesa obrigatória ou renúncia de receita deverá ser acompanhada da estimativa do seu impacto orçamentário e financeiro. (Incluído pela Emenda Constitucional nº 95, de 2016)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.113"
+  },
+  {
+    "source_id": "ADCT:art.115",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 115. Fica excepcionalmente autorizado o parcelamento das contribuições previdenciárias e dos demais débitos dos Estados, do Distrito Federal e dos Municípios, incluídas suas autarquias e fundações, com os respectivos regimes próprios de previdência social, com vencimento até 31 de agosto de 2025, inclusive os parcelados anteriormente, no prazo máximo de 300 (trezentas) prestações mensais, mediante autorização em lei específica do ente federativo, desde que comprovem, em até 15 (quinze) meses após a data da promulgação da alteração deste caput, ter aderido ao Programa de Regularidade Previdenciária junto ao Ministério da Previdência Social e alterado a respectiva legislação do regime próprio de previdência social para atendimento das seguintes condições, cumulativamente: (Redação dada pela Emenda Constitucional nº 136, de 2025)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.115"
+  },
+  {
+    "source_id": "ADCT:art.115:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º Ato do Ministério da Previdência Social, no âmbito de suas competências, definirá os critérios para o parcelamento previsto neste artigo, inclusive quanto ao cumprimento do disposto nos incisos I, II, III e IV do caput deste artigo e à adesão ao Programa de Regularidade Previdenciária, que contemplará prazos e condições diferenciados para o cumprimento das exigências do Certificado de Regularidade Previdenciária e para a busca do equilíbrio financeiro e atuarial dos regimes próprios, bem como disponibilizará as informações aos entes federativos subnacionais sobre o montante das dívidas, as formas de parcelamento, os juros e os encargos incidentes, de modo a possibilitar o acompanhamento da evolução desses débitos. (Incluído pela Emenda Constitucional nº 136, de 2025)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.115:par.1"
+  },
+  {
+    "source_id": "ADCT:art.115:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º O ente federativo que não comprovar o atendimento das condições cumulativas previstas no caput deste artigo em até 15 (quinze) meses após a data da promulgação deste parágrafo terá seu parcelamento suspenso e não poderá renegociar a respectiva dívida até ulterior cumprimento das condições. (Incluído pela Emenda Constitucional nº 136, de 2025)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.115:par.2"
+  },
+  {
+    "source_id": "ADCT:art.116",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 116. Fica excepcionalmente autorizado o parcelamento dos débitos decorrentes de contribuições previdenciárias dos Municípios, incluídas suas autarquias e fundações, com o Regime Geral de Previdência Social, com vencimento até 31 de agosto de 2025, ainda que em fase de execução fiscal ajuizada, inclusive os decorrentes do descumprimento de obrigações acessórias e os que tenham sido objeto de parcelamento anterior não integralmente quitado, no prazo máximo de 300 (trezentas) prestações mensais. (Redação dada pela Emenda Constitucional nº 136, de 2025)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.116"
+  },
+  {
+    "source_id": "ADCT:art.118",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 118. Os limites, as condições, as normas de acesso e os demais requisitos para o atendimento do disposto no parágrafo único do art. 6º e no inciso VI do caput do art. 203 da Constituição Federal serão determinados, na forma da lei e respectivo regulamento, até 31 de dezembro de 2022, dispensada, exclusivamente no exercício de 2022, a observância das limitações legais quanto à criação, à expansão ou ao aperfeiçoamento de ação governamental que acarrete aumento de despesa no referido exercício. (Incluído pela Emenda Constitucional nº 114, de 2021)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.118"
+  },
+  {
+    "source_id": "ADCT:art.119",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 119. Em decorrência do estado de calamidade pública provocado pela pandemia da Covid-19, os Estados, o Distrito Federal, os Municípios e os agentes públicos desses entes federados não poderão ser responsabilizados administrativa, civil ou criminalmente pelo descumprimento, exclusivamente nos exercícios financeiros de 2020 e 2021, do disposto no caput do art. 212 da Constituição Federal . (Incluído pela Emenda Constitucional nº 119, de 2022)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.119"
+  },
+  {
+    "source_id": "ADCT:art.119:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. Para efeitos do disposto no caput deste artigo, o ente deverá complementar na aplicação da manutenção e desenvolvimento do ensino, até o exercício financeiro de 2023, a diferença a menor entre o valor aplicado, conforme informação registrada no sistema integrado de planejamento e orçamento, e o valor mínimo exigível constitucionalmente para os exercícios de 2020 e 2021. (Incluído pela Emenda Constitucional nº 119, de 2022)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.119:par.unico"
+  },
+  {
+    "source_id": "ADCT:art.120",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 120. Fica reconhecido, no ano de 2022, o estado de emergência decorrente da elevação extraordinária e imprevisível dos preços do petróleo, combustíveis e seus derivados e dos impactos sociais dela decorrentes. (Incluído pela Emenda Constitucional nº 123, de 2022)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.120"
+  },
+  {
+    "source_id": "ADCT:art.121",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 121. As contas referentes aos patrimônios acumulados de que trata o § 2º do art. 239 da Constituição Federal cujos recursos não tenham sido reclamados por prazo superior a 20 (vinte) anos serão encerradas após o prazo de 60 (sessenta) dias da publicação de aviso no Diário Oficial da União, ressalvada reivindicação por eventual interessado legítimo dentro do referido prazo. (Incluído pela Emenda Constitucional nº 126, de 2022)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.121"
+  },
+  {
+    "source_id": "ADCT:art.122",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 122. As transferências financeiras realizadas pelo Fundo Nacional de Saúde e pelo Fundo Nacional de Assistência Social diretamente aos fundos de saúde e assistência social estaduais, municipais e distritais, para enfrentamento da pandemia da Covid-19, poderão ser executadas pelos entes federativos até 31 de dezembro de 2023. (Incluído pela Emenda Constitucional nº 126, de 2022)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.122"
+  },
+  {
+    "source_id": "ADCT:art.123",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 123. Todos os termos de credenciamentos, contratos, aditivos e outras formas de ajuste de permissão lotérica, em vigor, indistintamente, na data de publicação deste dispositivo, destinados a viabilizar a venda de serviços lotéricos, disciplinados em lei ou em outros instrumentos de alcance específico, terão assegurado prazo de vigência adicional, contado do término do prazo do instrumento vigente, independentemente da data de seu termo inicial. (Incluído pela Emenda Constitucional nº 129, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.123"
+  },
+  {
+    "source_id": "ADCT:art.125",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 125. Em 2026, o imposto previsto no art. 156-A será cobrado à alíquota estadual de 0,1% (um décimo por cento), e a contribuição prevista no art. 195, V, ambos da Constituição Federal, será cobrada à alíquota de 0,9% (nove décimos por cento). (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.125"
+  },
+  {
+    "source_id": "ADCT:art.125:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º O montante recolhido na forma do caput será compensado com o valor devido das contribuições previstas no art. 195, I, \"b\", e IV, e da contribuição para o Programa de Integração Social a que se refere o art. 239, ambos da Constituição Federal. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.125:par.1"
+  },
+  {
+    "source_id": "ADCT:art.125:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º Caso o contribuinte não possua débitos suficientes para efetuar a compensação de que trata o § 1º, o valor recolhido poderá ser compensado com qualquer outro tributo federal ou ser ressarcido em até 60 (sessenta) dias, mediante requerimento. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.125:par.2"
+  },
+  {
+    "source_id": "ADCT:art.125:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º A arrecadação do imposto previsto no art. 156-A da Constituição Federal decorrente do disposto no caput deste artigo não observará as vinculações, repartições e destinações previstas na Constituição Federal, devendo ser aplicada, integral e sucessivamente, para: (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.125:par.3"
+  },
+  {
+    "source_id": "ADCT:art.125:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º Durante o período de que trata o caput , os sujeitos passivos que cumprirem as obrigações acessórias relativas aos tributos referidos no caput poderão ser dispensados do seu recolhimento, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.125:par.4"
+  },
+  {
+    "source_id": "ADCT:art.126",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 126. A partir de 2027: (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.126"
+  },
+  {
+    "source_id": "ADCT:art.127",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 127. Em 2027 e 2028, o imposto previsto no art. 156-A da Constituição Federal será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento) e à alíquota municipal de 0,05% (cinco centésimos por cento). (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.127"
+  },
+  {
+    "source_id": "ADCT:art.128",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 128. De 2029 a 2032, as alíquotas dos impostos previstos nos arts. 155, II, e 156, III, da Constituição Federal, serão fixadas nas seguintes proporções das alíquotas fixadas nas respectivas legislações: (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.128"
+  },
+  {
+    "source_id": "ADCT:art.128:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - 9/10 (nove décimos), em 2029; (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.128:inc.I"
+  },
+  {
+    "source_id": "ADCT:art.128:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - 8/10 (oito décimos), em 2030; (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.128:inc.II"
+  },
+  {
+    "source_id": "ADCT:art.128:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º Os benefícios ou os incentivos fiscais ou financeiros relativos aos impostos previstos nos arts. 155, II, e 156, III, da Constituição Federal não alcançados pelo disposto no caput deste artigo serão reduzidos na mesma proporção. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.128:par.1"
+  },
+  {
+    "source_id": "ADCT:art.128:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.128:par.2"
+  },
+  {
+    "source_id": "ADCT:art.128:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º Ficam mantidos em sua integralidade, até 31 de dezembro de 2032, os percentuais utilizados para calcular os benefícios ou incentivos fiscais ou financeiros já reduzidos por força da redução das alíquotas, em decorrência do disposto no caput . (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.128:par.3"
+  },
+  {
+    "source_id": "ADCT:art.129",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 129. Ficam extintos, a partir de 2033, os impostos previstos nos arts. 155, II, e 156, III, da Constituição Federal. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.129"
+  },
+  {
+    "source_id": "ADCT:art.130",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 130. Resolução do Senado Federal fixará, para todas as esferas federativas, as alíquotas de referência dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal, observados a forma de cálculo e os limites previstos em lei complementar, de forma a assegurar: (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.130"
+  },
+  {
+    "source_id": "ADCT:art.131",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 131. De 2029 a 2077, o produto da arrecadação dos Estados, do Distrito Federal e dos Municípios com o imposto de que trata o art. 156-A da Constituição Federal será distribuído a esses entes federativos conforme o disposto neste artigo. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.131"
+  },
+  {
+    "source_id": "ADCT:art.133",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 133. Os tributos de que tratam os arts. 153, IV, 155, II, 156, III, e 195, I, \"b\", e IV, e a contribuição para o Programa de Integração Social a que se refere o art. 239 não integrarão a base de cálculo do imposto de que trata o art. 156-A e da contribuição de que trata o art. 195, V, todos da Constituição Federal. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.133"
+  },
+  {
+    "source_id": "ADCT:art.134",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 134. Os saldos credores relativos ao imposto previsto no art. 155, II, da Constituição Federal , existentes ao final de 2032 serão aproveitados pelos contribuintes na forma deste artigo e nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.134"
+  },
+  {
+    "source_id": "ADCT:art.134:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º O disposto neste artigo alcança os saldos credores cujos aproveitamento ou ressarcimento sejam admitidos pela legislação em vigor em 31 de dezembro de 2032 e que tenham sido homologados pelos respectivos entes federativos, observadas as seguintes diretrizes: (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.134:par.1"
+  },
+  {
+    "source_id": "ADCT:art.134:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º Aplica-se o disposto neste artigo também aos créditos reconhecidos após o prazo previsto no caput . (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.134:par.2"
+  },
+  {
+    "source_id": "ADCT:art.134:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º O saldo dos créditos homologados será informado pelos Estados e pelo Distrito Federal ao Comitê Gestor do Imposto sobre Bens e Serviços para que seja compensado com o imposto de que trata o art. 156-A da Constituição Federal : (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.134:par.3"
+  },
+  {
+    "source_id": "ADCT:art.134:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º O Comitê Gestor do Imposto sobre Bens e Serviços deduzirá do produto da arrecadação do imposto previsto no art. 156-A devido ao respectivo ente federativo o valor compensado na forma do § 3º, o qual não comporá base de cálculo para fins do disposto nos arts. 158, IV, 198, § 2º, 204, parágrafo único, 212, 212-A, II, e 216, § 6º, todos da Constituição Federal. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.134:par.4"
+  },
+  {
+    "source_id": "ADCT:art.135",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 135. Lei complementar disciplinará a forma de utilização dos créditos, inclusive presumidos, do imposto de que trata o art. 153, IV, e das contribuições de que tratam o art. 195, I, \"b\", e IV, e da contribuição para o Programa de Integração Social a que se refere o art. 239, todos da Constituição Federal, não apropriados ou não utilizados até a extinção, mantendo-se, apenas para os créditos que cumpram os requisitos estabelecidos na legislação vigente na data da extinção de tais tributos, a permissão para compensação com outros tributos federais, inclusive com a contribuição prevista no inciso V do caput do art. 195 da Constituição Federal, ou ressarcimento em dinheiro. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.135"
+  },
+  {
+    "source_id": "ADCT:art.136",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 136. Os Estados que possuíam, em 30 de abril de 2023, fundos destinados a investimentos em obras de infraestrutura e habitação e financiados por contribuições sobre produtos primários e semielaborados estabelecidas como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado, relativos ao imposto de que trata o art. 155, II, da Constituição Federal , poderão instituir contribuições semelhantes, não vinculadas ao referido imposto, observado que: (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.136"
+  },
+  {
+    "source_id": "ADCT:art.137",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 137. Os saldos financeiros dos recursos transferidos pelo Fundo Nacional de Saúde e pelo Fundo Nacional de Assistência Social, para enfrentamento da pandemia de Covid-19 no período de 2020 a 2022, aos fundos de saúde e assistência social estaduais, municipais e do Distrito Federal poderão ser aplicados, até 31 de dezembro de 2024, para o custeio de ações e serviços públicos de saúde e de assistência social, observadas, respectivamente, as diretrizes emanadas do Sistema Único de Saúde e do Sistema Único de Assistência Social. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.137"
+  },
+  {
+    "source_id": "ADCT:art.138",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 138. Até 2032, qualquer criação, alteração ou prorrogação de vinculação legal ou constitucional de receitas a despesas, inclusive na hipótese de aplicação mínima de montante de recursos, não poderá resultar em crescimento anual da respectiva despesa primária superior à variação do limite de despesas primárias, na forma prevista na lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022 . (Incluído pela Emenda Constitucional nº 135, de 2024)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.138"
+  },
+  {
+    "source_id": "ADCT:art.139",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 139. É vedada: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.139"
+  },
+  {
+    "source_id": "ADCT:art.139:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - a imposição de quaisquer limites à execução da programação orçamentária e financeira relativa às fontes vinculadas aos fundos a que se refere o § 11 do art. 144 da Constituição Federal e ao Fundo para Aparelhamento e Operacionalização das Atividades-fim da Polícia Federal (Funapol), de que trata a Lei Complementar nº 89, de 18 de fevereiro de 1997 , exceto quando houver frustração na arrecadação das receitas correspondentes; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.139:inc.I"
+  },
+  {
+    "source_id": "ADCT:art.139:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - a alocação orçamentária dos valores provenientes de fontes vinculadas aos fundos a que se refere o inciso I deste caput em reservas de contingência de natureza primária ou financeira; e (Incluído pela Emenda Constitucional nº 142, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.139:inc.II"
+  },
+  {
+    "source_id": "ADCT:art.139:inc.III",
+    "flag_type": "duplicate_numbering",
+    "text": "III - a transposição dos recursos dos fundos a que se refere o inciso I deste caput, inclusive equivalentes em âmbito estadual e distrital, para o Tesouro do respectivo ente federativo, ficando o saldo creditado à conta do próprio fundo ao final do exercício. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.139:inc.III"
+  },
+  {
+    "source_id": "ADCT:art.140",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 140. Em cada exercício, o montante equivalente a 10% (dez por cento) do superávit financeiro do Fundo Social, de que trata a Lei nº 12.351, de 22 de dezembro de 2010 , apurado até 31 de dezembro do exercício anterior, será destinado aos fundos de que trata o § 11 do art. 144 da Constituição Federal na modalidade não reembolsável. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: ADCT:art.140"
+  },
+  {
+    "source_id": "EC132:art.2:q25.art.92-B",
+    "flag_type": "citation_check",
+    "text": "\"Art. 92-B. As leis instituidoras dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal estabelecerão os mecanismos necessários, com ou sem contrapartidas, para manter, em caráter geral, o diferencial competitivo assegurado à Zona Franca de Manaus pelos arts. 40 e 92-A e às áreas de livre comércio existentes em 31 de maio de 2023, nos níveis estabelecidos pela legislação relativa aos tributos extintos a que se referem os arts. 126 a 129, todos deste Ato das Disposições Constitucionais Transitórias.",
+    "extracted_refs": [
+      "arts. 40",
+      "arts. 156-A",
+      "arts. 126",
+      "Art. 92-B"
+    ]
+  },
+  {
+    "source_id": "EC132:art.19",
+    "flag_type": "citation_check",
+    "text": "Art. 19. Os projetos habilitados à fruição dos benefícios estabelecidos pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997 , e pelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999 , farão jus, até 31 de dezembro de 2032, a crédito presumido da contribuição prevista no art. 195, V, da Constituição Federal.",
+    "extracted_refs": [
+      "Art. 19",
+      "art. 195",
+      "arts. 1º",
+      "art. 11-C"
+    ]
+  },
+  {
+    "source_id": "EC132:art.19:par.1:inc.II:al.a",
+    "flag_type": "citation_check",
+    "text": "a) a projetos aprovados até 31 de dezembro de 2024 de pessoas jurídicas habilitadas à fruição dos benefícios estabelecidos pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997 , e pelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999, na data de promulgação desta Emenda Constitucional;",
+    "extracted_refs": [
+      "art. 11-C",
+      "arts. 1º"
+    ]
+  },
+  {
+    "source_id": "EC132:art.19:par.1:inc.IV",
+    "flag_type": "citation_check",
+    "text": "IV - equivalerá ao nível de benefício estabelecido, para o ano de 2025, pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997, e pelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999 ; e",
+    "extracted_refs": [
+      "art. 11-C",
+      "arts. 1º"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.1:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - operações com:",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.1:inc.I"
+  },
+  {
+    "source_id": "LCP214:art.1:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - fornecimento:",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.1:inc.II"
+  },
+  {
+    "source_id": "LCP214:art.1:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º As operações não onerosas com bens ou com serviços serão tributadas nas hipóteses expressamente previstas nesta Lei Complementar.",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.1:par.1"
+  },
+  {
+    "source_id": "LCP214:art.1:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º Para fins do disposto neste artigo, considera-se operação onerosa com bens ou com serviços qualquer fornecimento com contraprestação, incluindo o decorrente de:",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.1:par.2"
+  },
+  {
+    "source_id": "LCP214:art.1:par.3",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 3º São irrelevantes para a caracterização das operações de que trata este artigo:",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.1:par.3"
+  },
+  {
+    "source_id": "LCP214:art.7",
+    "flag_type": "duplicate_numbering",
+    "text": "Art. 7º-A. Caso seja possível a aplicação de mais de um dos seguintes institutos à mesma operação, prevalecerá a ordem de aplicação a seguir: (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.7"
+  },
+  {
+    "source_id": "LCP214:art.7:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - redução a zero de alíquota; (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.7:inc.I"
+  },
+  {
+    "source_id": "LCP214:art.7:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - suspensão com conversão em alíquota zero; (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.7:inc.II"
+  },
+  {
+    "source_id": "LCP214:art.26:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º-B. Não descaracteriza o cumprimento das exigências de que tratam os incisos do § 5º-A deste artigo a posse temporária pelo fundo de investimento de bens obtidos em decorrência de procedimentos judiciais ou extrajudiciais relativos à recuperação de ativos integrantes de sua carteira. (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.26:par.5"
+  },
+  {
+    "source_id": "LCP214:art.26:par.9",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 9º-A. Na hipótese em que os fundos de investimento sejam contribuintes do IBS e da CBS no regime regular, quando o cotista estiver sujeito à tributação pelo regime específico de serviços financeiros, nos termos do Capítulo II do Título V deste Livro, a parcela dos rendimentos percebidos pelo cotista correspondente às operações tributadas no fundo não integrará a base de cálculo do regime específico de serviços financeiros. (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.26:par.9"
+  },
+  {
+    "source_id": "LCP214:art.31:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º-A. Para fins do disposto nesta Subseção, entende-se por: (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.31:par.1"
+  },
+  {
+    "source_id": "LCP214:art.31:par.1:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - originador da transação de pagamento aquele que iniciar a transação junto ao arranjo de pagamento, podendo ser o pagador ou o recebedor dos recursos; (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.31:par.1:inc.I"
+  },
+  {
+    "source_id": "LCP214:art.31:par.1:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - transações de pagamento iniciadas pelo recebedor aquelas originadas por meio de instrução ou instrumento emitido pelo recebedor dos recursos, que define o valor do pagamento, cabendo ao pagador apenas efetivar o pagamento, ainda que parcial; e (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.31:par.1:inc.II"
+  },
+  {
+    "source_id": "LCP214:art.32:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º-A. Nas transações de pagamento iniciadas pelo recebedor, esse poderá optar por não transmitir ao prestador de serviço de pagamento a informação a que se refere o inciso I do § 1º deste artigo, hipótese em que o fornecedor ou a plataforma digital deverá incluir no documento fiscal eletrônico informações que permitam a vinculação da operação com a transação de pagamento. (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.32:par.2"
+  },
+  {
+    "source_id": "LCP214:art.33:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º-A. A originação de transação de pagamento relativa à operação com bem ou com serviço sem a identificação dos valores do IBS e da CBS, nos termos do inciso II do § 1º do art. 32 desta Lei Complementar, implica opção pelo procedimento simplificado de que trata este artigo. (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.33:par.2"
+  },
+  {
+    "source_id": "LCP214:art.80:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º-A. Considera-se consumo no exterior de serviço ou de bem imaterial, inclusive direitos, o fornecimento: (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.80:par.1"
+  },
+  {
+    "source_id": "LCP214:art.80:par.1:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - cujo local da operação não seja no País, nos termos dos incisos II a IX do caput do art. 11 desta Lei Complementar; ou (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.80:par.1:inc.I"
+  },
+  {
+    "source_id": "LCP214:art.80:par.1:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - em que o adquirente e o destinatário sejam residentes ou domiciliados no exterior, nos demais casos. (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.80:par.1:inc.II"
+  },
+  {
+    "source_id": "LCP214:art.89:par.3:inc.II",
+    "flag_type": "citation_check",
+    "text": "II - até a data estabelecida pelo art. 92-A do Ato das Disposições Constitucionais Transitórias , aos bens importados temporariamente e para utilização econômica por empresas que se enquadrem nas disposições do Decreto-Lei nº 288, de 28 de fevereiro de 1967 , durante o período de sua permanência na Zona Franca de Manaus, os quais serão submetidos ao regime de admissão temporária com suspensão total do pagamento dos tributos.",
+    "extracted_refs": [
+      "art. 92-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.161:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - prestação de serviços de elaboração de projetos arquitetônicos, urbanísticos, paisagísticos, ambientais, ecológicos, de engenharia, de infraestruturas e de mitigação de riscos e seus correspondentes projetos executivos;",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.161:inc.I"
+  },
+  {
+    "source_id": "LCP214:art.161:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - prestação de serviços de execução por administração, gerenciamento, coordenação, empreitada ou subempreitada de construção civil, de todas as obras e serviços de edificações e de urbanização, de infraestruturas e outras obras semelhantes, inclusive serviços auxiliares ou complementares típicos da construção civil;",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.161:inc.II"
+  },
+  {
+    "source_id": "LCP214:art.161:inc.III",
+    "flag_type": "duplicate_numbering",
+    "text": "III - prestação de serviços de reparação, restauração, conservação e reforma de imóveis;",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.161:inc.III"
+  },
+  {
+    "source_id": "LCP214:art.252:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º-A. Nas permutas entre imóveis realizadas entre contribuinte do regime regular do IBS e da CBS e não contribuinte do regime regular: (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.252:par.5"
+  },
+  {
+    "source_id": "LCP214:art.252:par.5:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - não será constituído redutor de ajuste para o imóvel recebido em permuta pelo não contribuinte do regime regular; e (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.252:par.5:inc.I"
+  },
+  {
+    "source_id": "LCP214:art.252:par.5:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - o valor do redutor de ajuste do imóvel recebido em permuta pelo contribuinte do regime regular corresponderá: (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.252:par.5:inc.II"
+  },
+  {
+    "source_id": "LCP214:art.262:par.3:inc.I",
+    "flag_type": "citation_check",
+    "text": "I - de pedido de ressarcimento, desde que o ressarcimento seja realizado diretamente em conta-corrente vinculada ao patrimônio de afetação, na forma dos arts. 31-A a 31-E da Lei nº 4.591, de 16 de dezembro de 1964 , e dos arts. 18-A a 18-E da Lei nº 6.766, de 19 de dezembro de 1979 , até a conclusão, respectivamente, da incorporação ou do parcelamento do solo; ou",
+    "extracted_refs": [
+      "arts. 18-A",
+      "arts. 31-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.309",
+    "flag_type": "citation_check",
+    "text": "Art. 309. Até 31 de dezembro de 2032, farão jus a crédito presumido da CBS, nos termos desta Lei Complementar, os projetos habilitados à fruição dos benefícios estabelecidos pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997 , e pelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999. Produção de efeitos",
+    "extracted_refs": [
+      "art. 11-C",
+      "Art. 309",
+      "arts. 1º"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.309:par.1:inc.II:al.a",
+    "flag_type": "citation_check",
+    "text": "a) projetos aprovados até 31 de dezembro de 2024, de pessoas jurídicas que, em 20 de dezembro de 2023, estavam habilitadas à fruição dos benefícios estabelecidos pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997 , e pelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999 ; e",
+    "extracted_refs": [
+      "art. 11-C",
+      "arts. 1º"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.311",
+    "flag_type": "citation_check",
+    "text": "Art. 311. Em relação aos projetos habilitados à fruição dos benefícios estabelecidos pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997 , o crédito presumido de que trata o art. 309 desta Lei Complementar será calculado mediante a aplicação dos seguintes percentuais sobre o valor das vendas no mercado interno, em cada mês, dos produtos constantes nos projetos de que trata o art. 309, fabricados ou montados nos estabelecimentos incentivados: Produção de efeitos",
+    "extracted_refs": [
+      "art. 11-C",
+      "Art. 311",
+      "art. 309"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.316",
+    "flag_type": "citation_check",
+    "text": "Art. 316. Ficam prorrogados, até 31 de dezembro de 2026, os benefícios do IPI instituídos pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997 , e pelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999 , nos termos previstos nas referidas normas e neste artigo.",
+    "extracted_refs": [
+      "art. 11-C",
+      "arts. 1º",
+      "Art. 316"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.316:par.2",
+    "flag_type": "citation_check",
+    "text": "§ 2º O crédito presumido estabelecido pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997 , será equivalente ao resultado da aplicação das alíquotas previstas no art. 1º da Lei nº 10.485, de 3 de julho de 2002 , sobre o valor das vendas no mercado interno, em cada mês, dos produtos constantes dos projetos aprovados para fruição do benefício, multiplicado por 0,75 (setenta e cinco centésimos).",
+    "extracted_refs": [
+      "art. 1º",
+      "art. 11-C"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.388",
+    "flag_type": "citation_check",
+    "text": "Art. 388. Poderá ser beneficiário da compensação de que trata o art. 384 desta Lei Complementar o titular de benefício oneroso habilitado pela RFB, exceto o benefício oneroso que, nos termos da Emenda Constitucional nº 132, de 20 de dezembro de 2023 , seja alcançado por compensação prevista nos §§ 2º e 6º, todos do art. 92-B do ADCT , ou, ainda, por qualquer outra forma de compensação prevista na Constituição Federal , mesmo que parcial.",
+    "extracted_refs": [
+      "art. 384",
+      "art. 92-B",
+      "Art. 388"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.415:par.unico",
+    "flag_type": "duplicate_numbering",
+    "text": "Parágrafo único. Para fins do disposto no caput , consideram-se partes relacionadas aquelas definidas no §§ 2º a 5º do art. 5º desta Lei Complementar.",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.415:par.unico"
+  },
+  {
+    "source_id": "LCP214:art.434:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º-A. No caso de importação de produtos fumígenos sujeitos à alíquota ad valorem do Imposto Seletivo, a base de cálculo será a maior entre a prevista na alínea “c” do inciso III do art. 414 e a prevista no § 2º deste artigo. (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.434:par.2"
+  },
+  {
+    "source_id": "LCP214:art.439",
+    "flag_type": "citation_check",
+    "text": "Art. 439. Os benefícios relativos à Zona Franca de Manaus estabelecidos neste Capítulo aplicam-se até a data estabelecida pelo art. 92-A do ADCT .",
+    "extracted_refs": [
+      "Art. 439",
+      "art. 92-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.444:par.4:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - o bem seja revendido para fora da Zona Franca de Manaus ou transferido para fora da Zona Franca de Manaus.",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.444:par.4:inc.II"
+  },
+  {
+    "source_id": "LCP214:art.454:par.2",
+    "flag_type": "citation_check",
+    "text": "§ 2º A redução a zero das alíquotas a que se refere o caput deste artigo não alcança os produtos enquadrados como bem de tecnologia da informação e comunicação, conforme regulamentação do art. 16-A da Lei nº 8.248, de 23 de outubro de 1991 .",
+    "extracted_refs": [
+      "art. 16-A",
+      "caput"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.457",
+    "flag_type": "citation_check",
+    "text": "Art. 457. O Estado do Amazonas poderá instituir contribuição de contrapartida semelhante àquelas existentes em 31 de dezembro de 2023, desde que destinadas ao financiamento do ensino superior, ao fomento da micro, pequena e média empresa e da interiorização do desenvolvimento, conforme previsão do caput do art. 92-B do ADCT da Constituição Federal, devendo observar que:",
+    "extracted_refs": [
+      "art. 92-B",
+      "Art. 457",
+      "caput"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.458",
+    "flag_type": "citation_check",
+    "text": "Art. 458. Os benefícios relativos às Áreas de Livre Comércio estabelecidos neste Capítulo aplicam-se até a data estabelecida pelo art. 92-A do ADCT.",
+    "extracted_refs": [
+      "Art. 458",
+      "art. 92-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.462:par.4:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - o bem seja revendido para fora da Área de Livre Comércio ou transferido para fora da Área de Livre Comércio.",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.462:par.4:inc.II"
+  },
+  {
+    "source_id": "LCP214:art.481:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º-A. Se uma das associações de representação de Municípios não apresentar as indicações conforme dispõe o § 5º deste artigo até 31 de outubro de 2025, a outra associação poderá indicar os representantes em seu lugar. (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.481:par.5"
+  },
+  {
+    "source_id": "LCP214:art.485",
+    "flag_type": "citation_check",
+    "text": "Art. 485. O contribuinte que realizar incorporação imobiliária submetida ao patrimônio de afetação, nos termos dos arts. 31-A a 31-E da Lei nº 4.591, de 16 de dezembro de 1964 , que tenha realizado o pedido de opção pelo regime específico instituído pelo art. 1º e tenha o pedido efetivado nos termos do art. 2º, ambos da Lei nº 10.931 de 2 de agosto de 2004 , antes de 1º de janeiro de 2029, pode optar pelo recolhimento de IBS e de CBS, da seguinte forma: (Redação dada pela Lei Complementar nº 227, de 2026)",
+    "extracted_refs": [
+      "Art. 485",
+      "art. 1º",
+      "art. 2º",
+      "arts. 31-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.501:q7.art.31-A",
+    "flag_type": "citation_check",
+    "text": "“ Art. 31-A . Em relação aos fatos geradores ocorridos de 1º de janeiro de 2029 a 31 de dezembro de 2032, as alíquotas do imposto serão reduzidas nas seguintes proporções das alíquotas previstas nas legislações dos Estados ou do Distrito Federal, vigentes em 31 de dezembro de 2028:",
+    "extracted_refs": [
+      "Art. 31-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.516:q31.art.2:par.8",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 8º-A . Dos membros da União que compõem o CGSN, 3 (três) serão representantes da Secretaria Especial da Receita Federal do Brasil e 1 (um) do Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte ou do órgão que vier a substituí-lo.",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.516:q31.art.2:par.8"
+  },
+  {
+    "source_id": "LCP214:art.516:q35.art.25-A",
+    "flag_type": "citation_check",
+    "text": "“Art. 25-A. Os dados dos documentos fiscais e declarações de qualquer espécie serão compartilhados entre as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, na forma estabelecida pelo CGSN.”",
+    "extracted_refs": [
+      "Art. 25-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.516:q36.art.25-B",
+    "flag_type": "citation_check",
+    "text": "“Art. 25-B . O MEI, definido no art. 18-A, deverá apresentar anualmente à Secretaria Especial da Receita Federal do Brasil declaração única e simplificada de informações socioeconômicas e fiscais, observados prazo e modelo aprovados pelo CGSN.",
+    "extracted_refs": [
+      "art. 18-A",
+      "Art. 25-B"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.516:q38.art.38-A",
+    "flag_type": "citation_check",
+    "text": "“Art. 38-A. ................................................................................",
+    "extracted_refs": [
+      "Art. 38-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.517:q40.art.3:par.11",
+    "flag_type": "citation_check",
+    "text": "§ 11. Na hipótese de excesso do limite previsto no art. 13-A, caso a receita bruta auferida pela empresa durante o ano-calendário de início de atividade ultrapasse 1/12 (um doze avos) do limite estabelecido multiplicado pelo número de meses de funcionamento nesse período, a empresa não poderá recolher o ICMS, o ISS e o IBS na forma do Simples Nacional, com efeitos retroativos ao início de suas atividades.",
+    "extracted_refs": [
+      "art. 13-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.517:q42.art.13-A",
+    "flag_type": "citation_check",
+    "text": "“Art. 13-A. Para efeito de recolhimento do ICMS, do ISS e do IBS no Simples Nacional, o limite máximo de que trata o inciso II do caput do art. 3º será de R$ 3.600.000,00 (três milhões e seiscentos mil reais), observado o disposto nos §§ 9º a 15 do mesmo artigo, e nos §§ 17 a 17-C do art. 18.” (NR)",
+    "extracted_refs": [
+      "art. 18",
+      "caput",
+      "Art. 13-A",
+      "art. 3º",
+      "inciso II"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.517:q44.art.18:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º-A. .....................................................................................",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.517:q44.art.18:par.1"
+  },
+  {
+    "source_id": "LCP214:art.517:q44.art.18:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º-B. ...................................................................................................................................... (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.517:q44.art.18:par.1"
+  },
+  {
+    "source_id": "LCP214:art.517:q44.art.18:par.1:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - o percentual efetivo máximo destinado ao ISS será de 5% (cinco por cento), transferindo-se eventual diferença, de forma proporcional, aos tributos federais e IBS da mesma faixa de receita bruta anual; (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.517:q44.art.18:par.1:inc.I"
+  },
+  {
+    "source_id": "LCP214:art.517:q44.art.18:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º-A. .....................................................................................",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.517:q44.art.18:par.4"
+  },
+  {
+    "source_id": "LCP214:art.517:q44.art.18:par.4:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - decorrentes de operações ou prestações sujeitas à tributação concentrada em uma única etapa (monofásica), bem como, em relação ao ICMS, ao IBS e à CBS, que o imposto já tenha sido recolhido por substituto tributário ou por antecipação tributária com encerramento de tributação;",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.517:q44.art.18:par.4:inc.I"
+  },
+  {
+    "source_id": "LCP214:art.517:q44.art.18:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º-K. Para o cálculo da razão a que se referem os §§ 5º-J e 5º-M, serão considerados, respectivamente, os montantes pagos e auferidos nos doze meses antecedentes ao mês anterior ao do período de apuração para fins de enquadramento no regime tributário do Simples Nacional.",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.517:q44.art.18:par.5"
+  },
+  {
+    "source_id": "LCP214:art.517:q44.art.18:par.17-C",
+    "flag_type": "citation_check",
+    "text": "§ 17-C. O disposto no § 17-B aplica-se, ainda, à hipótese de que trata o art. 13-A, a partir do mês em que ocorrer o excesso do limite da receita bruta anual e até o mês anterior aos efeitos do impedimento.",
+    "extracted_refs": [
+      "art. 13-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.517:q47.art.23:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º-A. As pessoas jurídicas e aquelas a elas equiparadas pela legislação tributária não optantes pelo Simples Nacional terão direito a crédito ao IBS e à CBS incidentes sobre as suas aquisições de bens materiais ou imateriais, inclusive direitos, e de serviços de microempresa ou empresa de pequeno porte optante pelo Simples Nacional, em montante equivalente ao cobrado por meio desse regime único. (Incluído pela Lei Complementar nº 227, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.517:q47.art.23:par.1"
+  },
+  {
+    "source_id": "LCP214:art.517:q50.art.31:par.3",
+    "flag_type": "citation_check",
+    "text": "§ 3º O CGSN regulamentará os procedimentos relativos ao impedimento de recolher o ICMS, o ISS e o IBS na forma do Simples Nacional, em face da ultrapassagem do limite estabelecido na forma do art. 13-A.",
+    "extracted_refs": [
+      "art. 13-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.517:q51.art.32:par.3",
+    "flag_type": "citation_check",
+    "text": "§ 3º Aplica-se o disposto no caput e no § 1º em relação ao ICMS, ao ISS e ao IBS à empresa impedida de recolher esses impostos na forma do Simples Nacional, em face da ultrapassagem do limite a que se refere o art. 13-A.” (NR)",
+    "extracted_refs": [
+      "art. 13-A",
+      "caput"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.517:q52.art.38",
+    "flag_type": "citation_check",
+    "text": "“Art. 38. O Microempreendedor Individual que deixar de apresentar a Declaração Simplificada a que se refere o art. 25-B desta Lei Complementar, no prazo fixado, ou que a apresentar com incorreções ou omissões, será intimado a apresentar declaração original, no caso de não-apresentação, ou a prestar esclarecimentos, nos demais casos, na forma e prazos definidos pelo Comitê Gestor, e sujeitar-se-á às seguintes multas:",
+    "extracted_refs": [
+      "Art. 38",
+      "art. 25-B"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.517:q53.art.38-A",
+    "flag_type": "citation_check",
+    "text": "“Art. 38-A. O sujeito passivo que deixar de prestar as informações previstas no art. 25, no prazo referido em seu caput , ou que as prestar com incorreções ou omissões, será intimado a fazê-lo, no caso de não apresentação, ou a prestar esclarecimentos, nos demais casos, no prazo estipulado pela autoridade fiscal, na forma definida pelo CGSN, e sujeitar-se-á às seguintes multas, para cada mês de referência:",
+    "extracted_refs": [
+      "art. 25",
+      "Art. 38-A",
+      "caput"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.517:q56.art.87-B",
+    "flag_type": "citation_check",
+    "text": "“Art. 87-B. Para os efeitos da opção de que trata o § 2º do art. 16, para o ano-calendário de 2027, a opção de que trata o caput do art. 16 será exercida no mês de setembro de 2026.” (NR) (Vide Lei Complementar nº 227, de 2026)",
+    "extracted_refs": [
+      "Art. 87-B",
+      "caput",
+      "art. 16"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.518:q57.art.3:par.11",
+    "flag_type": "citation_check",
+    "text": "§ 11. Na hipótese de excesso do limite previsto no art. 13-A, caso a receita bruta auferida pela empresa durante o ano-calendário de início de atividade ultrapasse 1/12 (um doze avos) do limite estabelecido multiplicado pelo número de meses de funcionamento nesse período, a empresa não poderá recolher o IBS na forma do Simples Nacional, com efeitos retroativos ao início de suas atividades.",
+    "extracted_refs": [
+      "art. 13-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.518:q58.art.13-A",
+    "flag_type": "citation_check",
+    "text": "“Art. 13-A. Para efeito de recolhimento do IBS no Simples Nacional, o limite máximo de que trata o inciso II do caput do art. 3º será de R$ 3.600.000,00 (três milhões e seiscentos mil reais), observado o disposto nos §§ 9º a 15 do mesmo artigo, e nos §§ 17 e 17-A a 17-C do art. 18.” (NR)",
+    "extracted_refs": [
+      "art. 18",
+      "caput",
+      "Art. 13-A",
+      "art. 3º",
+      "inciso II"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.518:q60.art.31:par.3",
+    "flag_type": "citation_check",
+    "text": "§ 3º O CGSN regulamentará os procedimentos relativos ao impedimento de recolher o IBS na forma do Simples Nacional, em face da ultrapassagem do limite estabelecido na forma do art. 13-A.",
+    "extracted_refs": [
+      "art. 13-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.518:q61.art.32:par.3",
+    "flag_type": "citation_check",
+    "text": "§ 3º Aplica-se o disposto no caput e no § 1º em relação ao IBS à empresa impedida de recolher esses impostos na forma do Simples Nacional, em face da ultrapassagem do limite a que se refere o art. 13-A.” (NR)",
+    "extracted_refs": [
+      "art. 13-A",
+      "caput"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.527:q72.art.16-E",
+    "flag_type": "citation_check",
+    "text": "“Art. 16-E. ................................................................................",
+    "extracted_refs": [
+      "Art. 16-E"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.537:q85.art.5:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º-C . Na hipótese de venda de gasolina pelo distribuidor, em relação ao percentual de álcool anidro a ela adicionado, ficam reduzidas a zero as alíquotas da Contribuição para o PIS/Pasep e da Cofins.",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.537:q85.art.5:par.4"
+  },
+  {
+    "source_id": "LCP214:art.537:q85.art.5:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º-D. .....................................................................................",
+    "context_snippet": "Duplicate active node ID detected: LCP214:art.537:q85.art.5:par.4"
+  },
+  {
+    "source_id": "LCP214:art.542:inc.VII",
+    "flag_type": "citation_check",
+    "text": "VII - os arts. 11-A a 11-C da Lei nº 9.440, de 14 de março 1997;",
+    "extracted_refs": [
+      "arts. 11-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.542:inc.XXXI",
+    "flag_type": "citation_check",
+    "text": "XXXI - o inciso I do art. 50-A da Lei nº 11.101, de 9 de fevereiro de 2005;",
+    "extracted_refs": [
+      "inciso I",
+      "art. 50-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.542:inc.XLIV:al.d",
+    "flag_type": "citation_check",
+    "text": "d) o art. 12-A ; e",
+    "extracted_refs": [
+      "art. 12-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.542:inc.L:al.a",
+    "flag_type": "citation_check",
+    "text": "a) os arts. 16-A a 16-C; e",
+    "extracted_refs": [
+      "arts. 16-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.542:inc.LI:al.b",
+    "flag_type": "citation_check",
+    "text": "b) os arts. 47-A e 47-B;",
+    "extracted_refs": [
+      "arts. 47-A"
+    ]
+  },
+  {
+    "source_id": "LCP214:art.543:inc.V:al.e",
+    "flag_type": "citation_check",
+    "text": "e) o art. 21-B;",
+    "extracted_refs": [
+      "art. 21-B"
+    ]
+  },
+  {
+    "source_id": "DEC12955:art.2",
+    "flag_type": "unclosed_parenthesis",
+    "text": "Art. 2º Para fins deste Regulamento, consideram-se: (",
+    "context_snippet": "Open '('=1, Close ')'=0"
+  },
+  {
+    "source_id": "DEC12955:art.3",
+    "flag_type": "unclosed_parenthesis",
+    "text": "Art. 3º Para fins deste Regulamento: (",
+    "context_snippet": "Open '('=1, Close ')'=0"
+  },
+  {
+    "source_id": "DEC12955:art.4",
+    "flag_type": "unclosed_parenthesis",
+    "text": "Art. 4º A CBS incide sobre operações onerosas com bens ou com serviços. (",
+    "context_snippet": "Open '('=1, Close ')'=0"
+  },
+  {
+    "source_id": "DEC12955:art.5",
+    "flag_type": "unclosed_parenthesis",
+    "text": "Art. 5º A CBS também incide sobre as seguintes operações: (",
+    "context_snippet": "Open '('=1, Close ')'=0"
+  },
+  {
+    "source_id": "DEC12955:art.11:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º-A. Para fins do disposto no inciso I, alínea “a”, item 1, do § 5º: (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.11:par.5"
+  },
+  {
+    "source_id": "DEC12955:art.11:par.5:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - deverão ser excluídos da base de cálculo os valores previstos no art. 13, § 2º; e (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.11:par.5:inc.I"
+  },
+  {
+    "source_id": "DEC12955:art.11:par.5:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - em relação aos montantes dos tributos de que trata o art. 13, § 2º, incisos I, II, V e VI, cuja incidência não ocorra no momento do pagamento antecipado, a exclusão a que se refere o inciso I deste parágrafo poderá ser efetuada com base em valores estimados. (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.11:par.5:inc.II"
+  },
+  {
+    "source_id": "DEC12955:art.11:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º-B. Na hipótese do § 5º, o débito referente ao pagamento antecipado deverá ser registrado em documento fiscal emitido no prazo de cinco dias, contado da data de sua ocorrência, limitado ao terceiro dia do período de apuração subsequente ao do pagamento. (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.11:par.5"
+  },
+  {
+    "source_id": "DEC12955:art.11:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º-C. Fica dispensada a emissão do documento fiscal relativo à parcela do débito do pagamento antecipado, observado o seguinte: (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.11:par.5"
+  },
+  {
+    "source_id": "DEC12955:art.11:par.5:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - os fornecimentos correspondentes ocorram dentro do prazo de cinco dias, contado da data do pagamento; (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.11:par.5:inc.I"
+  },
+  {
+    "source_id": "DEC12955:art.11:par.5:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - sejam emitidos os documentos fiscais relativos aos fornecimentos de que trata o inciso I; e (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.11:par.5:inc.II"
+  },
+  {
+    "source_id": "DEC12955:art.11:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º-D. Caso um ou mais fornecimentos a que se refere o pagamento antecipado não ocorram dentro do prazo previsto no inciso I do § 5º-C, deverá ser emitido o documento fiscal relativo à parte do pagamento correspondente a esses fornecimentos, hipótese em que a antecipação de que trata o inciso I, alínea “a”, do § 5º, constará como débito no período de apuração do respectivo pagamento. (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.11:par.5"
+  },
+  {
+    "source_id": "DEC12955:art.11:par.5",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 5º-E. Fica autorizada a emissão do documento fiscal relativo ao pagamento antecipado antes da ocorrência do pagamento. (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.11:par.5"
+  },
+  {
+    "source_id": "DEC12955:art.26:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º-A. Na hipótese do art. 312-B, a extinção dos débitos de que trata o caput deste artigo será vinculada à respectiva operação. (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.26:par.1"
+  },
+  {
+    "source_id": "DEC12955:art.62:par.unico",
+    "flag_type": "unclosed_parenthesis",
+    "text": "Parágrafo único. Para fins do disposto no caput , não se consideram bens e serviços de uso ou consumo pessoal aqueles utilizados preponderantemente na atividade econômica do contribuinte, de acordo com os seguintes critérios: (",
+    "context_snippet": "Open '('=1, Close ')'=0"
+  },
+  {
+    "source_id": "DEC12955:art.89",
+    "flag_type": "unclosed_parenthesis",
+    "text": "Art. 89. Quando estiverem sujeitos ao regime regular da CBS, os contribuintes de que trata o art. 83 e os adquirentes de bens tributados pelo regime de remessa internacional de que trata o art. 172 poderão apropriar e utilizar créditos correspondentes aos valores da CBS efetivamente pagos na importação de bens materiais, observado o disposto nos art. 47 a art. 61. (",
+    "context_snippet": "Open '('=1, Close ')'=0"
+  },
+  {
+    "source_id": "DEC12955:art.105:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º-A A obrigatoriedade de inscrição no CNPJ de que trata este artigo produz efeitos a partir de 1º de janeiro de 2027 para: (Incluído pelo Decreto nº 13.075, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.105:par.4"
+  },
+  {
+    "source_id": "DEC12955:art.160:par.3:inc.II",
+    "flag_type": "citation_check",
+    "text": "II - até a data estabelecida pelo art. 92-A do Ato das Disposições Constitucionais Transitórias , aos bens importados temporariamente e para utilização econômica por empresas que se enquadrem nas disposições do Decreto-Lei nº 288, de 28 de fevereiro de 1967 , durante o período de sua permanência na Zona Franca de Manaus, os quais serão submetidos ao regime de admissão temporária com suspensão total do pagamento dos tributos.",
+    "extracted_refs": [
+      "art. 92-A"
+    ]
+  },
+  {
+    "source_id": "DEC12955:art.239:par.7",
+    "flag_type": "unclosed_parenthesis",
+    "text": "§ 7º O produtor rural e o produtor rural integrado, pessoa jurídica, optantes pelo Simples Nacional somente poderão ser considerados não contribuintes da CBS caso: Art. 41, § 3º , e art. 165 da Lei Complementar nº 214, de 16 de janeiro de 2025)",
+    "context_snippet": "Open '('=0, Close ')'=1"
+  },
+  {
+    "source_id": "DEC12955:art.270:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º-A Sem prejuízo do disposto no art. 7º, a sujeição dos fornecedores referidos nos § 1º e § 2º ao regime específico previsto neste Capítulo aplica-se somente às atividades por eles realizadas que correspondam aos serviços financeiros previstos no art. 269, afastando-se o enquadramento para as demais operações, desde que essas não se caracterizem como intermediação financeira ou fornecimento de outro serviço a terceiros, nos termos dos § 3º e § 4º. (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.270:par.2"
+  },
+  {
+    "source_id": "DEC12955:art.375:par.4",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 4º-A. O disposto no inciso II do caput também se aplica ao parcelamento do solo em fase de execução de obras em 31 de dezembro de 2026. (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.375:par.4"
+  },
+  {
+    "source_id": "DEC12955:art.380:par.3:inc.I",
+    "flag_type": "citation_check",
+    "text": "I - até a conclusão, respectivamente, da incorporação ou do parcelamento do solo, de pedido de ressarcimento, nos termos deste Regulamento, desde que o ressarcimento seja realizado diretamente em conta corrente vinculada ao patrimônio de afetação, na forma dos art. 31-A a art. 31-E da Lei nº 4.591, de 16 de dezembro de 1964 , e dos art. 18-A a art. 18-E da Lei nº 6.766, de 19 de dezembro de 1979 ; ou",
+    "extracted_refs": [
+      "art. 31-E",
+      "art. 18-A",
+      "art. 18-E",
+      "art. 31-A"
+    ]
+  },
+  {
+    "source_id": "DEC12955:art.382:par.1",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 1º-A. A pessoa física que não mais preencher os requisitos para enquadramento como contribuinte da CBS, previstos no caput , retornará à condição de não contribuinte no ano-calendário seguinte. (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.382:par.1"
+  },
+  {
+    "source_id": "DEC12955:art.396",
+    "flag_type": "unclosed_parenthesis",
+    "text": "Art. 396. Ficam sujeitas a regime específico de incidência da CBS, de acordo com o disposto nesta Seção, as operações de fornecimento de alimentação e de bebidas não alcoólicas preparados e manipulados no próprio local do estabelecimento por: (Art. 273, da Lei Complementar nº 214, de 16 de janeiro de 2025) )”",
+    "context_snippet": "Open '('=1, Close ')'=2"
+  },
+  {
+    "source_id": "DEC12955:art.420",
+    "flag_type": "unclosed_parenthesis",
+    "text": "Art. 420. Ficam permitidas a apropriação e a utilização de créditos de CBS nas aquisições de bens e serviços pelas agências de turismo, vedado o crédito dos valores que sejam deduzidos da base de cálculo, nos termos art. 418, inciso I, observado o disposto nos art. 47 a art. 61. (",
+    "context_snippet": "Open '('=1, Close ')'=0"
+  },
+  {
+    "source_id": "DEC12955:art.432",
+    "flag_type": "citation_check",
+    "text": "Art. 432. Os benefícios relativos à Zona Franca de Manaus estabelecidos no Título XI do Livro II aplicam-se até a data estabelecida pelo art. 92-A do Ato das Disposições Constitucionais Transitórias . (Art. 439 da Lei Complementar nº 214, de 16 de janeiro de 2025)",
+    "extracted_refs": [
+      "Art. 432",
+      "Art. 439",
+      "art. 92-A"
+    ]
+  },
+  {
+    "source_id": "DEC12955:art.436",
+    "flag_type": "citation_check",
+    "text": "Art. 436. Os benefícios relativos às Áreas de Livre Comércio estabelecidos neste Capítulo e no Título XI do Livro II aplicam-se até a data estabelecida pelo art. 92-A do Ato das Disposições Constitucionais Transitórias . (Art. 458 da Lei Complementar nº 214, de 16 de janeiro de 2025)",
+    "extracted_refs": [
+      "Art. 436",
+      "Art. 458",
+      "art. 92-A"
+    ]
+  },
+  {
+    "source_id": "DEC12955:art.461",
+    "flag_type": "citation_check",
+    "text": "Art. 461. O contribuinte que realizar incorporação imobiliária submetida ao patrimônio de afetação, nos termos dos art. 31-A a art. 31-E da Lei nº 4.591, de 16 de dezembro de 1964, que tenha realizado o pedido de opção pelo regime específico instituído pelo art. 1º e tenha o pedido efetivado nos termos do art. 2º, ambos da Lei nº 10.931 de 2 de agosto de 2004 , antes de 1º de janeiro de 2029, pode optar, de forma irretratável, pelo recolhimento de IBS e de CBS, da seguinte forma: (Art. 485 da Lei Complementar nº 214, de 16 de janeiro de 2025)",
+    "extracted_refs": [
+      "art. 31-E",
+      "Art. 461",
+      "art. 31-A",
+      "art. 1º",
+      "Art. 485",
+      "art. 2º"
+    ]
+  },
+  {
+    "source_id": "DEC12955:art.468",
+    "flag_type": "unclosed_parenthesis",
+    "text": "Art. 468. As alíquotas de referência da CBS serão fixadas por resolução do Senado Federal: (",
+    "context_snippet": "Open '('=1, Close ')'=0"
+  },
+  {
+    "source_id": "DEC12955:art.518:par.2",
+    "flag_type": "duplicate_numbering",
+    "text": "§ 2º-A. A pessoa jurídica titular de projeto para a produção dos: (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.518:par.2"
+  },
+  {
+    "source_id": "DEC12955:art.518:par.2:inc.I",
+    "flag_type": "duplicate_numbering",
+    "text": "I - veículos de que trata o inciso II do § 2º deverá iniciar a produção, no estabelecimento incentivado, dos veículos de que trata o inciso I do § 2º até 1º de janeiro de 2028; e (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.518:par.2:inc.I"
+  },
+  {
+    "source_id": "DEC12955:art.518:par.2:inc.II",
+    "flag_type": "duplicate_numbering",
+    "text": "II - produtos de que trata o inciso IV do § 2º deverá iniciar a produção, no estabelecimento incentivado, dos produtos de que trata o inciso III do § 2º até 1º de janeiro de 2028. (Incluído pelo Decreto nº 13.194, de 2026)",
+    "context_snippet": "Duplicate active node ID detected: DEC12955:art.518:par.2:inc.II"
+  }
+]

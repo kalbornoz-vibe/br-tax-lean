@@ -1,0 +1,6 @@
+name = "br_tax_checks"
+version = "0.1.0"
+defaultTargets = ["BrTaxChecks"]
+
+[[lean_lib]]
+name = "BrTaxChecks"

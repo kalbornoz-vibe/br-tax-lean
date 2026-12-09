@@ -1,0 +1,2468 @@
+{
+  "done_ids": [
+    "CTN:art.32:par.2",
+    "CTN:art.36:par.2",
+    "CTN:art.36:par.1",
+    "CTN:art.36:par.2",
+    "CTN:art.36:par.3",
+    "CTN:art.36:par.4",
+    "CTN:art.83:par.unico",
+    "CTN:art.103:inc.I",
+    "CTN:art.103:inc.II",
+    "CTN:art.103:inc.III",
+    "CTN:art.111:inc.I",
+    "CTN:art.111:inc.II",
+    "CTN:art.111:inc.III",
+    "CTN:art.127:par.2",
+    "CTN:art.130:par.unico",
+    "CTN:art.130:par.unico:inc.I",
+    "CTN:art.130:par.unico:inc.II",
+    "CTN:art.142:par.10:inc.I:al.f",
+    "CTN:art.142:par.1",
+    "CTN:art.142:par.2",
+    "CTN:art.149:par.3",
+    "CTN:art.152:par.unico",
+    "CTN:art.152:par.unico:inc.I",
+    "CTN:art.152:par.unico:inc.II",
+    "CTN:art.152:par.unico",
+    "CTN:art.161:par.1",
+    "CTN:art.161:par.2",
+    "CTN:art.161:par.3",
+    "CTN:art.161:par.5:inc.I",
+    "CTN:art.161:par.5:inc.II",
+    "CTN:art.161:par.5:inc.III",
+    "CTN:art.161:par.1",
+    "CTN:art.161:par.2",
+    "CTN:art.171-C:par.unico",
+    "CTN:art.180:inc.I",
+    "CTN:art.180:inc.II",
+    "CTN:art.183:par.unico",
+    "CTN:art.186:par.unico",
+    "CTN:art.186:par.unico:inc.I",
+    "CTN:art.186:par.unico:inc.II",
+    "CTN:art.186:par.unico:inc.III",
+    "CTN:art.194-A:par.1",
+    "CTN:art.194-A:par.2",
+    "CTN:art.194-A:par.3",
+    "CTN:art.201:par.1",
+    "ADCT:art.7:inc.XXVIII:al.a",
+    "ADCT:art.12:inc.I:al.c",
+    "ADCT:art.40:par.4",
+    "ADCT:art.40:par.4",
+    "ADCT:art.40:par.4",
+    "ADCT:art.40:par.5",
+    "ADCT:art.64:par.3",
+    "ADCT:art.71:par.2",
+    "ADCT:art.92:inc.I",
+    "ADCT:art.96:inc.II:al.b",
+    "ADCT:art.109:inc.V",
+    "ADCT:art.109:par.4",
+    "ADCT:art.144:par.2",
+    "ADCT:art.144:par.5",
+    "ADCT:art.144:par.5",
+    "ADCT:art.144:par.8",
+    "ADCT:art.144:par.8",
+    "ADCT:art.149:par.1",
+    "ADCT:art.149:par.1",
+    "ADCT:art.149:par.1",
+    "ADCT:art.150:par.3",
+    "ADCT:art.154:inc.I",
+    "ADCT:art.154:inc.II",
+    "ADCT:art.155:par.2",
+    "ADCT:art.155:par.6:inc.III:al.d",
+    "ADCT:art.156:par.1",
+    "ADCT:art.166:par.9",
+    "ADCT:art.169:par.4",
+    "ADCT:art.169:par.5",
+    "ADCT:art.170:inc.IX",
+    "ADCT:art.174:par.4",
+    "ADCT:art.177:par.3",
+    "ADCT:art.188:par.2",
+    "ADCT:art.198:par.4",
+    "ADCT:art.198:par.4",
+    "ADCT:art.201:par.8",
+    "ADCT:art.201:par.9",
+    "ADCT:art.220:par.4",
+    "ADCT:art.239:par.3",
+    "ADCT:art.1",
+    "ADCT:art.2",
+    "ADCT:art.3",
+    "ADCT:art.4",
+    "ADCT:art.5",
+    "ADCT:art.5:par.1",
+    "ADCT:art.5:par.2",
+    "ADCT:art.5:par.3",
+    "ADCT:art.5:par.4",
+    "ADCT:art.6",
+    "ADCT:art.7",
+    "ADCT:art.8",
+    "ADCT:art.9",
+    "ADCT:art.10",
+    "ADCT:art.11",
+    "ADCT:art.12",
+    "ADCT:art.12:par.1",
+    "ADCT:art.12:par.2",
+    "ADCT:art.12:par.3",
+    "ADCT:art.12:par.4",
+    "ADCT:art.12:par.5",
+    "ADCT:art.13",
+    "ADCT:art.13:par.1",
+    "ADCT:art.13:par.2",
+    "ADCT:art.13:par.4",
+    "ADCT:art.14",
+    "ADCT:art.14:par.1",
+    "ADCT:art.14:par.2",
+    "ADCT:art.14:par.3",
+    "ADCT:art.14:par.4",
+    "ADCT:art.15",
+    "ADCT:art.16",
+    "ADCT:art.17",
+    "ADCT:art.17:par.1",
+    "ADCT:art.17:par.2",
+    "ADCT:art.18",
+    "ADCT:art.19",
+    "ADCT:art.20",
+    "ADCT:art.21",
+    "ADCT:art.22",
+    "ADCT:art.23",
+    "ADCT:art.23:par.unico",
+    "ADCT:art.24",
+    "ADCT:art.25",
+    "ADCT:art.25:par.1",
+    "ADCT:art.25:par.2",
+    "ADCT:art.26",
+    "ADCT:art.27",
+    "ADCT:art.27:par.1",
+    "ADCT:art.27:par.2",
+    "ADCT:art.27:par.3",
+    "ADCT:art.27:par.4",
+    "ADCT:art.28",
+    "ADCT:art.29",
+    "ADCT:art.30",
+    "ADCT:art.31",
+    "ADCT:art.32",
+    "ADCT:art.33",
+    "ADCT:art.34",
+    "ADCT:art.34:par.4",
+    "ADCT:art.35",
+    "ADCT:art.36",
+    "ADCT:art.37",
+    "ADCT:art.38",
+    "ADCT:art.39",
+    "ADCT:art.40",
+    "ADCT:art.41",
+    "ADCT:art.41:par.1",
+    "ADCT:art.41:par.2",
+    "ADCT:art.41:par.3",
+    "ADCT:art.42",
+    "ADCT:art.43",
+    "ADCT:art.44",
+    "ADCT:art.45",
+    "ADCT:art.46",
+    "ADCT:art.47",
+    "ADCT:art.48",
+    "ADCT:art.49",
+    "ADCT:art.50",
+    "ADCT:art.51",
+    "ADCT:art.52",
+    "ADCT:art.52:inc.I",
+    "ADCT:art.52:par.unico",
+    "ADCT:art.53",
+    "ADCT:art.54",
+    "ADCT:art.55",
+    "ADCT:art.56",
+    "ADCT:art.57",
+    "ADCT:art.57:par.1",
+    "ADCT:art.57:par.2",
+    "ADCT:art.57:par.3",
+    "ADCT:art.57:par.4",
+    "ADCT:art.58",
+    "ADCT:art.59",
+    "ADCT:art.59:par.unico",
+    "ADCT:art.60",
+    "ADCT:art.60:inc.I",
+    "ADCT:art.60:inc.II",
+    "ADCT:art.60:inc.III",
+    "ADCT:art.60:par.1",
+    "ADCT:art.60:par.2",
+    "ADCT:art.61",
+    "ADCT:art.62",
+    "ADCT:art.63",
+    "ADCT:art.64",
+    "ADCT:art.65",
+    "ADCT:art.66",
+    "ADCT:art.67",
+    "ADCT:art.68",
+    "ADCT:art.69",
+    "ADCT:art.70",
+    "ADCT:art.72",
+    "ADCT:art.72:par.1",
+    "ADCT:art.72:par.2",
+    "ADCT:art.72:par.4",
+    "ADCT:art.73",
+    "ADCT:art.74",
+    "ADCT:art.74:par.1",
+    "ADCT:art.74:par.2",
+    "ADCT:art.75",
+    "ADCT:art.76",
+    "ADCT:art.77",
+    "ADCT:art.77:par.1",
+    "ADCT:art.77:par.2",
+    "ADCT:art.77:par.3",
+    "ADCT:art.77:par.4",
+    "ADCT:art.79",
+    "ADCT:art.79:par.unico",
+    "ADCT:art.80",
+    "ADCT:art.81",
+    "ADCT:art.82",
+    "ADCT:art.83",
+    "ADCT:art.88",
+    "ADCT:art.89",
+    "ADCT:art.93",
+    "ADCT:art.94",
+    "ADCT:art.95",
+    "ADCT:art.96",
+    "ADCT:art.97",
+    "ADCT:art.98",
+    "ADCT:art.98:par.1",
+    "ADCT:art.98:par.2",
+    "ADCT:art.99",
+    "ADCT:art.100",
+    "ADCT:art.101",
+    "ADCT:art.113",
+    "ADCT:art.115",
+    "ADCT:art.115:par.1",
+    "ADCT:art.115:par.2",
+    "ADCT:art.116",
+    "ADCT:art.118",
+    "ADCT:art.119",
+    "ADCT:art.119:par.unico",
+    "ADCT:art.120",
+    "ADCT:art.121",
+    "ADCT:art.122",
+    "ADCT:art.123",
+    "ADCT:art.125",
+    "ADCT:art.125:par.1",
+    "ADCT:art.125:par.2",
+    "ADCT:art.125:par.3",
+    "ADCT:art.125:par.4",
+    "ADCT:art.126",
+    "ADCT:art.127",
+    "ADCT:art.128",
+    "ADCT:art.128:inc.I",
+    "ADCT:art.128:inc.II",
+    "ADCT:art.128:par.1",
+    "ADCT:art.128:par.2",
+    "ADCT:art.128:par.3",
+    "ADCT:art.129",
+    "ADCT:art.130",
+    "ADCT:art.131",
+    "ADCT:art.133",
+    "ADCT:art.134",
+    "ADCT:art.134:par.1",
+    "ADCT:art.134:par.2",
+    "ADCT:art.134:par.3",
+    "ADCT:art.134:par.4",
+    "ADCT:art.135",
+    "ADCT:art.136",
+    "ADCT:art.137",
+    "ADCT:art.138",
+    "ADCT:art.139",
+    "ADCT:art.139:inc.I",
+    "ADCT:art.139:inc.II",
+    "ADCT:art.139:inc.III",
+    "ADCT:art.140",
+    "EC132:art.2:q25.art.92-B",
+    "EC132:art.19",
+    "EC132:art.19:par.1:inc.II:al.a",
+    "EC132:art.19:par.1:inc.IV",
+    "LCP214:art.1:inc.I",
+    "LCP214:art.1:inc.II",
+    "LCP214:art.1:par.1",
+    "LCP214:art.1:par.2",
+    "LCP214:art.1:par.3",
+    "LCP214:art.7",
+    "LCP214:art.7:inc.I",
+    "LCP214:art.7:inc.II",
+    "LCP214:art.26:par.5",
+    "LCP214:art.26:par.9",
+    "LCP214:art.31:par.1",
+    "LCP214:art.31:par.1:inc.I",
+    "LCP214:art.31:par.1:inc.II",
+    "LCP214:art.32:par.2",
+    "LCP214:art.33:par.2",
+    "LCP214:art.80:par.1",
+    "LCP214:art.80:par.1:inc.I",
+    "LCP214:art.80:par.1:inc.II",
+    "LCP214:art.89:par.3:inc.II",
+    "LCP214:art.161:inc.I",
+    "LCP214:art.161:inc.II",
+    "LCP214:art.161:inc.III",
+    "LCP214:art.252:par.5",
+    "LCP214:art.252:par.5:inc.I",
+    "LCP214:art.252:par.5:inc.II",
+    "LCP214:art.262:par.3:inc.I",
+    "LCP214:art.309",
+    "LCP214:art.309:par.1:inc.II:al.a",
+    "LCP214:art.311",
+    "LCP214:art.316",
+    "LCP214:art.316:par.2",
+    "LCP214:art.388",
+    "LCP214:art.415:par.unico",
+    "LCP214:art.434:par.2",
+    "LCP214:art.439",
+    "LCP214:art.444:par.4:inc.II",
+    "LCP214:art.454:par.2",
+    "LCP214:art.457",
+    "LCP214:art.458",
+    "LCP214:art.462:par.4:inc.II",
+    "LCP214:art.481:par.5",
+    "LCP214:art.485",
+    "LCP214:art.501:q7.art.31-A",
+    "LCP214:art.516:q31.art.2:par.8",
+    "LCP214:art.516:q35.art.25-A",
+    "LCP214:art.516:q36.art.25-B",
+    "LCP214:art.516:q38.art.38-A",
+    "LCP214:art.517:q40.art.3:par.11",
+    "LCP214:art.517:q42.art.13-A",
+    "LCP214:art.517:q44.art.18:par.1",
+    "LCP214:art.517:q44.art.18:par.1",
+    "LCP214:art.517:q44.art.18:par.1:inc.I",
+    "LCP214:art.517:q44.art.18:par.4",
+    "LCP214:art.517:q44.art.18:par.4:inc.I",
+    "LCP214:art.517:q44.art.18:par.5",
+    "LCP214:art.517:q44.art.18:par.17-C",
+    "LCP214:art.517:q47.art.23:par.1",
+    "LCP214:art.517:q50.art.31:par.3",
+    "LCP214:art.517:q51.art.32:par.3",
+    "LCP214:art.517:q52.art.38",
+    "LCP214:art.517:q53.art.38-A",
+    "LCP214:art.517:q56.art.87-B",
+    "LCP214:art.518:q57.art.3:par.11",
+    "LCP214:art.518:q58.art.13-A",
+    "LCP214:art.518:q60.art.31:par.3",
+    "LCP214:art.518:q61.art.32:par.3",
+    "LCP214:art.527:q72.art.16-E",
+    "LCP214:art.537:q85.art.5:par.4",
+    "LCP214:art.537:q85.art.5:par.4",
+    "LCP214:art.542:inc.VII",
+    "LCP214:art.542:inc.XXXI",
+    "LCP214:art.542:inc.XLIV:al.d",
+    "LCP214:art.542:inc.L:al.a",
+    "LCP214:art.542:inc.LI:al.b",
+    "LCP214:art.543:inc.V:al.e",
+    "DEC12955:art.2",
+    "DEC12955:art.3",
+    "DEC12955:art.4",
+    "DEC12955:art.5",
+    "DEC12955:art.11:par.5",
+    "DEC12955:art.11:par.5:inc.I",
+    "DEC12955:art.11:par.5:inc.II",
+    "DEC12955:art.11:par.5",
+    "DEC12955:art.11:par.5",
+    "DEC12955:art.11:par.5:inc.I",
+    "DEC12955:art.11:par.5:inc.II",
+    "DEC12955:art.11:par.5",
+    "DEC12955:art.11:par.5",
+    "DEC12955:art.26:par.1",
+    "DEC12955:art.62:par.unico",
+    "DEC12955:art.89",
+    "DEC12955:art.105:par.4",
+    "DEC12955:art.160:par.3:inc.II",
+    "DEC12955:art.239:par.7",
+    "DEC12955:art.270:par.2",
+    "DEC12955:art.375:par.4",
+    "DEC12955:art.380:par.3:inc.I",
+    "DEC12955:art.382:par.1",
+    "DEC12955:art.396",
+    "DEC12955:art.420",
+    "DEC12955:art.432",
+    "DEC12955:art.436",
+    "DEC12955:art.461",
+    "DEC12955:art.468",
+    "DEC12955:art.518:par.2",
+    "DEC12955:art.518:par.2:inc.I",
+    "DEC12955:art.518:par.2:inc.II"
+  ],
+  "faults": [
+    {
+      "source_id": "CTN:art.36:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.36:par.1",
+      "explanation_pt": "Colisão de identificador: dois dispositivos distintos recebem o mesmo ID. Um é o § 1º original (atividade preponderante) e o outro é o § 1º incluído pela LC 227/2026 (valor venal). A inclusão reutilizou um número já ocupado pelo texto original; é preciso desambiguar o ID (sufixo de versão ou renumeração)."
+    },
+    {
+      "source_id": "CTN:art.36:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.36:par.2",
+      "explanation_pt": "Colisão de identificador: o § 2º incluído pela LC 227/2026 (critérios técnicos para estimar o valor venal) compartilha o ID com o § 2º original (prazo de três anos após a aquisição). Além disso, o texto remete ao '§ 1º deste artigo', que também fica ambíguo por causa da colisão."
+    },
+    {
+      "source_id": "CTN:art.36:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.36:par.3",
+      "explanation_pt": "Colisão de identificador: o § 3º incluído pela LC 227/2026 (divulgação dos critérios de valor venal e avaliação contraditória) compartilha o ID com o § 3º original (incidência sobre o valor do bem na data da aquisição)."
+    },
+    {
+      "source_id": "CTN:art.36:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.36:par.4",
+      "explanation_pt": "Colisão de identificador: o § 4º incluído pela LC 227/2026 (compartilhamento de informações pelos serviços registrais e notariais) compartilha o ID com o § 4º original (não aplicação quando a transmissão ocorre junto com o patrimônio total)."
+    },
+    {
+      "source_id": "CTN:art.83:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.83:par.unico",
+      "explanation_pt": "Colisão de identificador: há dois parágrafos únicos distintos no art. 83 (o que trata do processo de distribuição regulado em convênios e o que estende a regra à arrecadação dos impostos estaduais repassados aos municípios). Um deles pode estar atribuído ao artigo errado, o que precisa ser conferido na fonte."
+    },
+    {
+      "source_id": "CTN:art.103:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.103:inc.I",
+      "explanation_pt": "Colisão de identificador com o inciso I original do art. 103 (atos administrativos do art. 100). O texto 'que instituem ou majoram tais impostos' corresponde ao conteúdo do art. 104, I, do CTN, que não consta do registry; o dispositivo parece ter sido atribuído ao artigo errado, além da colisão de ID."
+    },
+    {
+      "source_id": "CTN:art.103:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.103:inc.II",
+      "explanation_pt": "Colisão de identificador com o inciso II original do art. 103. O texto 'definem novas hipóteses de incidência' corresponde ao art. 104, II, do CTN, ausente do registry, indicando atribuição ao artigo errado."
+    },
+    {
+      "source_id": "CTN:art.103:inc.III",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.103:inc.III",
+      "explanation_pt": "Colisão de identificador com o inciso III original do art. 103. O texto sobre extinção ou redução de isenções, com a ressalva do art. 178, corresponde ao art. 104, III, do CTN, ausente do registry, indicando atribuição ao artigo errado."
+    },
+    {
+      "source_id": "CTN:art.111:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.111:inc.I",
+      "explanation_pt": "Colisão de identificador com o inciso I original do art. 111 (suspensão ou exclusão do crédito tributário). O texto 'à capitulação legal do fato' corresponde ao art. 112, I, do CTN, ausente do registry, indicando atribuição ao artigo errado."
+    },
+    {
+      "source_id": "CTN:art.111:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.111:inc.II",
+      "explanation_pt": "Colisão de identificador com o inciso II original do art. 111. O texto sobre natureza ou circunstâncias materiais do fato corresponde ao art. 112, II, do CTN, ausente do registry, indicando atribuição ao artigo errado."
+    },
+    {
+      "source_id": "CTN:art.111:inc.III",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.111:inc.III",
+      "explanation_pt": "Colisão de identificador com o inciso III original do art. 111. O texto sobre autoria, imputabilidade ou punibilidade corresponde ao art. 112, III, do CTN, ausente do registry, indicando atribuição ao artigo errado."
+    },
+    {
+      "source_id": "CTN:art.130:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.130:par.unico",
+      "explanation_pt": "Colisão de identificador: o parágrafo único original trata da sub-rogação em arrematação em hasta pública, enquanto o duplicado trata da extinção de pessoas jurídicas de direito privado com continuidade por sócio remanescente. Este último corresponde ao conteúdo do art. 133 do CTN, ausente do registry, o que indica atribuição ao artigo errado."
+    },
+    {
+      "source_id": "CTN:art.130:par.unico:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.130:par.unico:inc.I",
+      "explanation_pt": "Colisão de identificador com o inciso I do parágrafo único original do art. 130. O texto 'integralmente, se o alienante cessar a exploração' corresponde ao art. 133, I, do CTN, ausente do registry, indicando atribuição ao artigo errado."
+    },
+    {
+      "source_id": "CTN:art.130:par.unico:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.130:par.unico:inc.II",
+      "explanation_pt": "Colisão de identificador com o inciso II do parágrafo único original do art. 130. O texto sobre responsabilidade subsidiária corresponde ao art. 133, II, do CTN, ausente do registry, indicando atribuição ao artigo errado."
+    },
+    {
+      "source_id": "CTN:art.142:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.142:par.1",
+      "explanation_pt": "Colisão de identificador: o § 1º com a regra de legislação aplicável ao lançamento (novos critérios e poderes de fiscalização) compartilha o ID com o § 1º redigido pela LC 236/2026 (lançamento vinculado e obrigatório). O texto da regra de legislação aplicável corresponde ao art. 144, § 1º, do CTN, ausente do registry, o que indica atribuição ao artigo errado."
+    },
+    {
+      "source_id": "CTN:art.142:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.142:par.2",
+      "explanation_pt": "Colisão de identificador: o § 2º sobre impostos lançados por períodos certos de tempo compartilha o ID com outro § 2º do art. 142 presente no registry. O texto corresponde ao art. 144, § 2º, do CTN, ausente do registry, indicando atribuição ao artigo errado."
+    },
+    {
+      "source_id": "CTN:art.152:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.152:par.unico",
+      "explanation_pt": "Colisão de identificador: o registry tem quatro parágrafos únicos distintos com o ID CTN:art.152:par.unico (lei concessiva que circunscreve a moratória; moratória que não aproveita dolo, fraude ou simulação; regra de prescrição na revogação; e este). O texto sobre dolo, fraude ou simulação parece pertencer a outro artigo da seção de moratória (provavelmente art. 154 ou 155 do CTN), ausente do registry; confirmar na fonte."
+    },
+    {
+      "source_id": "CTN:art.152:par.unico:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.152:par.unico:inc.I",
+      "explanation_pt": "Colisão de identificador: o inciso I ('com imposição da penalidade cabível') está sob o parágrafo único do art. 152, mas o regime de revogação da moratória com e sem penalidade parece pertencer a outro artigo (provavelmente art. 155 do CTN), ausente do registry. Há também colisão com o inciso I do art. 152 original."
+    },
+    {
+      "source_id": "CTN:art.152:par.unico:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.152:par.unico:inc.II",
+      "explanation_pt": "Colisão de identificador: o inciso II ('sem imposição de penalidade, nos demais casos') faz parte do mesmo regime de revogação da moratória, que parece pertencer a outro artigo (provavelmente art. 155 do CTN), ausente do registry. O ID está duplicado e atribuído ao artigo errado."
+    },
+    {
+      "source_id": "CTN:art.152:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.152:par.unico",
+      "explanation_pt": "Colisão de identificador: o parágrafo único sobre a não contagem do prazo de prescrição na revogação da moratória (incisos I e II) compartilha o ID com outros parágrafos únicos do art. 152, incluindo o que trata da lei concessiva. Este conteúdo parece pertencer ao regime do art. 155 do CTN, ausente do registry."
+    },
+    {
+      "source_id": "CTN:art.161:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.162:par.1",
+      "explanation_pt": "O ID CTN:art.161:par.1 aparece três vezes no registry (linhas 446, 451 e 463). Este texto, sobre garantias para pagamento por cheque ou vale postal, é o § 1º do art. 162 do CTN, e não do art. 161. O ID foi atribuído ao artigo errado. O destino art. 162:par.1 não consta no registry."
+    },
+    {
+      "source_id": "CTN:art.161:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.162:par.2",
+      "explanation_pt": "O ID aparece três vezes no registry (linhas 447, 452 e 464). O texto, sobre a extinção do crédito pago por cheque com o resgate, é o § 2º do art. 162 do CTN. O artigo foi mal atribuído. O destino não consta no registry."
+    },
+    {
+      "source_id": "CTN:art.161:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.162:par.3",
+      "explanation_pt": "O ID aparece duas vezes no registry (linhas 448 e 453). O texto, sobre o pagamento em estampilha, é o § 3º do art. 162 do CTN. O artigo foi mal atribuído. O destino não consta no registry."
+    },
+    {
+      "source_id": "CTN:art.161:par.5:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.164:inc.I",
+      "explanation_pt": "O ID aparece duas vezes (linhas 456 e 460). O texto, sobre a recusa de recebimento como hipótese de consignação, pertence ao rol do art. 164 do CTN. Os incisos foram atribuídos ao art. 161. O destino não consta no registry."
+    },
+    {
+      "source_id": "CTN:art.161:par.5:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.164:inc.II",
+      "explanation_pt": "O ID aparece duas vezes (linhas 457 e 461). O texto, sobre a exigência administrativa sem fundamento legal, pertence ao rol de hipóteses de consignação do art. 164 do CTN. O destino não consta no registry."
+    },
+    {
+      "source_id": "CTN:art.161:par.5:inc.III",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.164:inc.III",
+      "explanation_pt": "O ID aparece duas vezes (linhas 458 e 462). O texto, sobre a exigência de tributo idêntico por mais de uma pessoa jurídica, pertence ao rol de hipóteses de consignação do art. 164 do CTN. O destino não consta no registry."
+    },
+    {
+      "source_id": "CTN:art.161:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.164:par.1",
+      "explanation_pt": "Segunda colisão do mesmo ID (linhas 446, 451 e 463), com outro texto. Este é o § 1º do art. 164 do CTN (a consignação só pode versar sobre o crédito que o consignante se propõe pagar). Dois dispositivos distintos compartilham um único ID. O destino não consta no registry."
+    },
+    {
+      "source_id": "CTN:art.161:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.164:par.2",
+      "explanation_pt": "Segunda colisão do mesmo ID (linhas 447, 452 e 464), com outro texto. Este é o § 2º do art. 164 do CTN (procedência ou improcedência da consignação). Dois dispositivos distintos compartilham um único ID. O destino não consta no registry."
+    },
+    {
+      "source_id": "CTN:art.171-C:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.173:par.unico",
+      "explanation_pt": "O ID aparece duas vezes (linhas 491 e 494). O texto, sobre a extinção do direito após o prazo contado da notificação de medida preparatória ao lançamento, é o parágrafo único do art. 173 do CTN (decadência), e não do art. 171-C. Verificar a atribuição. O destino não consta no registry."
+    },
+    {
+      "source_id": "CTN:art.180:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.180:inc.I",
+      "explanation_pt": "O ID aparece duas vezes (linhas 519 e 521). O inciso está bem redigido e pertence ao art. 180. O problema é a duplicidade no registry, que deve ser deduplicada."
+    },
+    {
+      "source_id": "CTN:art.180:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.180:inc.II",
+      "explanation_pt": "O ID aparece duas vezes (linhas 520 e 522). O inciso pertence ao art. 180 e não tem problema de redação. O problema é a duplicidade no registry, que deve ser deduplicada."
+    },
+    {
+      "source_id": "CTN:art.183:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.183:par.unico",
+      "explanation_pt": "O ID aparece duas vezes (linhas 529 e 530). O parágrafo único pertence ao art. 183 e está redigido corretamente. A menção a «Lcp nº 118» na nota de redação é um erro tipográfico menor, mas não é a falha apontada. O problema é a duplicidade no registry."
+    },
+    {
+      "source_id": "CTN:art.186:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.187:par.unico",
+      "explanation_pt": "O ID aparece duas vezes (linhas 535 e 539). O texto, sobre o concurso de preferência entre pessoas jurídicas de direito público, é o parágrafo único do art. 187 do CTN, e não do art. 186. A nota «Vide ADPF 357» é compatível com esse dispositivo. Verificar a atribuição."
+    },
+    {
+      "source_id": "CTN:art.186:par.unico:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.187:par.unico:inc.I",
+      "explanation_pt": "O ID aparece duas vezes (linhas 536 e 540). O inciso I (União) pertence ao parágrafo único do art. 187 do CTN. O artigo foi mal atribuído, e o ID também está duplicado."
+    },
+    {
+      "source_id": "CTN:art.186:par.unico:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.187:par.unico:inc.II",
+      "explanation_pt": "O ID aparece duas vezes (linhas 537 e 541). O inciso II (Estados, DF e Territórios) pertence ao parágrafo único do art. 187 do CTN. O artigo foi mal atribuído, e o ID também está duplicado."
+    },
+    {
+      "source_id": "CTN:art.186:par.unico:inc.III",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.187:par.unico:inc.III",
+      "explanation_pt": "O ID aparece duas vezes (linhas 538 e 542). O inciso III (Municípios) pertence ao parágrafo único do art. 187 do CTN. O artigo foi mal atribuído, e o ID também está duplicado."
+    },
+    {
+      "source_id": "CTN:art.194-A:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.194-A:par.1",
+      "explanation_pt": "O ID aparece duas vezes (linhas 563 e 570). A referência à LC nº 236, de 2026, é válida e não está revogada. O problema é a duplicidade no registry, que deve ser deduplicada."
+    },
+    {
+      "source_id": "CTN:art.194-A:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.194-A:par.2",
+      "explanation_pt": "O ID aparece duas vezes (linhas 567 e 571). O texto é coerente com o art. 194-A, e a referência à LC nº 236, de 2026, é válida. O problema é a duplicidade no registry."
+    },
+    {
+      "source_id": "CTN:art.194-A:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.194-A:par.3",
+      "explanation_pt": "O ID aparece duas vezes (linhas 568 e 576). O texto é coerente com o art. 194-A, e a referência à LC nº 236, de 2026, é válida. O problema é a duplicidade no registry."
+    },
+    {
+      "source_id": "CTN:art.201:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "CTN:art.201:par.1",
+      "explanation_pt": "O ID aparece duas vezes (linhas 601 e 609). O texto é coerente com o art. 201, e a referência à LC nº 236, de 2026, é válida. O problema é a duplicidade no registry."
+    },
+    {
+      "source_id": "ADCT:art.12:inc.I:al.c",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.12:inc.I:al.c",
+      "explanation_pt": "O ID aparece duas vezes (linhas 899 e 900). Além disso, o texto (nascidos no estrangeiro de pai ou mãe brasileiros, com redação dada pela EC 54/2007) é da Constituição, art. 12, I, c, e não do ADCT. O prefixo ADCT parece estar sendo usado para texto constitucional em geral. Vale verificar o namespace."
+    },
+    {
+      "source_id": "ADCT:art.40:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.40:par.4-A",
+      "explanation_pt": "O ID «par.4» está em quatro linhas do registry (1314 a 1317), que misturam o § 4º original e os §§ 4º-A, 4º-B e 4º-C. Este texto é o § 4º-A (EC 103/2019). A letra do sufixo foi perdida na numeração. O destino par.4-A não consta no registry. O texto também é da Constituição (art. 40), e não do ADCT."
+    },
+    {
+      "source_id": "ADCT:art.40:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.40:par.4-B",
+      "explanation_pt": "Mesma colisão de ID (linhas 1314 a 1317). Este texto é o § 4º-B (EC 103/2019), que deveria ter ID próprio. O destino par.4-B não consta no registry."
+    },
+    {
+      "source_id": "ADCT:art.40:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.40:par.4-C",
+      "explanation_pt": "Mesma colisão de ID (linhas 1314 a 1317). Este texto é o § 4º-C (EC 103/2019), que deveria ter ID próprio. O destino par.4-C não consta no registry."
+    },
+    {
+      "source_id": "ADCT:art.40:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.40:par.5-A",
+      "explanation_pt": "O registro tem duas entradas ativas com o ID ADCT:art.40:par.5, e nenhuma com sufixo -A. O texto é o § 5º-A, inserido pela EC 140/2026, que deveria ter ID próprio (par.5-A). A referência ao inciso III do § 1º existe no registro."
+    },
+    {
+      "source_id": "ADCT:art.92:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.92:inc.I-A",
+      "explanation_pt": "O registro tem duas entradas ativas com o ID ADCT:art.92:inc.I. O texto é o inciso I-A (Conselho Nacional de Justiça, EC 45/2004), que deveria ter ID próprio. O padrão -A já existe no registro (art.92:inc.II-A)."
+    },
+    {
+      "source_id": "ADCT:art.96:inc.II:al.b",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.96:inc.II:al.b",
+      "explanation_pt": "A alínea b do inciso II aparece duas vezes como ativa no registro. O texto corresponde a uma única alínea, na redação dada pela EC 41/2003. Uma das duas entradas deve ser removida ou desativada, e a sobrevivente é a que contém este texto."
+    },
+    {
+      "source_id": "ADCT:art.109:inc.V",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.109:inc.V-A",
+      "explanation_pt": "O registro tem duas entradas ativas com o ID ADCT:art.109:inc.V. O texto é o inciso V-A (causas de direitos humanos, EC 45/2004), que deveria ter ID próprio. Não há entrada com sufixo -A no registro."
+    },
+    {
+      "source_id": "ADCT:art.144:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.144:par.2-A",
+      "explanation_pt": "O registro tem duas entradas ativas com o ID ADCT:art.144:par.2. O texto é o § 2º-A (polícia rodoviária federal, EC 142/2026), que deveria ter ID próprio (par.2-A). Não há entrada com sufixo -A no registro."
+    },
+    {
+      "source_id": "ADCT:art.144:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.144:par.5-A",
+      "explanation_pt": "O ID ADCT:art.144:par.5 aparece três vezes como ativo no registro. O texto é o § 5º-A (polícias penais, EC 142/2026), que deveria ser par.5-A."
+    },
+    {
+      "source_id": "ADCT:art.144:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.144:par.5-B",
+      "explanation_pt": "Mesmo caso do § 5º-A: o ID ADCT:art.144:par.5 está repetido no registro. O texto é o § 5º-B (sistema socioeducativo, EC 142/2026), que deveria ser par.5-B."
+    },
+    {
+      "source_id": "ADCT:art.144:par.8",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.144:par.8-A",
+      "explanation_pt": "O ID ADCT:art.144:par.8 aparece três vezes como ativo no registro. O texto é o § 8º-A (polícias municipais, EC 142/2026), que deveria ser par.8-A. Os incisos I a III vinculados a ele já estão no registro."
+    },
+    {
+      "source_id": "ADCT:art.144:par.8",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.144:par.8-B",
+      "explanation_pt": "Mesmo caso do § 8º-A: o ID ADCT:art.144:par.8 está repetido. O texto é o § 8º-B (controle externo pelo Ministério Público, EC 142/2026), que deveria ser par.8-B."
+    },
+    {
+      "source_id": "ADCT:art.149:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.149:par.1-A",
+      "explanation_pt": "O ID ADCT:art.149:par.1 aparece quatro vezes como ativo no registro. O texto é o § 1º-A (deficit atuarial, EC 103/2019), que deveria ser par.1-A. O marcador \"(Vigência)\" no texto é resíduo de formatação e não é falha de redação."
+    },
+    {
+      "source_id": "ADCT:art.149:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.149:par.1-B",
+      "explanation_pt": "Mesmo caso do § 1º-A: o ID ADCT:art.149:par.1 está repetido. O texto é o § 1º-B (contribuição extraordinária, EC 103/2019), que deveria ser par.1-B. Sua remissão ao § 1º-A está correta."
+    },
+    {
+      "source_id": "ADCT:art.149:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.149:par.1-C",
+      "explanation_pt": "Mesmo caso do § 1º-A: o ID ADCT:art.149:par.1 está repetido. O texto é o § 1º-C (vigência da contribuição extraordinária, EC 103/2019), que deveria ser par.1-C. Sua remissão ao § 1º-B está correta."
+    },
+    {
+      "source_id": "ADCT:art.154:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.154:inc.I",
+      "explanation_pt": "O registro tem duas entradas ativas com o ID ADCT:art.154:inc.I. O texto está truncado (\"I -\"), sem o conteúdo do inciso (impostos residuais, lei complementar). Além da duplicidade, é preciso restaurar o corpo do dispositivo e manter uma única entrada."
+    },
+    {
+      "source_id": "ADCT:art.154:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.154:inc.II",
+      "explanation_pt": "O registro tem duas entradas ativas com o ID ADCT:art.154:inc.II. O texto está truncado (\"II -\"), sem o conteúdo do inciso (impostos extraordinários em guerra externa). É preciso restaurar o corpo do dispositivo e manter uma única entrada."
+    },
+    {
+      "source_id": "ADCT:art.155:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.155:par.2",
+      "explanation_pt": "O registro tem duas entradas ativas com o ID ADCT:art.155:par.2 para o mesmo dispositivo (o caput do § 2º do art. 155, que introduz os incisos do ICMS). Uma das entradas deve ser removida. Os parênteses do texto estão balanceados."
+    },
+    {
+      "source_id": "ADCT:art.156:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.156:par.1-A",
+      "explanation_pt": "O ID ADCT:art.156:par.1 aparece duas vezes como ativo no registro. O texto é o § 1º-A (imunidade de templos sobre IPTU, EC 116/2022), que deveria ser par.1-A. A referência ao art. 150, VI, b, existe. Os parênteses estão balanceados."
+    },
+    {
+      "source_id": "ADCT:art.166:par.9",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.166:par.9-A",
+      "explanation_pt": "O ID ADCT:art.166:par.9 aparece duas vezes como ativo no registro. O texto é o § 9º-A (divisão de emendas entre deputados e senadores, EC 126/2022), que deveria ser par.9-A. A remissão ao § 9º existe. Os parênteses estão balanceados."
+    },
+    {
+      "source_id": "ADCT:art.170:inc.IX",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.170:inc.IX",
+      "explanation_pt": "O registro tem duas entradas ativas com o ID ADCT:art.170:inc.IX para o mesmo inciso (tratamento favorecido às microempresas e empresas de pequeno porte). O texto está correto. Uma das duas entradas deve ser removida."
+    },
+    {
+      "source_id": "ADCT:art.177:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.177:par.3",
+      "explanation_pt": "Falha de numeração: o ID ADCT:art.177:par.3 aparece duas vezes no registro (linhas 2848 e 2858). A segunda ocorrência está fora de sequência, depois dos subitens do § 4º, o que sugere um nó mal rotulado. O registro não permite confirmar qual dos dois é o § 3º correto. O nó fora de ordem precisa ser revisado e renumerado."
+    },
+    {
+      "source_id": "ADCT:art.198:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.198:par.4-A",
+      "explanation_pt": "Falha de numeração: o ID ADCT:art.198:par.4 aparece três vezes no registro (linhas 2965 a 2967), correspondendo ao § 4º e aos §§ 4º-A e 4º-B. O sufixo \"-A\" foi perdido na identificação. Este nó (§ 4º-A) deve receber um ID próprio, ADCT:art.198:par.4-A. A falha é do registro, não do texto legal."
+    },
+    {
+      "source_id": "ADCT:art.198:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.198:par.4-B",
+      "explanation_pt": "Falha de numeração: mesmo ID duplicado do § 4º (linhas 2965 a 2967). O sufixo \"-B\" foi perdido, e este nó deve ser identificado como ADCT:art.198:par.4-B. A referência \"§ 4º deste artigo\" no próprio texto resolve corretamente para ADCT:art.198:par.4 (o § 4º original), mas só fica inequívoca depois da correção dos IDs."
+    },
+    {
+      "source_id": "ADCT:art.201:par.8",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.201:par.8-A",
+      "explanation_pt": "Falha de numeração: o ID ADCT:art.201:par.8 aparece duas vezes (linhas 3010 e 3011), correspondendo ao § 8º e ao § 8º-A. O nó do § 8º-A deve receber o ID ADCT:art.201:par.8-A. A referência \"inciso I do § 7º\" resolve para ADCT:art.201:par.7:inc.I, que existe e é ativo."
+    },
+    {
+      "source_id": "ADCT:art.201:par.9",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.201:par.9-A",
+      "explanation_pt": "Falha de numeração: o ID ADCT:art.201:par.9 aparece duas vezes (linhas 3012 e 3013), correspondendo ao § 9º e ao § 9º-A. O nó do § 9º-A deve receber o ID ADCT:art.201:par.9-A. As referências aos arts. 42, 142 e 143 resolvem para nós existentes e ativos no registro."
+    },
+    {
+      "source_id": "ADCT:art.239:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.239:par.3-A",
+      "explanation_pt": "Falha de numeração: o ID ADCT:art.239:par.3 aparece duas vezes (linhas 3316 e 3317), correspondendo ao § 3º e ao § 3º-A. O nó do § 3º-A deve receber o ID ADCT:art.239:par.3-A. A referência \"§ 3º deste artigo\" no texto resolve para ADCT:art.239:par.3, que é o nó original."
+    },
+    {
+      "source_id": "ADCT:art.12:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.12:par.1",
+      "explanation_pt": "O NODE_ID ADCT:art.12:par.1 aparece duas vezes como ativo no registry (linhas 904 e 3374). O texto constitucional tem um único § 1º, então a duplicidade é de registro, não de redação da norma. A referência fica ambígua até que um dos nós seja removido ou renomeado."
+    },
+    {
+      "source_id": "ADCT:art.12:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.12:par.2",
+      "explanation_pt": "O NODE_ID ADCT:art.12:par.2 está duplicado no registry (linhas 905 e 3375). O texto legal tem um único § 2º. Trata-se de falha de numeração no registro, que deixa a resolução da referência ambígua."
+    },
+    {
+      "source_id": "ADCT:art.12:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.12:par.3",
+      "explanation_pt": "O NODE_ID ADCT:art.12:par.3 está duplicado no registry (linhas 906 e 3376). O texto legal tem um único § 3º, logo a falha está na numeração do registro e não na norma."
+    },
+    {
+      "source_id": "ADCT:art.12:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.12:par.4",
+      "explanation_pt": "O NODE_ID ADCT:art.12:par.4 está duplicado no registry (linhas 914 e 3377). O texto legal tem um único § 4º. A duplicidade é do registro, não da redação."
+    },
+    {
+      "source_id": "ADCT:art.12:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.12:par.5",
+      "explanation_pt": "O NODE_ID ADCT:art.12:par.5 está duplicado no registry (linhas 917 e 3378). O texto legal tem um único § 5º. A falha é de numeração no registro."
+    },
+    {
+      "source_id": "ADCT:art.13",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.13",
+      "explanation_pt": "O NODE_ID ADCT:art.13 está duplicado no registry (linhas 918 e 3379). O artigo existe uma só vez na norma. A falha está no registro."
+    },
+    {
+      "source_id": "ADCT:art.13:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.13:par.1",
+      "explanation_pt": "O NODE_ID ADCT:art.13:par.1 está duplicado no registry (linhas 919 e 3380). O texto legal tem um único § 1º. A falha é de registro."
+    },
+    {
+      "source_id": "ADCT:art.13:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.13:par.2",
+      "explanation_pt": "O NODE_ID ADCT:art.13:par.2 está duplicado no registry (linhas 920 e 3381). O texto legal tem um único § 2º. A falha é de registro."
+    },
+    {
+      "source_id": "ADCT:art.14",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.14",
+      "explanation_pt": "O NODE_ID ADCT:art.14 está duplicado no registry (linhas 921 e 3391). O artigo existe uma só vez na norma. A falha está no registro."
+    },
+    {
+      "source_id": "ADCT:art.14:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.14:par.1",
+      "explanation_pt": "O NODE_ID ADCT:art.14:par.1 está duplicado no registry (linhas 925 e 3392). O texto legal tem um único § 1º. A falha é de registro."
+    },
+    {
+      "source_id": "ADCT:art.14:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.14:par.2",
+      "explanation_pt": "O NODE_ID ADCT:art.14:par.2 está duplicado no registry (linhas 931 e 3393). O texto legal tem um único § 2º. A falha é de registro."
+    },
+    {
+      "source_id": "ADCT:art.14:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.14:par.3",
+      "explanation_pt": "O NODE_ID ADCT:art.14:par.3 está duplicado no registry (linhas 932 e 3394). O texto legal tem um único § 3º. A falha é de registro."
+    },
+    {
+      "source_id": "ADCT:art.14:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.14:par.4",
+      "explanation_pt": "O NODE_ID ADCT:art.14:par.4 está duplicado no registry (linhas 943 e 3395). O texto legal tem um único § 4º. A referência interna 'art. 34, § 2º, II, deste Ato' resolve para ADCT:art.34:par.2:inc.II (linha 3459), então não há referência morta. A falha restante é só a duplicidade de numeração."
+    },
+    {
+      "source_id": "ADCT:art.15",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.15",
+      "explanation_pt": "O NODE_ID ADCT:art.15 está duplicado no registry (linhas 955 e 3396). O artigo existe uma só vez na norma. A falha está no registro."
+    },
+    {
+      "source_id": "ADCT:art.16",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.16",
+      "explanation_pt": "O NODE_ID ADCT:art.16 está duplicado no registry (linhas 962 e 3397). O artigo existe uma só vez na norma. A referência ao 'art. 32, § 2º, da Constituição' aponta para a Constituição Federal, que é externa ao registry e fica fora do escopo. A falha é apenas a duplicidade."
+    },
+    {
+      "source_id": "ADCT:art.17",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.17",
+      "explanation_pt": "O NODE_ID ADCT:art.17 está duplicado no registry (linhas 963 e 3401). O artigo existe uma só vez na norma. A nota '(Vide Emenda Constitucional nº 41, 19.12.2003)' está corretamente fechada e não é falha de parênteses."
+    },
+    {
+      "source_id": "ADCT:art.17:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.17:par.1",
+      "explanation_pt": "O NODE_ID ADCT:art.17:par.1 está duplicado no registry (linhas 968 e 3402). O texto legal tem um único § 1º. A falha é de registro."
+    },
+    {
+      "source_id": "ADCT:art.17:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.17:par.2",
+      "explanation_pt": "O NODE_ID ADCT:art.17:par.2 está duplicado no registry (linhas 969 e 3403). O texto legal tem um único § 2º. A falha é de registro."
+    },
+    {
+      "source_id": "ADCT:art.18",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.18",
+      "explanation_pt": "O NODE_ID ADCT:art.18 está duplicado no registry (linhas 979 e 3404). O artigo existe uma só vez na norma. A falha está no registro."
+    },
+    {
+      "source_id": "ADCT:art.19",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.19",
+      "explanation_pt": "O NODE_ID ADCT:art.19 está duplicado no registry (linhas 984 e 3406). O artigo existe uma só vez na norma. A referência ao 'art. 37, da Constituição' é externa e fica fora do escopo. A falha é apenas a duplicidade."
+    },
+    {
+      "source_id": "ADCT:art.20",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.20",
+      "explanation_pt": "O NODE_ID ADCT:art.20 está duplicado no registry (linhas 988 e 3410). O artigo existe uma só vez na norma. A falha está no registro."
+    },
+    {
+      "source_id": "ADCT:art.21",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.21",
+      "explanation_pt": "O NODE_ID ADCT:art.21 está duplicado no registry (linhas 1001 e 3411). O artigo existe uma só vez na norma. A falha está no registro."
+    },
+    {
+      "source_id": "ADCT:art.22",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.22",
+      "explanation_pt": "O NODE_ID ADCT:art.22 está duplicado no registry (linhas 1038 e 3413). O artigo existe uma só vez na norma. A referência ao 'art. 134, parágrafo único, da Constituição' é externa e fica fora do escopo. A falha é apenas a duplicidade."
+    },
+    {
+      "source_id": "ADCT:art.23",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.23",
+      "explanation_pt": "O NODE_ID ADCT:art.23 está duplicado no registry (linhas 1071 e 3414). O artigo existe uma só vez na norma. A referência ao 'art. 21, XVI, da Constituição' é externa e fica fora do escopo. A falha é apenas a duplicidade."
+    },
+    {
+      "source_id": "ADCT:art.23:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.23:par.unico",
+      "explanation_pt": "O ID está ativo duas vezes no registry.txt (linhas 1087 e 3415). O texto do parágrafo único não tem defeito de numeração. A duplicidade é do registro: a ocorrência da linha 3415 é a que reflete a estrutura real do ADCT, e a da linha 1087 pertence à estrutura do artigo 23 da Constituição, que tem incisos I a XV."
+    },
+    {
+      "source_id": "ADCT:art.24",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.24",
+      "explanation_pt": "ID ativo duas vezes (linhas 1088 e 3416). O texto do artigo é válido. A referência ao art. 39 da Constituição resolve para ADCT:art.39, que existe no registro. A duplicidade é do registro, não do dispositivo."
+    },
+    {
+      "source_id": "ADCT:art.25",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.25",
+      "explanation_pt": "ID ativo duas vezes (linhas 1113 e 3417). O texto é válido e os incisos I e II estão presentes na ocorrência da linha 3418. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.25:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.25:par.1",
+      "explanation_pt": "ID ativo duas vezes (linhas 1114 e 3420). O texto do § 1º é válido. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.26",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.26",
+      "explanation_pt": "ID ativo duas vezes (linhas 1117 e 3425). O texto do artigo é válido. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.27",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.27",
+      "explanation_pt": "ID ativo duas vezes (linhas 1122 e 3428). O texto é válido. A referência ao Tribunal Federal de Recursos é histórica e intencional no ADCT. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.27:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.27:par.1",
+      "explanation_pt": "ID ativo duas vezes (linhas 1123 e 3429). O texto do § 1º é válido. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.27:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.27:par.2",
+      "explanation_pt": "ID ativo duas vezes (linhas 1124 e 3430). O texto do § 2º é válido e introduz incisos que estão presentes no registro. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.27:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.27:par.3",
+      "explanation_pt": "ID ativo duas vezes (linhas 1125 e 3433). O texto é válido. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.27:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.27:par.4",
+      "explanation_pt": "ID ativo duas vezes (linhas 1126 e 3434). O texto é válido. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.28",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.28",
+      "explanation_pt": "ID ativo duas vezes (linhas 1127 e 3442). O texto é válido. A referência à Constituição de 1967 é histórica e não é ponteiro morto. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.29",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.29",
+      "explanation_pt": "ID ativo duas vezes (linhas 1130 e 3444). O texto é válido. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.30",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.30",
+      "explanation_pt": "ID ativo duas vezes (linhas 1188 e 3450). O texto é válido. A referência ao art. 98, II resolve para ADCT:art.98:inc.II (linha 1787). A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.31",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.31",
+      "explanation_pt": "ID ativo duas vezes (linhas 1198 e 3451). O texto é válido. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.32",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.32",
+      "explanation_pt": "ID ativo duas vezes (linhas 1203 e 3452). O texto é válido. A referência ao art. 236 resolve para ADCT:art.236 (linha 3307). A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.33",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.33",
+      "explanation_pt": "ID ativo duas vezes (linhas 1208 e 3453). O texto é válido e o parêntese da nota 'Vide Emenda Constitucional nº 3, de 1993' está fechado. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.34",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.34",
+      "explanation_pt": "ID ativo duas vezes (linhas 1212 e 3455). O texto é válido. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.35",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.35",
+      "explanation_pt": "ID ativo duas vezes (linhas 1227 e 3474). O texto é válido. A referência ao art. 165, § 7º resolve para ADCT:art.165:par.7 (linha 2651). A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.36",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.36",
+      "explanation_pt": "ID ativo duas vezes (linhas 1232 e 3485). O texto é válido e o parêntese da nota 'Vide Decreto Legislativo nº 66, de 1990' está fechado. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.37",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.37",
+      "explanation_pt": "ID ativo duas vezes (linhas 1240 e 3486). O texto é válido. A referência ao art. 167, III resolve para ADCT:art.167:inc.III (linha 2718). A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.38",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.38",
+      "explanation_pt": "ID ativo duas vezes (linhas 1288 e 3487). O texto é válido. A referência ao art. 169 resolve para ADCT:art.169 (linha 2785). A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.39",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.39",
+      "explanation_pt": "ID ativo duas vezes (linhas 1294 e 3493). O texto é válido. A menção ao exercício de 1989 é transitória e não tem defeito. A duplicidade é do registro."
+    },
+    {
+      "source_id": "ADCT:art.40",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.40",
+      "explanation_pt": "ID ativo duas vezes (linhas 1307 e 3495). O texto é válido e o parêntese da nota 'Vide Decreto nº 7.212, de 2010' está fechado. A duplicidade é do registro. Fora desta lista, a primeira faixa também repete ADCT:art.40:par.4 quatro vezes e ADCT:art.40:par.5 duas vezes (linhas 1315 a 1319), o que indica a mesma mistura de estruturas."
+    },
+    {
+      "source_id": "ADCT:art.41",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.41",
+      "explanation_pt": "O nó ADCT:art.41 está duplicado no registry como 'active' (linhas 1346 e 3497), com subárvores filhas diferentes. O texto do caput corresponde ao art. 41 da ADCT. Deve restar apenas uma ocorrência."
+    },
+    {
+      "source_id": "ADCT:art.41:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.41:par.1",
+      "explanation_pt": "ADCT:art.41:par.1 aparece duas vezes como 'active' (linhas 1347 e 3498). A cópia da linha 1347 tem incisos I-III que não constam do texto do § 1º, o que indica divergência de estrutura entre as duplicatas. Deve restar uma só, com a estrutura correta."
+    },
+    {
+      "source_id": "ADCT:art.41:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.41:par.2",
+      "explanation_pt": "ADCT:art.41:par.2 está duplicado como 'active' (linhas 1351 e 3499). O texto é válido, mas a duplicidade torna a referência ambígua."
+    },
+    {
+      "source_id": "ADCT:art.41:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.41:par.3",
+      "explanation_pt": "ADCT:art.41:par.3 está duplicado como 'active' (linhas 1352 e 3500). A referência externa à Constituição de 1967 não é falha. A duplicidade do ID é a falha."
+    },
+    {
+      "source_id": "ADCT:art.42",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.42",
+      "explanation_pt": "ADCT:art.42 aparece duas vezes como 'active' (linhas 1354 e 3501). A cópia da linha 1354 tem parágrafos 1 a 3, enquanto a da linha 3501 tem incisos I e II e parágrafo único. Deve restar uma só, com a estrutura conferida contra o texto oficial."
+    },
+    {
+      "source_id": "ADCT:art.43",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.43",
+      "explanation_pt": "ADCT:art.43 está duplicado como 'active' (linhas 1358 e 3505). O texto é válido e a marcação '(Regulamento)' está fechada."
+    },
+    {
+      "source_id": "ADCT:art.44",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.44",
+      "explanation_pt": "ADCT:art.44 está duplicado como 'active' (linhas 1369 e 3506). As duas cópias têm filhos diferentes (parágrafo único na primeira; §§ 1 a 3 na segunda), e o texto do caput parece não ter parágrafos. A referência ao art. 176, § 1º, da Constituição é externa e válida."
+    },
+    {
+      "source_id": "ADCT:art.45",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.45",
+      "explanation_pt": "ADCT:art.45 está duplicado como 'active' (linhas 1371 e 3510). As referências ao art. 177, II, da Constituição e à Lei nº 2.004/1953 são externas e não contam como falha."
+    },
+    {
+      "source_id": "ADCT:art.46",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.46",
+      "explanation_pt": "ADCT:art.46 está duplicado como 'active' (linhas 1374 e 3512). As cópias têm subestruturas diferentes (§§ 1 a 3 na primeira; parágrafo único com incisos I a IV na segunda). O texto é válido."
+    },
+    {
+      "source_id": "ADCT:art.47",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.47",
+      "explanation_pt": "ADCT:art.47 está duplicado como 'active' (linhas 1378 e 3518). O texto do caput é válido e termina em dois-pontos, como esperado para uma enumeração. A duplicidade do ID é a falha."
+    },
+    {
+      "source_id": "ADCT:art.48",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.48",
+      "explanation_pt": "ADCT:art.48 está duplicado como 'active' (linhas 1379 e 3533). Na primeira cópia há incisos I a XV, que não aparecem na segunda. O texto do caput é válido."
+    },
+    {
+      "source_id": "ADCT:art.49",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.49",
+      "explanation_pt": "ADCT:art.49 está duplicado como 'active' (linhas 1395 e 3534). A primeira cópia tem incisos I a XVIII (com V-A e X-A), e a segunda tem §§ 1 a 4. O texto é válido."
+    },
+    {
+      "source_id": "ADCT:art.50",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.50",
+      "explanation_pt": "ADCT:art.50 está duplicado como 'active' (linhas 1416 e 3539). O texto é válido, mas há dois nós com o mesmo ID."
+    },
+    {
+      "source_id": "ADCT:art.51",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.51",
+      "explanation_pt": "ADCT:art.51 está duplicado como 'active' (linhas 1419 e 3540). A primeira cópia tem incisos I a V e a segunda tem §§ 1 a 3. O texto é válido."
+    },
+    {
+      "source_id": "ADCT:art.52",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.52",
+      "explanation_pt": "ADCT:art.52 está duplicado como 'active' (linhas 1425 e 3544). A referência ao art. 192 da Constituição é externa e válida. A duplicidade do ID é a falha."
+    },
+    {
+      "source_id": "ADCT:art.52:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.52:inc.I",
+      "explanation_pt": "ADCT:art.52:inc.I está duplicado como 'active' (linhas 1426 e 3545). O texto do inciso é válido."
+    },
+    {
+      "source_id": "ADCT:art.52:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.52:par.unico",
+      "explanation_pt": "ADCT:art.52:par.unico está duplicado como 'active' (linhas 1446 e 3547). O texto do parágrafo único é válido."
+    },
+    {
+      "source_id": "ADCT:art.53",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.53",
+      "explanation_pt": "ADCT:art.53 está duplicado como 'active' (linhas 1447 e 3548). A primeira cópia tem §§ 1 a 8 e a segunda tem incisos I a VI e parágrafo único. A referência à Lei nº 5.315/1967 é externa e válida."
+    },
+    {
+      "source_id": "ADCT:art.54",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.54",
+      "explanation_pt": "ADCT:art.54 está duplicado como 'active' (linhas 1456 e 3556). A primeira cópia tem incisos I e II com alíneas e a segunda tem §§ 1 a 3. As referências aos Decretos-Lei nº 5.813/1943 e 9.882/1946 são externas."
+    },
+    {
+      "source_id": "ADCT:art.55",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.55",
+      "explanation_pt": "ADCT:art.55 está duplicado como 'active' (linhas 1465 e 3560). A primeira cópia tem incisos I a VI e §§ 1 a 4. O texto do caput é válido."
+    },
+    {
+      "source_id": "ADCT:art.56",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.56",
+      "explanation_pt": "ADCT:art.56 está duplicado como 'active' (linhas 1476 e 3561). A primeira cópia tem incisos I e II e §§ 1 a 3. As referências aos Decretos-Lei e à Lei nº 7.611/1987 são externas."
+    },
+    {
+      "source_id": "ADCT:art.57",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.57",
+      "explanation_pt": "ADCT:art.57 está duplicado como 'active' (linhas 1482 e 3562). A primeira cópia tem §§ 1 a 8 e a segunda tem §§ 1 a 4. O texto do caput é válido."
+    },
+    {
+      "source_id": "ADCT:art.57:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.57:par.1",
+      "explanation_pt": "ADCT:art.57:par.1 está duplicado como 'active' (linhas 1483 e 3563). O texto é válido."
+    },
+    {
+      "source_id": "ADCT:art.57:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.57:par.2",
+      "explanation_pt": "ADCT:art.57:par.2 está duplicado como 'active' (linhas 1484 e 3564). Fora das categorias auditadas, o texto traz a grafia 'de 198 6', com espaço no ano, que deve ser corrigida para 1986. A referência à Lei nº 7.578/1986 é externa."
+    },
+    {
+      "source_id": "ADCT:art.57:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.57:par.3",
+      "explanation_pt": "ADCT:art.57:par.3 está duplicado como 'active' (linhas 1485 e 3565). O texto é válido."
+    },
+    {
+      "source_id": "ADCT:art.57:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.57:par.4",
+      "explanation_pt": "Há dois nós ativos com este ID no registry (linhas 1490 e 3566), e os dois blocos divergem nos filhos: o bloco 1 lista os §§ 1º a 8º, enquanto o bloco 2 lista só os §§ 1º a 4º. O texto do § 4º está correto. A falha é de indexação, e é preciso manter um único nó."
+    },
+    {
+      "source_id": "ADCT:art.58",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.58",
+      "explanation_pt": "ID duplicado (linhas 1497 e 3567). O bloco 1 traz §§ 1º a 4º e incisos I a VI, e o bloco 2 traz apenas parágrafo único. O caput é redação válida e não tem erro textual; a duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.59",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.59",
+      "explanation_pt": "ID duplicado (linhas 1508 e 3569). O bloco 1 atribui ao ADCT os incisos I a VII, mas o art. 59 do ADCT tem apenas parágrafo único, como mostra o bloco 2 e o próprio texto. Os incisos pertencem ao art. 59 da Constituição Federal, então o bloco 1 contém conteúdo misattribuído. O caput está correto."
+    },
+    {
+      "source_id": "ADCT:art.59:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.59:par.unico",
+      "explanation_pt": "ID duplicado (linhas 1516 e 3570). O texto do parágrafo único é válido. A duplicidade decorre dos dois blocos do registry."
+    },
+    {
+      "source_id": "ADCT:art.60",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.60",
+      "explanation_pt": "ID duplicado (linhas 1517 e 3571). O caput enumera apenas três valores (12%, 15% e 17%). O bloco 1 (incisos I a III) corresponde a esse texto, enquanto o bloco 2 traz incisos I a VI, que não batem com o caput. O texto em si é válido."
+    },
+    {
+      "source_id": "ADCT:art.60:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.60:inc.I",
+      "explanation_pt": "ID duplicado (linhas 1518 e 3572). O texto (12%, primeiro ano) é válido e coincide com o caput. A falha é do registry."
+    },
+    {
+      "source_id": "ADCT:art.60:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.60:inc.II",
+      "explanation_pt": "ID duplicado (linhas 1519 e 3573). O texto (15%, segundo ano) é válido. A falha é do registry."
+    },
+    {
+      "source_id": "ADCT:art.60:inc.III",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.60:inc.III",
+      "explanation_pt": "ID duplicado (linhas 1520 e 3574). O texto (17%, terceiro ano) é válido. A falha é do registry."
+    },
+    {
+      "source_id": "ADCT:art.60:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.60:par.1",
+      "explanation_pt": "ID duplicado (linhas 1521 e 3578). A referência à alínea b do inciso V do art. 212-A é a Constituição Federal, não um dano do registry. O texto é válido. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.60:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.60:par.2",
+      "explanation_pt": "ID duplicado (linhas 1522 e 3585). A referência à alínea c do inciso V do art. 212-A é a Constituição Federal. O texto é válido. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.61",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.61",
+      "explanation_pt": "ID duplicado (linhas 1530 e 3591). O texto é válido e referencia o art. 213 da Constituição Federal. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.62",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.62",
+      "explanation_pt": "ID duplicado (linhas 1541 e 3592). O texto é válido. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.63",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.63",
+      "explanation_pt": "ID duplicado (linhas 1562 e 3593). O texto do caput é válido. O bloco 2 cria um parágrafo único que o texto não tem, o que mostra divergência entre os blocos. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.64",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.64",
+      "explanation_pt": "ID duplicado (linhas 1565 e 3595). O texto é válido. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.65",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.65",
+      "explanation_pt": "ID duplicado (linhas 1570 e 3596). O texto tem um único parágrafo, mas o bloco 1 cria um parágrafo único que não existe no texto. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.66",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.66",
+      "explanation_pt": "ID duplicado (linhas 1572 e 3597). O bloco 1 traz §§ 1º a 7º, enquanto o texto tem apenas caput. O texto é válido. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.67",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.67",
+      "explanation_pt": "ID duplicado (linhas 1580 e 3598). As menções (Vide ADC 87) e (Vide ADI 7582/7583/7586) são referências externas e não geram falha de citação. O texto é válido. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.68",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.68",
+      "explanation_pt": "ID duplicado (linhas 1581 e 3599). O bloco 1 traz §§ e incisos que o texto do caput não tem. O texto é válido. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.69",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.69",
+      "explanation_pt": "ID duplicado (linhas 1588 e 3600). O texto é válido. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.70",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.70",
+      "explanation_pt": "ID duplicado (linhas 1589 e 3601). O bloco 1 cria um parágrafo único que o texto não tem. O texto é válido e a referência ao art. 125, § 1º, é à Constituição Federal. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.72",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.72",
+      "explanation_pt": "ID duplicado (linhas 1607 e 3602). O caput diz Integram o Fundo Social de Emergência: e introduz incisos. O bloco 2 traz os incisos I a VI, mas o bloco 1 não tem nenhum inciso. O bloco 2 é o que sustenta o texto. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.72:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.72:par.1",
+      "explanation_pt": "ID duplicado (linhas 1608 e 3609). A remissão aos incisos III e V só resolve no bloco 2. O bloco 1 não tem incisos em art. 72, então a referência fica quebrada se esse bloco prevalecer. O texto é válido. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.72:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.72:par.2",
+      "explanation_pt": "ID duplicado (linhas 1609 e 3610). Os incisos I, II, III e V citados existem só no bloco 2. O texto tem um erro de digitação, artigos, 159 com vírgula espúria, que não entra nas cinco categorias. Não é falha de citação, mas vale corrigir para artigos 159. A duplicidade é do registry."
+    },
+    {
+      "source_id": "ADCT:art.73",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.73",
+      "explanation_pt": "ID duplicado (linhas 1610 e 3614). O bloco 1 registra para ADCT art. 73 um texto sobre o Tribunal de Contas da União com §§ 1º a 4º, que é conteúdo da Constituição Federal (art. 73) e foi misattribuído. O bloco 2 tem o texto correto do Fundo Social de Emergência, que é o que deve prevalecer. O inciso V do art. 59 citado é da Constituição Federal."
+    },
+    {
+      "source_id": "ADCT:art.74",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.74",
+      "explanation_pt": "O ID aparece duas vezes como ativo no registry (linhas 1621 e 3615) com filhos divergentes: uma cópia traz incisos I a IV e §§ 1º e 2º; a outra traz §§ 1º a 4º. O texto do art. 74 tem apenas caput e §§ 1º e 2º, então nenhuma das cópias corresponde integralmente ao texto. Deve permanecer uma única cópia, a que reproduz o texto."
+    },
+    {
+      "source_id": "ADCT:art.74:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.74:par.1",
+      "explanation_pt": "ID duplicado (linhas 1626 e 3616). O conteúdo do § 1º confere com o texto, portanto basta eliminar a cópia redundante."
+    },
+    {
+      "source_id": "ADCT:art.74:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.74:par.2",
+      "explanation_pt": "ID duplicado (linhas 1627 e 3617). A remissão aos arts. 153, § 5º, e 154, I, da Constituição refere-se à Constituição Federal, que não está no registry, portanto não é referência morta. Corrigir apenas a duplicidade."
+    },
+    {
+      "source_id": "ADCT:art.75",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.75",
+      "explanation_pt": "ID duplicado (linhas 1628 e 3620). A cópia da linha 1628 tem 'par.unico' e a da linha 3620 tem §§ 1º a 3º; o texto é um artigo único sem parágrafos, então ambos os filhos são estruturas não sustentadas pelo texto. A leis citadas (Lei 9.311 e Lei 9.539) são externas e não geram falha."
+    },
+    {
+      "source_id": "ADCT:art.76",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.76",
+      "explanation_pt": "ID duplicado (linhas 1630 e 3624). A cópia da linha 3624 traz §§ 1º a 6º, que não aparecem no texto (apenas caput). O prazo de 31/12/2032 é regra transitória válida dentro da janela de desvinculação e não é a falha apontada."
+    },
+    {
+      "source_id": "ADCT:art.77",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.77",
+      "explanation_pt": "ID duplicado (linhas 1631 e 3647). O caput termina em dois-pontos ('serão equivalentes:'), exigindo incisos. A cópia da linha 1631 não tem incisos; a da linha 3647 tem os incisos I a III. A cópia sem incisos está incompleta."
+    },
+    {
+      "source_id": "ADCT:art.77:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.77:inc.II",
+      "explanation_pt": "ID duplicado (linhas 1632 e 3651). O § 1º remete aos 'incisos II e III' do próprio art. 77. Esses incisos existem só na cópia das linhas 3647 a 3650; na cópia da linha 1632 a remissão fica morta. Deve-se manter a cópia completa."
+    },
+    {
+      "source_id": "ADCT:art.77:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.77:par.2",
+      "explanation_pt": "ID duplicado (linhas 1633 e 3652). O texto do § 2º confere com a estrutura; falta apenas eliminar a duplicidade."
+    },
+    {
+      "source_id": "ADCT:art.77:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.77:par.3",
+      "explanation_pt": "ID duplicado (linhas 1634 e 3653). A remissão ao art. 74 refere-se à Constituição Federal, que não está no registry, portanto não é referência morta."
+    },
+    {
+      "source_id": "ADCT:art.77:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.77:par.4",
+      "explanation_pt": "ID duplicado (linhas 1635 e 3654). A remissão ao art. 198, § 3º, é à Constituição Federal (fora do registry). A cópia da linha 1635 tem um § 5º que não existe no texto, então também deve ser eliminada."
+    },
+    {
+      "source_id": "ADCT:art.79",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.79",
+      "explanation_pt": "ID duplicado (linhas 1639 e 3655). Ambas as cópias têm 'par.unico' e o texto confere; falta apenas eliminar a duplicidade."
+    },
+    {
+      "source_id": "ADCT:art.79:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.79:par.unico",
+      "explanation_pt": "ID duplicado (linhas 1640 e 3656). O texto do parágrafo único confere com a estrutura; falta eliminar a duplicidade."
+    },
+    {
+      "source_id": "ADCT:art.80",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.80",
+      "explanation_pt": "ID duplicado (linhas 1641 e 3657). Ambas as cópias não têm filhos, embora o caput termine em dois-pontos ('Compõem o Fundo...:'). Os incisos faltantes são a causa da referência morta no art. 83 (art. 80, II)."
+    },
+    {
+      "source_id": "ADCT:art.81",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.81",
+      "explanation_pt": "ID duplicado (linhas 1642 e 3658). A cópia da linha 1642 tem §§ 1º e 2º que não aparecem no texto (artigo único). A duplicidade deve ser resolvida mantendo a versão fiel ao texto."
+    },
+    {
+      "source_id": "ADCT:art.82",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.82",
+      "explanation_pt": "ID duplicado (linhas 1645 e 3659). A cópia da linha 3659 tem §§ 1º e 2º; a da linha 1645 não tem. O § 2º é o alvo da remissão do art. 83, então a cópia com parágrafos é a que deve permanecer."
+    },
+    {
+      "source_id": "ADCT:art.83",
+      "is_real_fault": true,
+      "fault_category": "dead_or_revoked_reference",
+      "resolved_target_id": "ADCT:art.80:inc.II",
+      "explanation_pt": "Referência morta: o texto remete aos 'arts. 80, II', mas o nó ADCT:art.80:inc.II não existe em nenhuma cópia (art. 80 não tem filhos no registry). O ID ADCT:art.83 também está duplicado (linhas 1646 e 3662). A remissão ao art. 82, § 2º só resolve na cópia da linha 3660. A palavra 'Vigência' no fim do texto é resíduo de extração, não falha de nó."
+    },
+    {
+      "source_id": "ADCT:art.88",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.88",
+      "explanation_pt": "ID duplicado (linhas 1702 e 3663). O caput termina em dois-pontos, exigindo incisos. A cópia da linha 3663 tem os incisos I e II; a da linha 1702 não tem. A remissão ao inciso III do caput do art. 156 da CF é externa ao registry."
+    },
+    {
+      "source_id": "ADCT:art.89",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.89",
+      "explanation_pt": "ID duplicado (linhas 1703 e 3666). A cópia da linha 1703 tem incisos I a VII e a da linha 3666 tem §§ 1º e 2º; o texto não tem nenhum dos dois. A referência à LC 41/1981 é externa ao registry e não é falha."
+    },
+    {
+      "source_id": "ADCT:art.93",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.93",
+      "explanation_pt": "ID duplicado (linhas 1743 e 3669). A remissão ao art. 159, III, e § 4º refere-se à Constituição Federal, fora do registry. Apenas a duplicidade deve ser corrigida."
+    },
+    {
+      "source_id": "ADCT:art.94",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.94",
+      "explanation_pt": "ID duplicado (linhas 1756 e 3670). A remissão ao art. 146, III, d, refere-se à Constituição Federal, fora do registry. Apenas a duplicidade deve ser corrigida."
+    },
+    {
+      "source_id": "ADCT:art.95",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.95",
+      "explanation_pt": "ID duplicado (linhas 1758 e 3671). A cópia da linha 1758 tem incisos I a III e parágrafo único com incisos I a V; a da linha 3671 não tem filhos. O texto é um artigo único sem subdivisões, então as duas estruturas divergem do texto."
+    },
+    {
+      "source_id": "ADCT:art.96",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.96",
+      "explanation_pt": "ID duplicado (linhas 1768 e 3672). A cópia da linha 1768 tem incisos I e II com alíneas, e a alínea 'b' do inciso II aparece duas vezes na mesma cópia (linhas 1778 e 1779). O texto é um caput sem subdivisões, então os filhos são espúrios. O registry tem ainda duplicidade interna que deve ser tratada."
+    },
+    {
+      "source_id": "ADCT:art.97",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.97",
+      "explanation_pt": "ID duplicado (linhas 1784 e 3673). A cópia da linha 3673 tem §§ 1º a 14 com incisos; a da linha 1784 não tem filhos. As remissões a §§ do art. 100 e ao § 15 do art. 100 são à Constituição Federal, fora do registry. Mantém-se a cópia estruturada."
+    },
+    {
+      "source_id": "ADCT:art.98",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.98",
+      "explanation_pt": "ID duplicado (linhas 1785 e 3719). A cópia da linha 1785 tem incisos I e II além dos §§ 1º e 2º; a da linha 3719 tem só §§ 1º e 2º. A duplicidade deve ser eliminada mantendo a estrutura fiel ao texto."
+    },
+    {
+      "source_id": "ADCT:art.98:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.98:par.1",
+      "explanation_pt": "ID duplicado (linhas 1788 e 3720). O texto do § 1º confere com a estrutura. O prazo de 8 anos é transitório e já expirado, mas isso não é falha de nó nas categorias auditadas; a falha aqui é apenas a duplicidade."
+    },
+    {
+      "source_id": "ADCT:art.98:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.98:par.2",
+      "explanation_pt": "ID duplicado: 'ADCT:art.98:par.2' está ativo nas linhas 1789 e 3721 do registry. Deve haver apenas uma entrada ativa para este dispositivo."
+    },
+    {
+      "source_id": "ADCT:art.99",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.99",
+      "explanation_pt": "ID duplicado: 'ADCT:art.99' está ativo nas linhas 1790 e 3722 do registry. As duas entradas precisam ser unificadas."
+    },
+    {
+      "source_id": "ADCT:art.100",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.100",
+      "explanation_pt": "ID duplicado: 'ADCT:art.100' está ativo nas linhas 1798 e 3728 do registry. A primeira entrada tem a árvore completa de parágrafos e a segunda não tem filhos, o que indica cópia inconsistente."
+    },
+    {
+      "source_id": "ADCT:art.101",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.101",
+      "explanation_pt": "ID duplicado: 'ADCT:art.101' está ativo nas linhas 1857 e 3729 do registry, com estruturas de parágrafos diferentes (par.unico em uma, par.1 a par.3 na outra)."
+    },
+    {
+      "source_id": "ADCT:art.113",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.113",
+      "explanation_pt": "ID duplicado: 'ADCT:art.113' está ativo nas linhas 2013 e 3750 do registry."
+    },
+    {
+      "source_id": "ADCT:art.115",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.115",
+      "explanation_pt": "ID duplicado: 'ADCT:art.115' está ativo nas linhas 2018 e 3751. A segunda cópia tem os incisos I a IV exigidos pelo caput, a primeira não tem, então a cópia incompleta deve ser retirada."
+    },
+    {
+      "source_id": "ADCT:art.115:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.115:par.1",
+      "explanation_pt": "ID duplicado: 'ADCT:art.115:par.1' está ativo nas linhas 2019 e 3756 do registry."
+    },
+    {
+      "source_id": "ADCT:art.115:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.115:par.2",
+      "explanation_pt": "ID duplicado: 'ADCT:art.115:par.2' está ativo nas linhas 2020 e 3757 do registry."
+    },
+    {
+      "source_id": "ADCT:art.116",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.116",
+      "explanation_pt": "ID duplicado: 'ADCT:art.116' está ativo nas linhas 2021 e 3759 do registry."
+    },
+    {
+      "source_id": "ADCT:art.118",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.118",
+      "explanation_pt": "ID duplicado: 'ADCT:art.118' está ativo nas linhas 2022 e 3761 do registry. O prazo de 31/12/2022 já se esgotou, mas isso não afeta a validade do nó."
+    },
+    {
+      "source_id": "ADCT:art.119",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.119",
+      "explanation_pt": "ID duplicado: 'ADCT:art.119' está ativo nas linhas 2027 e 3762 do registry. A eficácia do dispositivo é limitada aos exercícios de 2020 e 2021, mas o nó segue ativo."
+    },
+    {
+      "source_id": "ADCT:art.119:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.119:par.unico",
+      "explanation_pt": "ID duplicado: 'ADCT:art.119:par.unico' está ativo nas linhas 2032 e 3763 do registry."
+    },
+    {
+      "source_id": "ADCT:art.120",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.120",
+      "explanation_pt": "ID duplicado: 'ADCT:art.120' está ativo nas linhas 2033 e 3764 do registry. O reconhecimento de estado de emergência refere-se a 2022."
+    },
+    {
+      "source_id": "ADCT:art.121",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.121",
+      "explanation_pt": "ID duplicado: 'ADCT:art.121' está ativo nas linhas 2041 e 3768 do registry."
+    },
+    {
+      "source_id": "ADCT:art.122",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.122",
+      "explanation_pt": "ID duplicado: 'ADCT:art.122' está ativo nas linhas 2051 e 3769 do registry. O prazo de 31/12/2023 já se esgotou, mas o nó segue ativo."
+    },
+    {
+      "source_id": "ADCT:art.123",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.123",
+      "explanation_pt": "ID duplicado: 'ADCT:art.123' está ativo nas linhas 2054 e 3770 do registry."
+    },
+    {
+      "source_id": "ADCT:art.125",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.125",
+      "explanation_pt": "ID duplicado: 'ADCT:art.125' está ativo nas linhas 2060 e 3771 do registry. O texto é transitório de 2026 e não constitui falha de redação."
+    },
+    {
+      "source_id": "ADCT:art.125:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.125:par.1",
+      "explanation_pt": "ID duplicado: 'ADCT:art.125:par.1' está ativo nas linhas 2061 e 3772 do registry."
+    },
+    {
+      "source_id": "ADCT:art.125:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.125:par.2",
+      "explanation_pt": "ID duplicado: 'ADCT:art.125:par.2' está ativo nas linhas 2062 e 3773 do registry."
+    },
+    {
+      "source_id": "ADCT:art.125:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.125:par.3",
+      "explanation_pt": "ID duplicado: 'ADCT:art.125:par.3' está ativo nas linhas 2063 e 3774 do registry."
+    },
+    {
+      "source_id": "ADCT:art.125:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.125:par.4",
+      "explanation_pt": "ID duplicado: 'ADCT:art.125:par.4' está ativo nas linhas 2064 e 3777 do registry."
+    },
+    {
+      "source_id": "ADCT:art.126",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.126",
+      "explanation_pt": "ID duplicado: 'ADCT:art.126' está ativo nas linhas 2068 e 3778 do registry. A primeira cópia não tem os incisos I a III que o texto anuncia, enquanto a segunda os tem."
+    },
+    {
+      "source_id": "ADCT:art.127",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.127",
+      "explanation_pt": "ID duplicado: 'ADCT:art.127' está ativo nas linhas 2070 e 3786 do registry, com árvores de parágrafos diferentes."
+    },
+    {
+      "source_id": "ADCT:art.128",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.128",
+      "explanation_pt": "ID duplicado: 'ADCT:art.128' está ativo nas linhas 2077 e 3788 do registry."
+    },
+    {
+      "source_id": "ADCT:art.128:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.128:inc.I",
+      "explanation_pt": "ID duplicado: 'ADCT:art.128:inc.I' está ativo nas linhas 2078 e 3789 do registry. Na primeira cópia há alíneas (al.a a al.d) que não aparecem na segunda."
+    },
+    {
+      "source_id": "ADCT:art.128:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.128:inc.II",
+      "explanation_pt": "O ID aparece duas vezes e ativo no registry. A entrada candidata (II - 8/10, em 2030, EC 132) é a correta. A outra entrada com o mesmo ID é o inciso II do art. 128 da Constituição Federal (II - os Ministérios Públicos dos Estados), rotulado como ADCT. Deve ser reindexado para CF:art.128:inc.II."
+    },
+    {
+      "source_id": "ADCT:art.128:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.128:par.1",
+      "explanation_pt": "ID duplicado e ativo. O candidato (benefícios de ICMS/PIS-Cofins reduzidos na mesma proporção, EC 132) é o correto. A outra entrada é o § 1º do art. 128 da CF (chefia do Ministério Público da União pelo Procurador-Geral), mal rotulada como ADCT. Deve ser reindexada para CF:art.128:par.1."
+    },
+    {
+      "source_id": "ADCT:art.128:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.128:par.2",
+      "explanation_pt": "ID duplicado e ativo. O candidato (§ 2º, LC 160/2017, EC 132) é o correto. A outra entrada é um § 2º da CF/88 do art. 128 (Ministério Público), mal rotulado como ADCT. Deve ser reindexado para CF:art.128:par.2."
+    },
+    {
+      "source_id": "ADCT:art.128:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.128:par.3",
+      "explanation_pt": "ID duplicado e ativo. O candidato (§ 3º, manutenção dos percentuais até 31/12/2032, EC 132) é o correto. A outra entrada é um § 3º do art. 128 da CF/88, mal rotulado como ADCT. Deve ser reindexado para CF:art.128:par.3. Há ainda um espaço antes do ponto em 'caput .', que é cosmético."
+    },
+    {
+      "source_id": "ADCT:art.129",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.129",
+      "explanation_pt": "ID duplicado e ativo. O candidato (extinção dos impostos a partir de 2033, EC 132) é o correto. A outra entrada é o art. 129 da CF/88 (funções do Ministério Público), com incisos I a IX, rotulada como ADCT. Deve ser reindexada para CF:art.129."
+    },
+    {
+      "source_id": "ADCT:art.130",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.130",
+      "explanation_pt": "ID duplicado e ativo. O candidato (Resolução do Senado para alíquotas de referência, EC 132) é o correto. A outra entrada é um art. 130 da CF/88 (Ministério Público junto ao TCU), mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.131",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.131",
+      "explanation_pt": "ID duplicado e ativo. O candidato (distribuição da arrecadação do IBS de 2029 a 2077, EC 132) é o correto. A outra entrada é um art. 131 da CF/88 (Advocacia-Geral da União), mal rotulado como ADCT. A vigência 2029–2077 é regra transitória válida e não é o problema."
+    },
+    {
+      "source_id": "ADCT:art.133",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.133",
+      "explanation_pt": "ID duplicado e ativo. O candidato (tributos fora da base de cálculo do IBS e da CBS, EC 132) é o correto. A outra entrada é um art. 133 da CF/88 (advocacia), mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.134",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.134",
+      "explanation_pt": "ID duplicado e ativo. O candidato (aproveitamento dos saldos credores do ICMS ao final de 2032, EC 132) é o correto. A outra entrada é um art. 134 da CF/88 (Defensoria Pública), mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.134:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.134:par.1",
+      "explanation_pt": "ID duplicado e ativo. O candidato (§ 1º, saldos credores homologados, EC 132) é o correto. A outra entrada é um § 1º do art. 134 da CF/88, mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.134:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.134:par.2",
+      "explanation_pt": "ID duplicado e ativo. O candidato (§ 2º, créditos reconhecidos após o prazo, EC 132) é o correto. A outra entrada é um § 2º do art. 134 da CF/88, mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.134:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.134:par.3",
+      "explanation_pt": "ID duplicado e ativo. O candidato (§ 3º, compensação pelo Comitê Gestor, EC 132) é o correto. A outra entrada é um § 3º do art. 134 da CF/88, mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.134:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.134:par.4",
+      "explanation_pt": "ID duplicado e ativo. O candidato (§ 4º, dedução pelo Comitê Gestor, EC 132) é o correto. A outra entrada é um § 4º do art. 134 da CF/88, mal rotulado como ADCT. As referências a arts. 158, IV, 198, 204, 212 e 216 são à Constituição e não são falhas."
+    },
+    {
+      "source_id": "ADCT:art.135",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.135",
+      "explanation_pt": "ID duplicado e ativo. O candidato (utilização dos créditos de PIS/Cofins e IPI após a extinção, EC 132) é o correto. A outra entrada é um art. 135 da CF/88 (servidores públicos), mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.136",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.136",
+      "explanation_pt": "ID duplicado e ativo. O candidato (contribuições estaduais sobre fundos de infraestrutura, EC 132) é o correto. A outra entrada é um art. 136 da CF/88 (estado de defesa), mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.137",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.137",
+      "explanation_pt": "ID duplicado e ativo. O candidato (saldos do Fundo Nacional de Saúde e de Assistência Social na pandemia, EC 132) é o correto. A outra entrada é um art. 137 da CF/88 (estado de sítio), com incisos I e II e parágrafo único, mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.138",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.138",
+      "explanation_pt": "ID duplicado e ativo. O candidato (vinculação de receitas até 2032, EC 135) é o correto. A outra entrada é um art. 138 da CF/88 (Título V), mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.139",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.139",
+      "explanation_pt": "ID duplicado e ativo. O candidato (vedações do EC 142, de 2026) é o correto. A outra entrada é um art. 139 da CF/88 (Título V), com incisos I a VII e parágrafo único, mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.139:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.139:inc.I",
+      "explanation_pt": "ID duplicado e ativo. O candidato (inciso I, EC 142/2026, fundos vinculados e Funapol) é o correto. A outra entrada é um inciso I do art. 139 da CF/88, mal rotulado como ADCT. Os parênteses de '(Funapol)' estão fechados."
+    },
+    {
+      "source_id": "ADCT:art.139:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.139:inc.II",
+      "explanation_pt": "ID duplicado e ativo. O candidato (inciso II, EC 142/2026) é o correto. A outra entrada é um inciso II do art. 139 da CF/88, mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.139:inc.III",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.139:inc.III",
+      "explanation_pt": "ID duplicado e ativo. O candidato (inciso III, EC 142/2026) é o correto. A outra entrada é um inciso III do art. 139 da CF/88, mal rotulado como ADCT."
+    },
+    {
+      "source_id": "ADCT:art.140",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "ADCT:art.140",
+      "explanation_pt": "ID duplicado e ativo. O candidato (10% do superávit do Fundo Social, EC 142/2026) é o correto. A outra entrada é um art. 140 da CF/88 (Título V), mal rotulado como ADCT. A referência à Lei 12.351/2010 é externa e não é falha."
+    },
+    {
+      "source_id": "LCP214:art.1:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.1:inc.I",
+      "explanation_pt": "O ID LCP214:art.1:inc.I aparece duas vezes como ativo no registro (linhas 4374 e 4376). O texto do inciso não traz marca de alteração posterior, então a duplicidade é de indexação e não de redação. Deve-se manter um único nó."
+    },
+    {
+      "source_id": "LCP214:art.1:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.1:inc.II",
+      "explanation_pt": "O ID LCP214:art.1:inc.II está duplicado no registro (linhas 4375 e 4379), sem marca de alteração no texto. É colisão de ID a ser eliminada; o dispositivo em si está íntegro."
+    },
+    {
+      "source_id": "LCP214:art.1:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.1:par.1",
+      "explanation_pt": "O ID LCP214:art.1:par.1 aparece duas vezes como ativo (linhas 4388 e 4391). O § 1º é um dispositivo original, sem alteração posterior, então a duplicidade é de registro e deve ser colapsada."
+    },
+    {
+      "source_id": "LCP214:art.1:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.1:par.2",
+      "explanation_pt": "O ID LCP214:art.1:par.2 está duplicado (linhas 4389 e 4392), com incisos I a VIII já indexados sob o mesmo caminho. O dispositivo original não foi renumerado, então é colisão de registro."
+    },
+    {
+      "source_id": "LCP214:art.1:par.3",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.1:par.3",
+      "explanation_pt": "O ID LCP214:art.1:par.3 aparece duas vezes (linhas 4390 e 4401). Não há marca de alteração no texto, então a duplicidade deve ser resolvida no registro."
+    },
+    {
+      "source_id": "LCP214:art.7",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.7-A",
+      "explanation_pt": "O texto «Art. 7º-A», incluído pela LC 227/2026, está indexado como LCP214:art.7, colidindo com o art. 7º original (linhas 4460 e 4466). O dispositivo novo precisa de ID próprio, por exemplo LCP214:art.7-A."
+    },
+    {
+      "source_id": "LCP214:art.7:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.7-A:inc.I",
+      "explanation_pt": "O inciso «redução a zero de alíquota», do art. 7º-A, está indexado como art.7:inc.I, que já pertence ao art. 7º original (linhas 4461 e 4467). Deve ser reindexado sob o ID do art. 7º-A."
+    },
+    {
+      "source_id": "LCP214:art.7:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.7-A:inc.II",
+      "explanation_pt": "O inciso «suspensão com conversão em alíquota zero», do art. 7º-A, colide com o art.7:inc.II original (linhas 4462 e 4468). Deve ser reindexado sob LCP214:art.7-A."
+    },
+    {
+      "source_id": "LCP214:art.26:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.26:par.5-B",
+      "explanation_pt": "O § 5º-B, incluído pela LC 227/2026, está indexado como art.26:par.5, que já é o § 5º (linhas 4754 e 4764). O ID deve refletir a designação «5º-B» para não colidir com o § 5º."
+    },
+    {
+      "source_id": "LCP214:art.26:par.9",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.26:par.9-A",
+      "explanation_pt": "O § 9º-A, incluído pela LC 227/2026, está indexado como art.26:par.9, que já é o § 9º (linhas 4772 e 4773). O nó deveria ser LCP214:art.26:par.9-A."
+    },
+    {
+      "source_id": "LCP214:art.31:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.31:par.1-A",
+      "explanation_pt": "O § 1º-A, incluído pela LC 227/2026, está indexado como art.31:par.1, colidindo com o § 1º original (linhas 4814 e 4817). Deve ter ID próprio, por exemplo par.1-A."
+    },
+    {
+      "source_id": "LCP214:art.31:par.1:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.31:par.1-A:inc.I",
+      "explanation_pt": "O inciso I do § 1º-A (originador da transação de pagamento) está indexado sob o inciso I do § 1º original (linhas 4815 e 4818). A duplicidade decorre do mesmo erro de numeração do parágrafo."
+    },
+    {
+      "source_id": "LCP214:art.31:par.1:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.31:par.1-A:inc.II",
+      "explanation_pt": "O inciso II do § 1º-A (transações iniciadas pelo recebedor) colide com o inciso II do § 1º original (linhas 4816 e 4819). Deve ser reindexado sob o § 1º-A."
+    },
+    {
+      "source_id": "LCP214:art.32:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.32:par.2-A",
+      "explanation_pt": "O § 2º-A, incluído pela LC 227/2026, está indexado como art.32:par.2, que já é o § 2º (linhas 4827 e 4831). Deve receber o ID par.2-A."
+    },
+    {
+      "source_id": "LCP214:art.33:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.33:par.2-A",
+      "explanation_pt": "O § 2º-A, incluído pela LC 227/2026, está indexado como art.33:par.2, que já é o § 2º (linhas 4842 e 4846). Deve receber o ID par.2-A."
+    },
+    {
+      "source_id": "LCP214:art.80:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.80:par.1-A",
+      "explanation_pt": "O § 1º-A, incluído pela LC 227/2026, está indexado como art.80:par.1, colidindo com o § 1º original (linhas 5175 e 5196). Deve receber ID próprio, par.1-A."
+    },
+    {
+      "source_id": "LCP214:art.80:par.1:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.80:par.1-A:inc.I",
+      "explanation_pt": "O inciso I do § 1º-A (consumo no exterior, local da operação fora do País) colide com o inciso I do § 1º original (linhas 5176 e 5197). Deve ser reindexado sob par.1-A."
+    },
+    {
+      "source_id": "LCP214:art.80:par.1:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.80:par.1-A:inc.II",
+      "explanation_pt": "O inciso II do § 1º-A colide com o inciso II do § 1º original (linhas 5179 e 5198). Deve ser reindexado sob par.1-A."
+    },
+    {
+      "source_id": "LCP214:art.161:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.161:inc.I",
+      "explanation_pt": "O ID LCP214:art.161:inc.I aparece duas vezes (linhas 5729 e 5732). O texto não traz marca de alteração, então é duplicidade de registro, não de redação."
+    },
+    {
+      "source_id": "LCP214:art.161:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.161:inc.II",
+      "explanation_pt": "O ID LCP214:art.161:inc.II está duplicado (linhas 5730 e 5733). Não há alteração posterior no texto; a colisão deve ser eliminada no registro."
+    },
+    {
+      "source_id": "LCP214:art.161:inc.III",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.161:inc.III",
+      "explanation_pt": "O ID LCP214:art.161:inc.III está duplicado (linhas 5731 e 5734). Sem marca de alteração no texto; a duplicidade é de indexação."
+    },
+    {
+      "source_id": "LCP214:art.252:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.252:par.5-A",
+      "explanation_pt": "O § 5º-A, incluído pela LC 227/2026, está indexado como art.252:par.5, que já aparece duas vezes para o § 5º (linhas 6355 e 6358). Deve receber o ID par.5-A."
+    },
+    {
+      "source_id": "LCP214:art.252:par.5:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.252:par.5-A:inc.I",
+      "explanation_pt": "O inciso I do § 5º-A (permutas de imóveis com não contribuinte) colide com o inciso I do § 5º (linhas 6356 e 6359). Deve ser reindexado sob par.5-A."
+    },
+    {
+      "source_id": "LCP214:art.252:par.5:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.252:par.5:inc.II",
+      "explanation_pt": "Nó duplicado. O ID aparece duas vezes no registro (linhas 6357 e 6360), junto com o bloco do §5º (linhas 6355 e 6358, ambos 'LCP214:art.252:par.5'). Deve ser mantido um único nó para o §5º e seus incisos."
+    },
+    {
+      "source_id": "LCP214:art.415:par.unico",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.415:par.unico",
+      "explanation_pt": "Nó duplicado: 'LCP214:art.415:par.unico' aparece nas linhas 7674 e 7675. A referência a §§ 2º a 5º do art. 5º resolve corretamente (linhas 4422 a 4435). Deve ser mantido um único nó."
+    },
+    {
+      "source_id": "LCP214:art.434:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.434:par.2-A",
+      "explanation_pt": "ID duplicado: 'LCP214:art.434:par.2' aparece nas linhas 7767 e 7768. A segunda ocorrência corresponde ao texto do §2º-A, que deveria ter ID 'par.2-A'. Pela referência à alínea 'c' do inciso III do art. 414 (linha 7660, ativo), o conteúdo está correto e só o ID precisa ser ajustado."
+    },
+    {
+      "source_id": "LCP214:art.444:par.4:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.444:par.4:inc.II",
+      "explanation_pt": "Nó duplicado: 'LCP214:art.444:par.4:inc.II' aparece nas linhas 7807 e 7808. Deve ser mantido um único nó."
+    },
+    {
+      "source_id": "LCP214:art.462:par.4:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.462:par.4:inc.II",
+      "explanation_pt": "Nó duplicado: 'LCP214:art.462:par.4:inc.II' aparece nas linhas 7910 e 7911. Deve ser mantido um único nó."
+    },
+    {
+      "source_id": "LCP214:art.481:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.481:par.5-A",
+      "explanation_pt": "ID duplicado: 'LCP214:art.481:par.5' aparece nas linhas 8107 e 8114. A segunda ocorrência é o texto do §5º-A, que deveria ter ID 'par.5-A'. O prazo de 31/10/2025 já expirou, mas isso é efeito temporal do texto, não falha de redação."
+    },
+    {
+      "source_id": "LCP214:art.516:q31.art.2:par.8",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.516:q31.art.2:par.8-A",
+      "explanation_pt": "ID duplicado: 'LCP214:art.516:q31.art.2:par.8' aparece nas linhas 8354 e 8355. A segunda ocorrência é o texto do §8º-A, que deveria ter ID 'par.8-A'."
+    },
+    {
+      "source_id": "LCP214:art.517:q42.art.13-A",
+      "is_real_fault": true,
+      "fault_category": "dead_or_revoked_reference",
+      "resolved_target_id": "LCP214:art.517:q44.art.18:par.17-A",
+      "explanation_pt": "A remissão a '§§ 17 a 17-C do art. 18' exige o §17-A, que não existe no registro: há apenas par.17, 17-B e 17-C (linhas 8426 a 8428). Além disso, a remissão a '§§ 9º a 15 do art. 3º' só tem par.1, 11, 13 e 15 em LCP214:art.517:q40.art.3 (linhas 8389 a 8392). Confirmar na fonte se é lacuna de extração do registro ou erro de remissão. Os parênteses '(três milhões e seiscentos mil reais)' estão fechados."
+    },
+    {
+      "source_id": "LCP214:art.517:q44.art.18:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.517:q44.art.18:par.1-A",
+      "explanation_pt": "O ID par.1 aparece três vezes no registro (linhas 8409, 8410 e 8412), correspondendo a §1º, §1º-A e §1º-B. Os sufixos -A e -B foram perdidos na geração do ID, de modo que o §1º-A colide com o §1º. Pelo padrão já usado no registro (par.14-A, par.17-B), o ID correto é par.1-A. Esse ID ainda não existe no registro."
+    },
+    {
+      "source_id": "LCP214:art.517:q44.art.18:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.517:q44.art.18:par.1-B",
+      "explanation_pt": "Mesmo caso do §1º-A: o §1º-B (Incluído pela LC 227/2026) recebe o ID par.1, que já pertence ao §1º. O ID correto é par.1-B, que ainda não existe no registro."
+    },
+    {
+      "source_id": "LCP214:art.517:q44.art.18:par.1:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.517:q44.art.18:par.1-B:inc.I",
+      "explanation_pt": "O inciso I (5% para o ISS, marcado como Incluído pela LC 227/2026) aparece duas vezes sob par.1:inc.I (linhas 8411 e 8413). O texto tem a marca de inclusão, por isso o pai provável é o §1º-B. Isso precisa ser confirmado no texto-fonte antes de renomear."
+    },
+    {
+      "source_id": "LCP214:art.517:q44.art.18:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.517:q44.art.18:par.4-A",
+      "explanation_pt": "O §4º-A recebe o ID par.4, que já é usado pelo §4º original (linhas 8415 e 8418). O ID correto é par.4-A, que ainda não existe no registro."
+    },
+    {
+      "source_id": "LCP214:art.517:q44.art.18:par.4:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.517:q44.art.18:par.4:inc.I",
+      "explanation_pt": "Há dois nós par.4:inc.I (linhas 8416 e 8419). O texto deste candidato (operações monofásicas) pertence ao §4º original, então este ID deve ser mantido. O outro nó, que deve pertencer ao §4º-A, precisa ser renomeado para par.4-A:inc.I."
+    },
+    {
+      "source_id": "LCP214:art.517:q44.art.18:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.517:q44.art.18:par.5-K",
+      "explanation_pt": "O §5º-K recebe o ID par.5, que colide com o §5º (linhas 8420 e 8421). O ID correto é par.5-K. Além disso, o texto do §5º-K remete aos §§5º-J e 5º-M, que não existem no registro, o que é consequência direta da mesma perda de sufixos."
+    },
+    {
+      "source_id": "LCP214:art.517:q47.art.23:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.517:q47.art.23:par.1-A",
+      "explanation_pt": "O §1º-A do art. 23 recebe o ID par.1, que já é do §1º (linhas 8446 e 8447). O ID correto é par.1-A, que ainda não existe no registro."
+    },
+    {
+      "source_id": "LCP214:art.537:q85.art.5:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.537:q85.art.5:par.4-C",
+      "explanation_pt": "O §4º-C recebe o ID par.4, que já pertence ao §4º (linhas 8569 a 8571 contêm três nós com o mesmo ID). O ID correto é par.4-C, que ainda não existe no registro."
+    },
+    {
+      "source_id": "LCP214:art.537:q85.art.5:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "LCP214:art.537:q85.art.5:par.4-D",
+      "explanation_pt": "Mesmo caso do §4º-C: o §4º-D recebe o ID par.4, colidindo com os nós já existentes. O ID correto é par.4-D, que ainda não existe no registro."
+    },
+    {
+      "source_id": "DEC12955:art.11:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.11:par.5-A",
+      "explanation_pt": "ID duplicado no registro. O '§ 5º-A' recebeu o mesmo ID DEC12955:art.11:par.5 do § 5º original, que aparece seis vezes no registro junto com os §§ 5º-B a 5º-E. O texto do decreto está numerado corretamente; o defeito é do parser, que descartou o sufixo '-A'. Corrigir para par.5-A, seguindo a convenção já usada no registro (ex.: DEC12955:art.360:par.12-A)."
+    },
+    {
+      "source_id": "DEC12955:art.11:par.5:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.11:par.5-A:inc.I",
+      "explanation_pt": "ID duplicado. O texto 'deverão ser excluídos da base de cálculo os valores previstos no art. 13, § 2º' pertence ao inciso I do § 5º-A, mas o ID par.5:inc.I também é usado pelo inciso I do § 5º original e pelo inciso I do § 5º-C. Corrigir para par.5-A:inc.I."
+    },
+    {
+      "source_id": "DEC12955:art.11:par.5:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.11:par.5-A:inc.II",
+      "explanation_pt": "ID duplicado. O texto 'em relação aos montantes dos tributos de que trata o art. 13, § 2º' pertence ao inciso II do § 5º-A, mas o ID par.5:inc.II é compartilhado com o § 5º original e com o inciso II do § 5º-C. Corrigir para par.5-A:inc.II."
+    },
+    {
+      "source_id": "DEC12955:art.11:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.11:par.5-B",
+      "explanation_pt": "ID duplicado. O '§ 5º-B' (débito do pagamento antecipado registrado em documento fiscal no prazo de cinco dias) usa o ID do § 5º. O texto está correto; corrigir para par.5-B."
+    },
+    {
+      "source_id": "DEC12955:art.11:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.11:par.5-C",
+      "explanation_pt": "ID duplicado. O '§ 5º-C' (dispensa de emissão de documento fiscal, com incisos I e II) usa o ID do § 5º. O texto está correto; corrigir para par.5-C."
+    },
+    {
+      "source_id": "DEC12955:art.11:par.5:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.11:par.5-C:inc.I",
+      "explanation_pt": "ID duplicado. O texto 'os fornecimentos correspondentes ocorram dentro do prazo de cinco dias, contado da data do pagamento' é o inciso I do § 5º-C, mas usa o ID par.5:inc.I. Corrigir para par.5-C:inc.I."
+    },
+    {
+      "source_id": "DEC12955:art.11:par.5:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.11:par.5-C:inc.II",
+      "explanation_pt": "ID duplicado. O texto 'sejam emitidos os documentos fiscais relativos aos fornecimentos de que trata o inciso I' é o inciso II do § 5º-C, mas usa o ID par.5:inc.II. Corrigir para par.5-C:inc.II."
+    },
+    {
+      "source_id": "DEC12955:art.11:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.11:par.5-D",
+      "explanation_pt": "ID duplicado. O '§ 5º-D' (emissão do documento fiscal quando os fornecimentos não ocorrem no prazo) usa o ID do § 5º. O texto está correto; corrigir para par.5-D."
+    },
+    {
+      "source_id": "DEC12955:art.11:par.5",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.11:par.5-E",
+      "explanation_pt": "ID duplicado. O '§ 5º-E' (autorização de emissão do documento fiscal antes do pagamento) usa o ID do § 5º. O texto está correto; corrigir para par.5-E."
+    },
+    {
+      "source_id": "DEC12955:art.26:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.26:par.1-A",
+      "explanation_pt": "ID duplicado: o '§ 1º-A' compartilha o ID DEC12955:art.26:par.1 com o § 1º original (duas ocorrências no registro). O texto está correto. A referência interna ao art. 312-B é válida, pois DEC12955:art.312-B existe no registro e está ativo. Corrigir para par.1-A."
+    },
+    {
+      "source_id": "DEC12955:art.105:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.105:par.4-A",
+      "explanation_pt": "ID duplicado: o '§ 4º-A' (Decreto nº 13.075/2026) usa o ID DEC12955:art.105:par.4 do § 4º original (duas ocorrências no registro). O texto está correto; corrigir para par.4-A."
+    },
+    {
+      "source_id": "DEC12955:art.239:par.7",
+      "is_real_fault": true,
+      "fault_category": "unclosed_parenthesis",
+      "resolved_target_id": "LCP214:art.41:par.3",
+      "explanation_pt": "Parêntese desbalanceado. O texto traz 'caso: Art. 41, § 3º, e art. 165 da Lei Complementar nº 214, de 16 de janeiro de 2025)' com um ')' sem '(' correspondente. O flag diz 'não fechado', mas o problema real é um ')' sobrando. As citações-alvo existem: LCP214:art.41:par.3 e LCP214:art.165 (lei, não decreto)."
+    },
+    {
+      "source_id": "DEC12955:art.270:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.270:par.2-A",
+      "explanation_pt": "ID duplicado: o '§ 2º-A' (Decreto nº 13.194/2026) usa o ID DEC12955:art.270:par.2 do § 2º original (duas ocorrências no registro). O texto está correto; corrigir para par.2-A."
+    },
+    {
+      "source_id": "DEC12955:art.375:par.4",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.375:par.4-A",
+      "explanation_pt": "ID duplicado: o '§ 4º-A' (Decreto nº 13.194/2026) usa o ID DEC12955:art.375:par.4 do § 4º original (duas ocorrências no registro). O texto está correto; corrigir para par.4-A."
+    },
+    {
+      "source_id": "DEC12955:art.382:par.1",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.382:par.1-A",
+      "explanation_pt": "ID duplicado: o '§ 1º-A' (Decreto nº 13.194/2026) usa o ID DEC12955:art.382:par.1 do § 1º original (duas ocorrências no registro). O texto está correto; corrigir para par.1-A."
+    },
+    {
+      "source_id": "DEC12955:art.396",
+      "is_real_fault": true,
+      "fault_category": "unclosed_parenthesis",
+      "resolved_target_id": "LCP214:art.273",
+      "explanation_pt": "Parêntese desbalanceado. Após a citação 'Art. 273 da Lei Complementar nº 214' sobra um ')' e aparece uma aspa de fechamento solta (o texto termina em '2025))”'). O flag diz 'não fechado', mas o defeito é um ')' a mais, da mesma classe do art. 239 §7º. A citação em si é válida: LCP214:art.273 existe e está ativo."
+    },
+    {
+      "source_id": "DEC12955:art.420",
+      "is_real_fault": true,
+      "fault_category": "unclosed_parenthesis",
+      "resolved_target_id": "DEC12955:art.420",
+      "explanation_pt": "O texto termina em \"(\" sem conteúdo nem \")\". A nota remissiva de fechamento (esperada no formato \"(Art. ... da Lei Complementar nº 214...)\") foi truncada, provavelmente na extração. Deve-se restaurar a nota e o parêntese de fechamento a partir da fonte oficial."
+    },
+    {
+      "source_id": "DEC12955:art.468",
+      "is_real_fault": true,
+      "fault_category": "unclosed_parenthesis",
+      "resolved_target_id": "DEC12955:art.468",
+      "explanation_pt": "O texto termina em \"(\" sem conteúdo nem \")\", indicando nota remissiva truncada. Os incisos I e II e o parágrafo único existem no registro, então a nota deve ser restaurada a partir da fonte oficial, com o parêntese de fechamento."
+    },
+    {
+      "source_id": "DEC12955:art.518:par.2",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.518:par.2-A",
+      "explanation_pt": "O registro tem dois nós ativos com o mesmo ID, DEC12955:art.518:par.2 (linhas 12633 e 12638). O primeiro é o § 2º original, com incisos I a IV. O segundo é o § 2º-A inserido pelo Decreto nº 13.194/2026, que foi numerado como § 2º. Deve ser renumerado como par.2-A, seguindo a convenção já usada no registro (ex.: par.12-A do art. 360)."
+    },
+    {
+      "source_id": "DEC12955:art.518:par.2:inc.I",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.518:par.2-A:inc.I",
+      "explanation_pt": "O inciso I do § 2º-A inserido colide com o ID do inciso I do § 2º original (art. 518:par.2:inc.I), que aparece duplicado. Após a renumeração do parágrafo, este inciso deve ser DEC12955:art.518:par.2-A:inc.I. Seu texto cita corretamente os incisos I e II do § 2º original."
+    },
+    {
+      "source_id": "DEC12955:art.518:par.2:inc.II",
+      "is_real_fault": true,
+      "fault_category": "duplicate_numbering",
+      "resolved_target_id": "DEC12955:art.518:par.2-A:inc.II",
+      "explanation_pt": "O inciso II do § 2º-A inserido colide com o ID do inciso II do § 2º original (art. 518:par.2:inc.II), que aparece duplicado. Após a renumeração do parágrafo, deve ser DEC12955:art.518:par.2-A:inc.II. Seu texto cita corretamente o inciso IV do § 2º original."
+    }
+  ]
+}

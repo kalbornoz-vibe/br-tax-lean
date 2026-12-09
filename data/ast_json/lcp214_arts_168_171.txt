@@ -1,0 +1,75 @@
+[LCP214:art.168] Art. 168. O contribuinte de IBS e de CBS sujeito ao regime regular poderá apropriar créditos presumidos dos referidos tributos relativos às aquisições de bens e serviços de produtor rural ou de produtor rural integrado, não contribuintes, de que trata o art. 164 desta Lei Complementar. Produção de efeitos
+[LCP214:art.168:par.1] § 1º O documento fiscal eletrônico relativo à aquisição deverá discriminar:
+[LCP214:art.168:par.1:inc.I] I - o valor da operação, que corresponderá ao valor pago ao fornecedor;
+[LCP214:art.168:par.1:inc.II] II - o valor do crédito presumido; e
+[LCP214:art.168:par.1:inc.III] III - o valor líquido para efeitos fiscais, que corresponderá à diferença entre os valores discriminados nos incisos I e II deste parágrafo.
+[LCP214:art.168:par.2] § 2º Na hipótese de bem ou serviço fornecido por produtor integrado, o valor da operação de que trata o inciso I do § 1º deste artigo será o valor da remuneração do produtor integrado determinado com base no contrato de integração.
+[LCP214:art.168:par.3] § 3º O valor do crédito presumido de que trata o inciso II do § 1º deste artigo será o resultado da aplicação dos percentuais de que trata o § 4º deste artigo sobre o valor da operação de que trata o inciso III do § 1º deste artigo.
+[LCP214:art.168:par.4] § 4º Os percentuais serão definidos e divulgados anualmente até o mês de setembro, por ato conjunto do Ministro de Estado da Fazenda e do Comitê Gestor do IBS, e entrarão em vigor a partir de primeiro de janeiro do ano subsequente.
+[LCP214:art.168:par.5] § 5º A definição dos percentuais de que trata o § 4º:
+[LCP214:art.168:par.5:inc.I] I - será realizada, nos termos do regulamento, com base nas informações fiscais disponíveis;
+[LCP214:art.168:par.5:inc.II] II - resultará da proporção entre:
+[LCP214:art.168:par.5:inc.II:al.a] a) montante do IBS e da CBS cobrados em relação ao valor total dos bens e serviços adquiridos pelos produtores rurais não contribuintes; e
+[LCP214:art.168:par.5:inc.II:al.b] b) valor total dos bens e serviços fornecidos pelos produtores rurais não contribuintes a que se refere o inciso III do § 1º deste artigo; e
+[LCP214:art.168:par.5:inc.III] III - tomará por base a média dos percentuais anuais relativos às operações realizadas nos 5 (cinco) anos-calendário anteriores ao do prazo da divulgação previsto no § 4º.
+[LCP214:art.168:par.6] § 6º Os percentuais de que trata o § 4º poderão ser diferenciados, observadas as categorias estabelecidas em regulamento, em função do bem ou serviço fornecido pelo produtor rural ou pelo produtor rural integrado, do nível de receita anual e da tipologia de produtor rural. (Redação dada pela Lei Complementar nº 227, de 2026)
+[LCP214:art.168:par.7] § 7º Para efeito do disposto no § 5º deste artigo, não serão consideradas as aquisições de bens e serviços de que trata o inciso I do caput do art. 57 desta Lei Complementar, nem a aquisição de bens e serviços destinados ao uso e consumo pessoal do produtor rural ou de pessoas a ele relacionadas, nos termos do inciso II do caput do art. 57 desta Lei Complementar.
+[LCP214:art.168:par.8] § 8º Os créditos presumidos do IBS e da CBS de que trata o caput deste artigo poderão ser utilizados para dedução, respectivamente, do valor do IBS e da CBS devidos pelo contribuinte, permitido o ressarcimento na forma da Seção X do Capítulo II do Título I deste Livro.
+[LCP214:art.168:par.9] § 9º O direito à apropriação e à utilização do crédito presumido de que trata este artigo aplica-se também à sociedade cooperativa em relação ao recebimento de bens e serviços de seus associados não contribuintes do IBS e da CBS na forma do art. 164 desta Lei Complementar e não optantes pelo Simples Nacional, inclusive no caso de opção pelo regime específico de que trata o art. 271 desta Lei Complementar, exceto na hipótese em que o bem seja enviado para beneficiamento na cooperativa e retorne ao associado.
+[LCP214:art.168:par.10] § 10. Excepcionalmente, de 2027 a 2031, o período de que trata o inciso III do § 5º poderá ser inferior a 5 (cinco) anos, a depender da disponibilidade de informações.
+[LCP214:art.169] Art. 169. O contribuinte de IBS e de CBS sujeito ao regime regular poderá apropriar créditos presumidos dos referidos tributos relativos às aquisições de serviço de transporte de carga de transportador autônomo pessoa física que não seja contribuinte dos referidos tributos ou que seja inscrito como MEI. Produção de efeitos
+[LCP214:art.169:par.1] § 1º Os créditos presumidos de que trata o caput deste artigo:
+[LCP214:art.169:par.1:inc.I] I - somente se aplicam ao contribuinte que adquire bens e serviços e suporta a cobrança do valor do serviço de transporte de carga;
+[LCP214:art.169:par.1:inc.II] II - não se aplicam ao contribuinte que adquire bens e serviços e suporta a cobrança do valor do transporte como parte do valor da operação, ainda que especificado em separado nos documentos relativos à aquisição.
+[LCP214:art.169:par.2] § 2º O documento fiscal eletrônico relativo à aquisição deverá discriminar:
+[LCP214:art.169:par.2:inc.I] I - o valor da operação, que corresponderá ao valor pago ao fornecedor;
+[LCP214:art.169:par.2:inc.II] II - o valor do crédito presumido; e
+[LCP214:art.169:par.2:inc.III] III - o valor líquido para efeitos fiscais, que corresponderá à diferença entre os valores discriminados nos incisos I e II deste parágrafo.
+[LCP214:art.169:par.3] § 3º O valor do crédito presumido de que trata o inciso II do § 2º deste artigo será o resultado da aplicação dos percentuais de que trata o § 4º deste artigo sobre o valor da operação de que trata o inciso III do § 2º deste artigo.
+[LCP214:art.169:par.4] § 4º Os percentuais serão definidos e divulgados anualmente até o mês de setembro, por ato conjunto do Ministro de Estado da Fazenda e do Comitê Gestor do IBS, e entrarão em vigor a partir de primeiro de janeiro do ano subsequente.
+[LCP214:art.169:par.5] § 5º A definição dos percentuais de que trata o § 4º:
+[LCP214:art.169:par.5:inc.I] I - será realizada, nos termos do regulamento, com base nas informações fiscais disponíveis;
+[LCP214:art.169:par.5:inc.II] II - resultará da proporção entre:
+[LCP214:art.169:par.5:inc.II:al.a] a) montante do IBS e da CBS cobrados em relação ao valor total das aquisições realizadas pelos transportadores referidos no caput deste artigo; e
+[LCP214:art.169:par.5:inc.II:al.b] b) valor total a que se refere o inciso III do § 2º deste artigo em relação aos serviços fornecidos pelos transportadores de que trata o caput deste artigo; e
+[LCP214:art.169:par.5:inc.III] III - tomará por base as operações realizadas no ano-calendário anterior ao do prazo da divulgação previsto no § 4º deste artigo.
+[LCP214:art.169:par.6] § 6º Para efeito do disposto no § 5º deste artigo, não serão consideradas as aquisições de bens e serviços para uso e consumo pessoal de que trata o inciso I do caput do art. 57 nem a aquisição de bens e serviços destinados ao uso e consumo pessoal do transportador ou de pessoas a ele relacionadas, nos termos do inciso II do caput do art. 57 desta Lei Complementar.
+[LCP214:art.169:par.7] § 7º Os créditos presumidos do IBS e da CBS de que trata o caput deste artigo somente poderão ser utilizados para dedução, respectivamente, do valor do IBS e da CBS devidos pelo contribuinte.
+[LCP214:art.169:par.8] § 8º O direito à apropriação e à utilização do crédito presumido de que trata este artigo aplica-se também à sociedade cooperativa em relação ao recebimento de serviços de transporte de carga de seus associados transportadores autônomos pessoa física que não sejam contribuintes do IBS e da CBS, inclusive no caso de opção pelo regime específico de que trata o art. 271 desta Lei Complementar.
+[LCP214:art.170] Art. 170. O contribuinte de IBS e de CBS sujeito ao regime regular poderá apropriar créditos presumidos dos referidos tributos relativos às aquisições de resíduos sólidos de coletores incentivados para utilização em processo de destinação final ambientalmente adequada. Produção de efeitos
+[LCP214:art.170:par.1] § 1º Para fins do caput deste artigo, consideram-se:
+[LCP214:art.170:par.1:inc.I] I - resíduos sólidos: material, substância, objeto ou bem descartado resultante de atividades humanas em sociedade, a cuja destinação final se procede, se propõe proceder ou se está obrigado a proceder , nos estados sólido ou semissólido, bem como gases contidos em recipientes e líquidos cujas particularidades tornem inviável o seu lançamento na rede pública de esgotos ou em corpos d’água ou exijam para isso soluções técnica ou economicamente inviáveis em face da melhor tecnologia disponível;
+[LCP214:art.170:par.1:inc.II] II - coletores incentivados:
+[LCP214:art.170:par.1:inc.II:al.a] a) pessoa física que executa a coleta ou a triagem de resíduos sólidos e a venda para contribuinte do IBS e da CBS que lhes confere destinação final ambientalmente adequada;
+[LCP214:art.170:par.1:inc.II:al.b] b) associação ou cooperativa de pessoas físicas que executa exclusivamente a atividade mencionada na alínea “a” deste inciso; e
+[LCP214:art.170:par.1:inc.II:al.c] c) associação ou cooperativa que congrega exclusivamente as pessoas de que trata a alínea “b” deste inciso;
+[LCP214:art.170:par.1:inc.III] III - destinação final ambientalmente adequada: destinação de resíduos sólidos para reutilização, reciclagem, compostagem e recuperação, bem como, na forma do regulamento, outras destinações admitidas pelos órgãos competentes, entre elas a disposição final.
+[LCP214:art.170:par.2] § 2º Os créditos presumidos de que trata o caput deste artigo somente poderão ser utilizados para dedução, respectivamente, do valor do IBS e da CBS devidos pelo contribuinte e serão calculados mediante aplicação dos seguintes percentuais sobre o valor da aquisição registrado em documento admitido pela administração tributária na forma do regulamento:
+[LCP214:art.170:par.2:inc.I] I - para o crédito presumido de IBS:
+[LCP214:art.170:par.2:inc.I:al.a] a) em 2029, 1,3% (um inteiro e três décimos por cento);
+[LCP214:art.170:par.2:inc.I:al.b] b) em 2030, 2,6% (dois inteiros e seis décimos por cento);
+[LCP214:art.170:par.2:inc.I:al.c] c) em 2031, 3,9% (três inteiros e nove décimos por cento);
+[LCP214:art.170:par.2:inc.I:al.d] d) em 2032, 5,2% (cinco inteiros e dois décimos por cento);
+[LCP214:art.170:par.2:inc.I:al.e] e) a partir de 2033, 13% (treze por cento); e
+[LCP214:art.170:par.2:inc.II] II - para o crédito presumido de CBS, 7% (sete por cento).
+[LCP214:art.170:par.3] § 3º Os créditos presumidos de IBS e de CBS de que trata o caput deste artigo não serão concedidos às aquisições de:
+[LCP214:art.170:par.3:inc.I] I - agrotóxicos, seus resíduos e embalagens;
+[LCP214:art.170:par.3:inc.II] II - medicamentos domiciliares, de uso humano, industrializados e manipulados e, observados critérios estabelecidos no regulamento, de suas embalagens;
+[LCP214:art.170:par.3:inc.III] III - pilhas e baterias;
+[LCP214:art.170:par.3:inc.IV] IV - pneus;
+[LCP214:art.170:par.3:inc.V] V - produtos eletroeletrônicos e seus componentes de uso doméstico;
+[LCP214:art.170:par.3:inc.VI] VI - óleos lubrificantes, seus resíduos e embalagens;
+[LCP214:art.170:par.3:inc.VII] VII - lâmpadas fluorescentes, de vapor de sódio e mercúrio e de luz mista; e
+[LCP214:art.170:par.3:inc.VIII] VIII - sucata de cobre.
+[LCP214:art.170:par.4] § 4º Não se aplica o disposto no inciso VI do § 3º deste artigo às aquisições de óleo lubrificante usado ou contaminado por rerrefinador ou coletor autorizado pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) a realizar a coleta, ficando permitida a concessão de créditos presumidos de IBS e de CBS conforme o disposto neste Capítulo.
+[LCP214:art.171] Art. 171. O contribuinte de IBS e de CBS sujeito ao regime regular poderá apropriar créditos presumidos dos referidos tributos relativos às aquisições, para revenda, de bem móvel usado de pessoa física que não seja contribuinte dos referidos tributos ou que seja inscrita como MEI. Produção de efeitos
+[LCP214:art.171:par.1] § 1º Os créditos presumidos de que trata o caput deste artigo serão calculados mediante aplicação dos seguintes percentuais sobre o valor da aquisição registrado em documento admitido pela administração tributária na forma do regulamento:
+[LCP214:art.171:par.1:inc.I] I - para o crédito presumido de IBS, o percentual equivalente à soma das alíquotas de IBS aplicáveis às operações com bem móvel de que trata o caput deste artigo, fixadas pelo Município e pelo Estado onde estiver localizado o estabelecimento em que tiver sido efetuada a aquisição vigentes:
+[LCP214:art.171:par.1:inc.I:al.a] a) na data da revenda, para aquisições realizadas até 31 de dezembro de 2032;
+[LCP214:art.171:par.1:inc.I:al.b] b) na data da aquisição, para aquisições realizadas a partir de 1º de janeiro de 2033;
+[LCP214:art.171:par.1:inc.II] II - para o crédito presumido de CBS, a alíquota da CBS aplicável às operações com o bem móvel de que trata o caput deste artigo, fixada pela União e vigente:
+[LCP214:art.171:par.1:inc.II:al.a] a) na data da revenda, para aquisições realizadas até 31 de dezembro de 2026;
+[LCP214:art.171:par.1:inc.II:al.b] b) na data da aquisição, para aquisições realizadas a partir de 1º de janeiro de 2027.
+[LCP214:art.171:par.2] § 2º Os créditos presumidos de que trata o caput deste artigo somente poderão ser utilizados para deduzir, respectivamente, o IBS e a CBS devidos pelo contribuinte, por ocasião da revenda do bem usado sobre o qual tenham sido calculados os respectivos créditos.
+[LCP214:art.171:par.3] § 3º O regulamento disporá sobre a forma de apropriação dos créditos presumidos na hipótese de não ser possível a vinculação desses créditos com o bem usado revendido.
+[LCP214:art.171:par.4] § 4º Para fins do disposto neste artigo, considera-se bem móvel usado aquele que tenha sido objeto de fornecimento para consumo final de pessoa física e tenha voltado à comercialização.

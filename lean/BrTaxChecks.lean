@@ -1,0 +1,12 @@
+import BrTaxChecks.Certificates
+import BrTaxChecks.NaoCumulatividade
+import BrTaxChecks.BensImoveis
+import BrTaxChecks.CreditoPresumido
+import BrTaxChecks.Transicao
+import BrTaxChecks.TransicaoPisCofins
+import BrTaxChecks.SplitPayment
+import BrTaxChecks.TeoremasBrechas
+import BrTaxChecks.Combustiveis
+import BrTaxChecks.ZFM_ALC
+import BrTaxChecks.PlanosSaude
+import BrTaxChecks.ServicosFinanceiros
