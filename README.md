@@ -7,6 +7,8 @@
 ![Cenários](https://img.shields.io/badge/Cen%C3%A1rios-~240.000%20simulados-orange)
 ![Base](https://img.shields.io/badge/Base-LC%20214%2F2025%20%26%20Dec.%2012.955%2F2026-lightgrey)
 
+> **Origem do projeto.** Este trabalho é inspirado no projeto da **Lexifina** de verificação formal de legislação em Lean 4 ([`lexifina/global-law`](https://github.com/lexifina/global-law), licença CC0 1.0), operacionalizado com base em IA (extração, triagem e modelagem assistidas por LLM). Nenhum arquivo do repositório da Lexifina foi reutilizado: scripts, modelos e provas foram reconstruídos de forma independente.
+
 ---
 
 ## Sumário
