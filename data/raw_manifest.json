@@ -1,0 +1,100 @@
+{
+  "CF88": {
+    "bytes": 1891186,
+    "file": "data/raw_html/cf88.html",
+    "retrieved": "2026-12-08",
+    "sha256": "e4b05828f89c8d3aac044d12c5cc4eece56cf022bb94f2c47ecb77af9b69309f",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  "CTN": {
+    "bytes": 289910,
+    "file": "data/raw_html/ctn.html",
+    "retrieved": "2026-12-08",
+    "sha256": "742b4d0076d3a2d6fce4619afa71cd861b0cccd95719f36b9f022707592833ab",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+  },
+  "DEC12955": {
+    "bytes": 3408722,
+    "file": "data/raw_html/dec12955.html",
+    "retrieved": "2026-12-08",
+    "sha256": "2773a64285b72a21e8ab6eae9248dc3c43b705dd8ad50a50580e600675373567",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm"
+  },
+  "DEL406": {
+    "bytes": 93891,
+    "file": "data/raw_html/del406.html",
+    "retrieved": "2026-12-23",
+    "sha256": "fa4ebea37dc7cd7a7fe23634eec934e988c3cb28581c3bd48857c7348ba38e6c",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0406.htm"
+  },
+  "EC132": {
+    "bytes": 510399,
+    "file": "data/raw_html/ec132.html",
+    "retrieved": "2026-12-08",
+    "sha256": "cba96d291c42633fb7e2a0972cd593ead27fd80d8d2d0eb8cc3f6654730d6f2d",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
+  },
+  "LC116": {
+    "bytes": 104392,
+    "file": "data/raw_html/lc116.html",
+    "retrieved": "2026-12-23",
+    "sha256": "a020018f0227a8693f53eafd0d8caf32844ddc5956396c707e6e8628f300baa3",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm"
+  },
+  "LC160": {
+    "bytes": 39741,
+    "file": "data/raw_html/lc160.html",
+    "retrieved": "2026-12-23",
+    "sha256": "233498909829f875c6d729e413056256bb1d482495e58247a2c388a280b702ee",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp160.htm"
+  },
+  "LC192": {
+    "bytes": 62832,
+    "file": "data/raw_html/lc192.html",
+    "retrieved": "2026-12-23",
+    "sha256": "f4de48bf0113f528ecb7c83c77fb481d8ff459c9872ecde0d2d298378efde5e7",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp192.htm"
+  },
+  "LC24": {
+    "bytes": 22058,
+    "file": "data/raw_html/lc24.html",
+    "retrieved": "2026-12-23",
+    "sha256": "b8ebbb530dbb2bc488c0642bbb7ea542daa8b4ade348ca9c47acbfb448ddb9a6",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp24.htm"
+  },
+  "LC87": {
+    "bytes": 270282,
+    "file": "data/raw_html/lc87.html",
+    "retrieved": "2026-12-23",
+    "sha256": "e93edb41fbb07173dbd431fbba13f0aa17fa713de5943586c2f1d85318b0aa3d",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm"
+  },
+  "LCP214": {
+    "bytes": 5403993,
+    "file": "data/raw_html/lcp214.html",
+    "retrieved": "2026-12-08",
+    "sha256": "ad624702e9e3bf47b553d301fb19721434c0998214f4316ee57c3be6b7079d48",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+  },
+  "LEI10637": {
+    "bytes": 133287,
+    "file": "data/raw_html/lei10637.html",
+    "retrieved": "2026-12-08",
+    "sha256": "2a31f6d3a9a4ce0b2260f4145c7a787a5dce1a7a26349b24d34f710b2a7af600",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637compilado.htm"
+  },
+  "LEI10833": {
+    "bytes": 533449,
+    "file": "data/raw_html/lei10833.html",
+    "retrieved": "2026-12-08",
+    "sha256": "6ea46e9aeb0247c9d4ba069cae3d1d0636c6d84d8c0fbc650d898231fc0bbfd0",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.833.htm"
+  },
+  "LEI9718": {
+    "bytes": 77417,
+    "file": "data/raw_html/lei9718.html",
+    "retrieved": "2026-12-08",
+    "sha256": "a012018cbb0f770a6c9aaf7a5e357fead9e855032eaece597d48a39083827f94",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9718compilada.htm"
+  }
+}

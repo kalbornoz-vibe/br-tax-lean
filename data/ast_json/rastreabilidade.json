@@ -1,0 +1,162 @@
+{
+  "ADCT:art.128": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "f018fdfdc2c7d8fb",
+    "citado_em": [
+      "lean/BrTaxChecks/IcmsIss.lean"
+    ]
+  },
+  "ADCT:art.129": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "4ba076b0e13b1b63",
+    "citado_em": [
+      "lean/BrTaxChecks/IcmsIss.lean"
+    ]
+  },
+  "ADCT:art.134:par.3:inc.I": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "95c308ca1613e5a5",
+    "citado_em": [
+      "lean/BrTaxChecks/IcmsIss.lean"
+    ]
+  },
+  "ADCT:art.88": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "f5be26af112482af",
+    "citado_em": [
+      "lean/BrTaxChecks/IcmsIss.lean"
+    ]
+  },
+  "CF88:art.155:par.2:inc.VI": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "9c5a72460e57b275",
+    "citado_em": [
+      "lean/BrTaxChecks/IcmsIss.lean"
+    ]
+  },
+  "DEC12955:art.602": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "cc75e6f202292270",
+    "citado_em": [
+      "lean/BrTaxChecks/TransicaoPisCofins.lean"
+    ]
+  },
+  "DEC12955:art.603": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "99ae81b7488368c6",
+    "citado_em": [
+      "lean/BrTaxChecks/TeoremasBrechas.lean"
+    ]
+  },
+  "DEL406:art.9:par.1": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "592b707023b87416",
+    "citado_em": [
+      "lean/BrTaxChecks/IcmsIss.lean"
+    ]
+  },
+  "LC116:art.8-A": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "4386ac42c3f94c64",
+    "citado_em": [
+      "lean/BrTaxChecks/IcmsIss.lean"
+    ]
+  },
+  "LC116:art.8-B": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "a5701da97fe662a3",
+    "citado_em": [
+      "lean/BrTaxChecks/IcmsIss.lean"
+    ]
+  },
+  "LC87:art.20:par.5": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "a71e0b85b9a2c7e6",
+    "citado_em": [
+      "lean/BrTaxChecks/IcmsIss.lean"
+    ]
+  },
+  "LC87:art.31-A": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "b5cebffff8c3ba1f",
+    "citado_em": [
+      "lean/BrTaxChecks/IcmsIss.lean"
+    ]
+  },
+  "LCP214:art.378": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "28e033bb9ca3d0dd",
+    "citado_em": [
+      "lean/BrTaxChecks/TransicaoPisCofins.lean"
+    ]
+  },
+  "LCP214:art.379": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "43350d034cef6102",
+    "citado_em": [
+      "lean/BrTaxChecks/TeoremasBrechas.lean"
+    ]
+  },
+  "LCP214:art.384": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "f087c8921e66529a",
+    "citado_em": [
+      "lean/BrTaxChecks/TransicaoPisCofins.lean"
+    ]
+  },
+  "LCP214:art.408:par.3": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "e07c3a711c7197a8",
+    "citado_em": [
+      "lean/BrTaxChecks/TransicaoPisCofins.lean"
+    ]
+  },
+  "LCP214:art.544:inc.III": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "d9eed090e60987b0",
+    "citado_em": [
+      "lean/BrTaxChecks/TransicaoPisCofins.lean"
+    ]
+  },
+  "LEI10637:art.3": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "a11ccd4386ad38fe",
+    "citado_em": [
+      "lean/BrTaxChecks/TransicaoPisCofins.lean"
+    ]
+  },
+  "LEI10833:art.3": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "cdc54a2bb5f05ff2",
+    "citado_em": [
+      "lean/BrTaxChecks/TransicaoPisCofins.lean"
+    ]
+  },
+  "LEI9718:art.3:par.2:inc.I": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "6728f46026d5158d",
+    "citado_em": [
+      "lean/BrTaxChecks/TransicaoPisCofins.lean"
+    ]
+  }
+}

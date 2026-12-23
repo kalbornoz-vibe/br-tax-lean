@@ -3,8 +3,8 @@
 **Auditoria formal neuro-simbólica da Reforma Tributária do consumo (LC 214/2025 e normas conexas): texto legal → AST → modelos executáveis e teoremas em Lean 4.**
 
 ![Lean](https://img.shields.io/badge/Lean-v4.16.0-blue)
-![Teoremas](https://img.shields.io/badge/Teoremas-205%20provados%20(0%20sorry)-brightgreen)
-![Cenários](https://img.shields.io/badge/Cen%C3%A1rios-~240.000%20simulados-orange)
+![Teoremas](https://img.shields.io/badge/Teoremas-226%20provados%20(0%20sorry)-brightgreen)
+![Cenários](https://img.shields.io/badge/Cen%C3%A1rios-~249.000%20simulados-orange)
 ![Base](https://img.shields.io/badge/Base-LC%20214%2F2025%20%26%20Dec.%2012.955%2F2026-lightgrey)
 
 > **Origem do projeto.** Este trabalho é inspirado no projeto da **Lexifina** de verificação formal de legislação em Lean 4 ([`lexifina/global-law`](https://github.com/lexifina/global-law), licença CC0 1.0), operacionalizado com base em IA (extração, triagem e modelagem assistidas por LLM). Nenhum arquivo do repositório da Lexifina foi reutilizado: scripts, modelos e provas foram reconstruídos de forma independente.
@@ -32,17 +32,17 @@ O projeto trata a legislação como código: o texto consolidado do Planalto vir
  │    (Python)          │──▶│    (LLM)             │──▶│    (verificação formal)  │
  │                      │   │                      │   │                          │
  │ HTML do Planalto →   │   │ Regras determinísti- │   │ Funções sobre inteiros   │
- │ 13.367 nós com ID    │   │ cas (5.646 candida-  │   │ (centavos e bps);        │
- │ estável              │   │ tos) + classificação │   │ busca exaustiva (#eval); │
- │ LEI:art.N:par.N:...  │   │ por Haiku →          │   │ teoremas para todo V     │
- │                      │   │ 101 defeitos         │   │ (omega, simp, indução)   │
+ │ 16.866 nós com ID    │   │ cas (6.259 candida-  │   │ (centavos e bps);        │
+ │ estável e vigência   │   │ tos) + classificação │   │ busca exaustiva (#eval); │
+ │ LEI:art.N:par.N:...  │   │ por Haiku → 1 achado │   │ teoremas para todo V     │
+ │                      │   │ e 32 artefatos       │   │ (omega, simp, indução)   │
  └──────────────────────┘   └──────────────────────┘   └──────────────────────────┘
-        scripts/01           scripts/02, 03, 03b          lean/BrTaxChecks/
-        scripts/04–11 (extração por tema)
+        scripts/01, 12, 13   scripts/02, 03, 03b          lean/BrTaxChecks/
+        scripts/04–11, 14 (extração por tema)   scripts/15 (rastreabilidade)
 ```
 
-1. **Ingestão / AST (Python).** O HTML consolidado é parseado em dispositivos com ID estável; scripts temáticos extraem os trechos a modelar.
-2. **Triagem / modelagem (LLM).** Regras determinísticas apontam numeração duplicada, remissões quebradas e parênteses desbalanceados; o LLM classifica os candidatos e propõe o dispositivo de destino. Os resultados alimentam a modelagem.
+1. **Ingestão / AST (Python).** O HTML consolidado é parseado em dispositivos com ID estável (`scripts/planalto_parser.py`); redações anteriores ficam como `superseded` e revogados/vetados com status próprio. `12_vigencia.py` data o início e o fim de efeitos dos dispositivos alterados ou revogados pela LC 214 (arts. 542 a 544) e `13_grafo_remissoes.py` resolve as remissões explícitas entre normas. Scripts temáticos extraem os trechos a modelar.
+2. **Triagem / modelagem (LLM).** Regras determinísticas apontam numeração duplicada, remissões quebradas e parênteses desbalanceados; o LLM classifica cada candidato como defeito do texto, artefato da extração ou sem defeito, e propõe o dispositivo de destino. Os resultados alimentam a modelagem.
 3. **Kernel Lean 4.** Os dispositivos viram funções puras; a Etapa 2 varre cenários por `#eval` e a Etapa 3 prova as assimetrias reais como teoremas, sem `sorry` e sem Mathlib.
 
 ---
@@ -59,6 +59,14 @@ O projeto trata a legislação como código: o texto consolidado do Planalto vir
 | 6 | Decreto 12.955/2026 | Regulamento da CBS (split payment, saldo, ressarcimento) |
 | 7 | Lei 9.718/1998 | PIS/COFINS cumulativo (transição) |
 | 8 | Leis 10.637/2002 e 10.833/2003 | PIS/COFINS não cumulativo (transição) |
+| 9 | Lei Complementar 87/1996 (Kandir) | ICMS: crédito, CIAP, saldo credor e redução de 2029–2032 (art. 31-A) |
+| 10 | Lei Complementar 116/2003 | ISS: alíquotas mínima e máxima e redução de 2029–2032 (art. 8º-B) |
+| 11 | Lei Complementar 160/2017 | Convalidação de benefícios de ICMS (cruzada com o ADCT, art. 128) |
+| 12 | Lei Complementar 24/1975 | Convênios do ICMS (revogada em 2033 pelo art. 543) |
+| 13 | Decreto-Lei 406/1968 | ISS fixo das sociedades profissionais (art. 9º) |
+| 14 | Lei Complementar 192/2022 | ICMS monofásico de combustíveis |
+
+Todos os snapshots têm URL, SHA-256 e data em [`data/raw_manifest.json`](data/raw_manifest.json). Os modelos usam os snapshots de 08/12/2026 (normas 1 a 8) e 23/12/2026 (normas 9 a 14). Depois de 08/12, a EC 143/2026 alterou a CF, inclusive o art. 126 do ADCT, e incluiu o art. 126-A; essa versão ainda não foi incorporada.
 
 ---
 
@@ -66,23 +74,21 @@ O projeto trata a legislação como código: o texto consolidado do Planalto vir
 
 ### Etapa 1: auditoria formal
 
-Foram **101 defeitos** de redação e de registro (CTN 40, LC 214 40, Decreto 12.955 21), em 13.367 nós:
+A primeira versão deste repositório listava 101 "defeitos" de redação e de registro. A revisão do parser mostrou que eram, quase todos, **artefatos da extração**: HTML malformado no CTN (`<b><p></b>`) apagava os cabeçalhos dos arts. 104, 112, 133, 144, 162, 164, 173 e 187; a regex não capturava o sufixo depois do ordinal (`Art. 7º-A`); e a CF/88 inteira estava rotulada como ADCT. Com o parser corrigido, 94 dos 96 achados de numeração duplicada desaparecem, e os IDs ativos duplicados caem de 291 para 14. O caso entra no artigo como limite de validade: a verificação formal não protege contra erro na extração, e o LLM racionalizou os artefatos como defeitos da lei.
 
-| Classe | Qtde |
-|---|---:|
-| ID duplicado, mesmo ID de destino (colisão ou nó repetido) | 40 |
-| ID duplicado por perda do sufixo `-A`, `-B` etc. (dispositivos de LC 227/2026 e Decretos 13.075 e 13.194/2026) | 40 |
-| Dispositivo atribuído ao artigo errado (ex.: `CTN:art.161:par.1-3` é o art. 162) | 16 |
-| Remissão quebrada (`LCP214:art.517`: § 17-A do art. 18 e §§ 9º a 15 do art. 3º) | 1 |
-| Parêntese desbalanceado ou nota truncada (`DEC12955:art.239`, `396`, `420`, `468`) | 4 |
+Refeita sobre 14 normas (16.866 nós, 6.259 candidatos, 87 após o pré-filtro), a triagem atribui **1 achado ao texto legal** e 32 a artefatos de extração:
 
-O ID duplicado quebra qualquer remissão por ID, e artigos do CTN ausentes do registro (104, 112, 133, 144, 162, 164, 173, 187, entre outros) ficam fora de qualquer verificação automática.
+| Achado | Dispositivo | Situação |
+|---|---|---|
+| Remissão a dispositivo vetado | `LC87:art.20:par.4` remete à "forma do art. 28"; `LC87:art.28` é "(VETADO)" | Conferido no registro; relevância jurídica a avaliar |
+
+Detalhes em [`docs/relatorio_stage1.md`](docs/relatorio_stage1.md); os testes de regressão do parser estão em `tests/test_parser.py`.
 
 ### Etapas 2 e 3: simulação e provas universais
 
 | Módulo `.lean` | Cenários | Teoremas | Principais achados |
 |---|---:|---:|---|
-| `Certificates` | n/a | 0 | Certificados de verificação usados pelos demais módulos |
+| `Certificates` | n/a | 0 | Tabela gerada (ID, status, hash do texto) dos dispositivos citados nos modelos; conferida por `tests/test_rastreabilidade.py` |
 | `NaoCumulatividade` | 30.456 | 9 | 0 crédito acima do destaque ou do tributo; 120 anulações legítimas (art. 51); 156 cenários em que a ordem de estorno altera o resultado |
 | `CreditoPresumido` | 55.296 | 19 | Ressarcimento sem lastro em 4.352 (T2); estorno recalculado ≠ apropriado em ≈ 5,8 mil (T3) |
 | `Transicao` | ≈ 1.000 | 7 | Perda em 88 de 96 casos na virada 2026→27 (política `original`); 3 dependências de vigência com falha (A4) |
@@ -92,9 +98,10 @@ O ID duplicado quebra qualquer remissão por ID, e artigos do CTN ausentes do re
 | `Combustiveis` | 4.880 | 13 | Critério NF × consumo físico diverge em 1.584 de 3.888 |
 | `PlanosSaude` | 552 | 8 | Base negativa em 78 de 120 séries; nenhum tratamento de glosa é exato para as duas origens |
 | `ZFM_ALC` | 110.952 | 18 | Receita líquida negativa em todas as exportações; estorno recalculado ≠ apropriado em 160 de 360 |
-| `ServicosFinanceiros` | 12.458 | 6 | Art. 192 sem carregamento de base negativa; crédito do tomador > tributo do banco em 358 |
+| `ServicosFinanceiros` | 12.458 | 6 | Crédito do tomador > tributo do banco em 358. O achado "art. 192 sem carregamento de base negativa" está suspenso: o art. 301 prevê o carregamento |
 | `TeoremasBrechas` | n/a | 69 | Teoremas T1 a T5, Seção X (art. 39) e fechamento do S6 |
-| **Total** | **≈ 240.000** | **205** | 199 enunciados distintos (6 teoremas `t1r_*` reexportam `TransicaoPisCofins`); 0 `sorry` |
+| `IcmsIss` | 8.804 | 21 | ISS no piso de 2% em 2028 cai abaixo do piso em 2029–2032; base congelada em 2028 (LC) × base corrente (ADCT); dupla redução de benefícios sobretributa; CIAP × ADCT 134 em três leituras |
+| **Total** | **≈ 249.000** | **226** | 220 enunciados distintos (6 teoremas `t1r_*` reexportam `TransicaoPisCofins`); 0 `sorry`; nenhum axioma fora de `propext`, `Quot.sound` e `Classical.choice` (`scripts/check_axioms.py`) |
 
 **Os cinco teoremas de brecha** (`TeoremasBrechas.lean`):
 
@@ -118,6 +125,20 @@ O ID duplicado quebra qualquer remissão por ID, e artigos do CTN ausentes do re
 | `ZFM_ALC` | LC 214, arts. 438–470 | O art. 450 não tem cláusula de estorno por devolução |
 | `ServicosFinanceiros` | LC 214, arts. 181–233 | Saldo carregado sem uso em 4.148 de 7.000 |
 
+**ICMS e ISS na transição** (`IcmsIss.lean`; LC 87, art. 31-A; LC 116, arts. 8º-A e 8º-B; ADCT, arts. 128, 129 e 134; DL 406, art. 9º):
+
+| Ponto | Resultado no modelo |
+|---|---|
+| Cronograma | Os percentuais da LC (10% a 40%) e os décimos do ADCT (9/10 a 6/10) são o mesmo cronograma; com a mesma base, diferem no máximo 1 bps de arredondamento |
+| Base da redução | A LC reduz a alíquota "vigente em 31 de dezembro de 2028"; o ADCT, a "fixada na legislação". Se o ente elevar a alíquota em 0,1 p.p. ou mais depois de 2028, as leituras divergem |
+| Piso do ISS | O Município com 2% em 2028 fica abaixo do piso do art. 8º-A em todos os anos; em 2032, toda alíquota abaixo de 3,32% cai abaixo de 2% |
+| Benefícios | Reduzir também o percentual de uma redução de base (ignorar o art. 31-A, § 4º) sobretributa; não reduzir um crédito presumido fixo subtributa |
+| Interna × interestadual | A redução proporcional preserva a regra do art. 155, § 2º, VI, da CF; o diferencial cai na mesma proporção (±1 bps) |
+| ISS fixo | Se as "alíquotas fixas" do DL 406 não forem reduzidas, a sociedade profissional paga 40% a mais em 2032 que na leitura proporcional |
+| CIAP | O "saldo pelo prazo remanescente" (ADCT, art. 134, § 3º, I) tem três leituras; a nominal nunca dá menos que a continuação do regime do ICMS |
+
+As fichas de revisão jurídica dos teoremas serão publicadas depois da revisão. O cruzamento das remissões entre a transição e as leis de ICMS/ISS está em [`docs/matriz_icms_iss_transicao.md`](docs/matriz_icms_iss_transicao.md), e a auditoria das subtrações em `Nat`, em [`docs/auditoria_nat.md`](docs/auditoria_nat.md).
+
 O detalhamento completo está em [`relatorio_final_lexifina_br.md`](relatorio_final_lexifina_br.md).
 
 ---
@@ -128,70 +149,47 @@ O detalhamento completo está em [`relatorio_final_lexifina_br.md`](relatorio_fi
 br-tax-lean/
 ├── README.md
 ├── relatorio_final_lexifina_br.md      # relatório consolidado das 3 etapas
-├── .gitignore
+├── requirements.txt
+├── .github/workflows/ci.yml            # lake build + axiomas + pytest
 ├── docs/
-│   ├── relatorio_stage1.md             # Etapa 1: defeitos formais
-│   └── relatorio_stage2.md             # Etapa 2: simulações e assimetrias
+│   ├── relatorio_stage1.md             # Etapa 1: defeitos formais (refeita)
+│   ├── relatorio_stage2.md             # Etapa 2: simulações e assimetrias
+│   ├── auditoria_nat.md                # subtrações truncadas em Nat nos modelos
+│   └── matriz_icms_iss_transicao.md    # remissões transição × ICMS/ISS
 ├── scripts/
-│   ├── 01_parse_planalto.py            # baixa o HTML e gera a AST/registro
+│   ├── planalto_parser.py              # download, manifesto e parser (compartilhado)
+│   ├── 01_parse_planalto.py            # gera o registro (all_nodes.json) e os candidatos
 │   ├── 02_prefilter.py                 # pré-filtro determinístico de candidatos
 │   ├── 03_pro_triage.py                # triagem dos candidatos via Claude CLI
 │   ├── 03b_gerar_relatorio_stage1.py   # gera docs/relatorio_stage1.md
-│   ├── 04_extrair_arts_47_56.py        # não cumulatividade
-│   ├── 05_extrair_split_payment.py
-│   ├── 06_extrair_credito_presumido.py
-│   ├── 07_extrair_transicao_vigencia.py
-│   ├── 08_extrair_lacunas_corpus.py
-│   ├── 09_extrair_arts_29_36_45.py
-│   ├── 10_extrair_regimes_especificos.py
-│   └── 11_extrair_pis_cofins_transicao.py
+│   ├── 04 a 11, 14_*.py                # extrações temáticas (14: ICMS/ISS)
+│   ├── 12_vigencia.py                  # início e fim de efeitos (LC 214, arts. 542 a 544)
+│   ├── 13_grafo_remissoes.py           # remissões explícitas entre normas
+│   ├── 15_rastreabilidade.py           # IDs citados → hash do texto; gera Certificates.lean
+│   └── check_axioms.py                 # sorry e axiomas
+├── tests/                              # regressão do parser e rastreabilidade (pytest)
 ├── data/
-│   ├── raw_html/                       # HTML do Planalto (gitignored; gerado pelo script 01)
-│   │   └── cf88, ctn, dec12955, ec132, lcp214, lei9718, lei10637, lei10833 (.html)
+│   ├── raw_manifest.json               # URL, SHA-256 e data de cada snapshot
+│   ├── raw_html/                       # HTML do Planalto (gitignored)
 │   └── ast_json/
-│       ├── all_nodes.json              # 13.367 nós
-│       ├── candidates.json
-│       ├── suspicious_candidates.json
-│       ├── triage_progress.json
-│       ├── registry.txt
-│       ├── adct_transicao_tributaria.txt
-│       ├── lcp214_arts_47_56.txt
-│       ├── lcp214_arts_168_171.txt
-│       ├── lcp214_arts_29_36_45.txt
-│       ├── lcp214_arts_499_541.txt
-│       ├── lcp214_credito_presumido.txt
-│       ├── lcp214_secao_x.txt
-│       ├── lcp214_split_payment.txt
-│       ├── lcp214_transicao_vigencia.txt
-│       ├── dec12955_credito_presumido_refs.txt
-│       ├── dec12955_saldo_recuperar_refs.txt
-│       ├── dec12955_split_payment_refs.txt
-│       ├── pis_cofins_core.txt
-│       ├── transicao_pis_cofins_refs.txt
-│       └── regimes/
-│           ├── bens_imoveis.txt
-│           ├── combustiveis.txt
-│           ├── planos_saude.txt
-│           ├── servicos_financeiros.txt
-│           └── zfm_alc.txt
+│       ├── all_nodes.json              # 16.866 nós (active, superseded, revoked, vetoed)
+│       ├── vigencia.json, remissoes.json, rastreabilidade.json
+│       ├── candidates.json, suspicious_candidates.json, triage_progress.json, registry.txt
+│       ├── *.txt                       # extrações temáticas da LC 214, do Decreto e do ADCT
+│       ├── regimes/                    # bens imóveis, combustíveis, planos de saúde, serviços financeiros, ZFM/ALC
+│       └── icms_iss/                   # LC 87, LC 116, LC 160, LC 24, DL 406, LC 192 e transição
 └── lean/
-    ├── lakefile.toml
-    ├── lake-manifest.json
+    ├── lakefile.toml, lake-manifest.json
     ├── lean-toolchain                  # leanprover/lean4:v4.16.0
+    ├── AxiomCheck.lean                 # fora da biblioteca; usado por check_axioms.py
     ├── BrTaxChecks.lean
     └── BrTaxChecks/
-        ├── Certificates.lean
-        ├── NaoCumulatividade.lean
-        ├── CreditoPresumido.lean
-        ├── Transicao.lean
-        ├── TransicaoPisCofins.lean
-        ├── SplitPayment.lean
-        ├── BensImoveis.lean
-        ├── Combustiveis.lean
-        ├── PlanosSaude.lean
-        ├── ZFM_ALC.lean
-        ├── ServicosFinanceiros.lean
-        └── TeoremasBrechas.lean
+        ├── Certificates.lean           # gerado por 15_rastreabilidade.py
+        ├── NaoCumulatividade.lean, CreditoPresumido.lean, SplitPayment.lean
+        ├── Transicao.lean, TransicaoPisCofins.lean, TeoremasBrechas.lean
+        ├── BensImoveis.lean, Combustiveis.lean, PlanosSaude.lean
+        ├── ZFM_ALC.lean, ServicosFinanceiros.lean
+        └── IcmsIss.lean                # ICMS e ISS em 2029–2032
 ```
 
 ---
@@ -205,9 +203,12 @@ br-tax-lean/
 curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh
 #    Windows (PowerShell): veja as instruções em https://github.com/leanprover/elan
 
-# 2. Compilar os 12 módulos (o elan baixa o Lean v4.16.0 conforme lean/lean-toolchain)
+# 2. Compilar os 13 módulos (o elan baixa o Lean v4.16.0 conforme lean/lean-toolchain)
 cd lean
 lake build
+
+# 3. Conferir que nenhum teorema usa sorry, native_decide ou axioma fora do núcleo
+python ../scripts/check_axioms.py
 ```
 
 A compilação termina com saída 0. Não há dependência de Mathlib.
@@ -217,14 +218,15 @@ A compilação termina com saída 0. Não há dependência de Mathlib.
 Execute sempre a partir da raiz do repositório (os caminhos são relativos).
 
 ```bash
-pip install requests beautifulsoup4
+pip install -r requirements.txt
 
-python scripts/01_parse_planalto.py              # baixa o HTML e gera data/ast_json/all_nodes.json
+python scripts/01_parse_planalto.py              # usa os snapshots de data/raw_html/ (confere o SHA-256 do manifesto)
+python scripts/01_parse_planalto.py --refresh    # baixa de novo do Planalto e atualiza data/raw_manifest.json
 python scripts/02_prefilter.py                   # candidatos a defeito
 python scripts/03_pro_triage.py                  # triagem via Claude CLI (requer `claude` no PATH)
 python scripts/03b_gerar_relatorio_stage1.py     # docs/relatorio_stage1.md
 
-python scripts/04_extrair_arts_47_56.py          # extrações temáticas (04 a 11)
+python scripts/04_extrair_arts_47_56.py          # extrações temáticas (04 a 11 e 14)
 python scripts/05_extrair_split_payment.py
 python scripts/06_extrair_credito_presumido.py
 python scripts/07_extrair_transicao_vigencia.py
@@ -232,9 +234,16 @@ python scripts/08_extrair_lacunas_corpus.py
 python scripts/09_extrair_arts_29_36_45.py
 python scripts/10_extrair_regimes_especificos.py
 python scripts/11_extrair_pis_cofins_transicao.py
+python scripts/14_extrair_icms_iss.py
+
+python scripts/12_vigencia.py                    # data/ast_json/vigencia.json
+python scripts/13_grafo_remissoes.py             # remissoes.json e docs/matriz_icms_iss_transicao.md
+python scripts/15_rastreabilidade.py             # rastreabilidade.json e lean/BrTaxChecks/Certificates.lean
+
+python -m pytest tests -q                        # regressão do parser e rastreabilidade
 ```
 
-A etapa 03 usa o [Claude Code CLI](https://claude.com/claude-code) (`npm install -g @anthropic-ai/claude-code`); as demais dependem apenas de acesso ao Planalto e de `data/raw_html/`.
+O `data/raw_html/` não é versionado. Sem ele, `--refresh` baixa a versão atual do Planalto, que pode diferir dos snapshots usados (o manifesto registra o hash esperado). A etapa 03 usa o [Claude Code CLI](https://claude.com/claude-code) (`npm install -g @anthropic-ai/claude-code`). O CI (`.github/workflows/ci.yml`) roda `lake build`, a checagem de axiomas e os testes.
 
 ---
 
@@ -242,8 +251,8 @@ A etapa 03 usa o [Claude Code CLI](https://claude.com/claude-code) (`npm install
 
 Este repositório tem caráter **técnico-acadêmico e de auditoria formal**. Não constitui parecer jurídico nem orientação tributária.
 
-- Os teoremas valem **para o modelo**; que o modelo reproduza a lei é premissa dos módulos, e a conferência dos artigos citados contra o texto legal não foi refeita.
-- As alíquotas de referência (CBS 8,80%, IBS 17,70%, PIS/COFINS 9,25%, ICMS/ISS 17,70%) são **ilustrativas**.
+- Os teoremas valem **para o modelo**; que o modelo reproduza a lei é o objeto da revisão jurídica, em andamento.
+- As alíquotas de referência (CBS 8,80%, IBS 17,70%, PIS/COFINS 9,25%, ICMS/ISS 17,70%) são **ilustrativas**. O ICMS e o ISS são modelados só pelas normas gerais federais; leis estaduais e municipais e convênios do Confaz estão fora do corpus.
 - A aritmética é inteira (centavos e basis points) e **trunca**; conclusões estritas (`> 0`) exigem um piso de `V`.
 - Há premissas fora do corpus (alíquota de PIS/COFINS-Importação, fração de PIS/COFINS no DAS, alíquotas *ad rem* de combustíveis, regra do IBS no saldo de 31/12/2026, entre outras), listadas na seção 1 do relatório final.
 - Resultados deliberados ou de arredondamento (vedação de ressarcimento, anulação do art. 51, neutralidade da transição) não geram recomendação.
@@ -251,5 +260,7 @@ Este repositório tem caráter **técnico-acadêmico e de auditoria formal**. N�
 **Relatórios:**
 
 - [`relatorio_final_lexifina_br.md`](relatorio_final_lexifina_br.md): consolidado das 3 etapas
-- [`docs/relatorio_stage1.md`](docs/relatorio_stage1.md): Etapa 1, defeitos formais
+- [`docs/relatorio_stage1.md`](docs/relatorio_stage1.md): Etapa 1, defeitos formais (refeita com o parser corrigido)
 - [`docs/relatorio_stage2.md`](docs/relatorio_stage2.md): Etapa 2, simulações e assimetrias
+- [`docs/matriz_icms_iss_transicao.md`](docs/matriz_icms_iss_transicao.md): remissões entre a transição e as leis de ICMS/ISS
+- [`docs/auditoria_nat.md`](docs/auditoria_nat.md): subtrações truncadas em `Nat` nos modelos

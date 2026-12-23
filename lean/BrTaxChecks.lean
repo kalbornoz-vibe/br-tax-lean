@@ -10,3 +10,4 @@ import BrTaxChecks.Combustiveis
 import BrTaxChecks.ZFM_ALC
 import BrTaxChecks.PlanosSaude
 import BrTaxChecks.ServicosFinanceiros
+import BrTaxChecks.IcmsIss
