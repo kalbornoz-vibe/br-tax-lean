@@ -72,7 +72,7 @@ Total: 14 (sem_destino 13, destino_parcial 1). Inclui remissões envolvendo as l
 
 ## D. Estatísticas e limites do método
 
-- Remissões extraídas: 2568 (resolvido 2220, destino_parcial 4, sem_destino 17, fora_do_corpus 327).
+- Remissões extraídas: 2571 (resolvido 2221, destino_parcial 4, sem_destino 17, fora_do_corpus 329).
 - Seção A: 13 remissões; seção B: 19; seção C: 14.
 - Frases ambíguas ignoradas: 46 (sem_artigo 12, multiplos_artigos_com_subdispositivo 1, demonstrativo_nao_resolvivel 13, conectivo_entre_niveis 12, componentes_repetidos 7, plural_leis 1); anotações de redação do tipo '(Incluído pelo art. ... da Lei ...)' ignoradas: 16.
 - Método: expressões regulares sobre o texto dos nós ativos. Só remissões explícitas com a norma nomeada na mesma frase; remissões sem norma ('art. 5º') não entram.

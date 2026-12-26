@@ -64,3 +64,9 @@ def test_duplicatas_ativas(nodes):
     dups = [k for k, v in c.items() if v > 1]
     assert len(dups) <= 14
     assert not [d for d in dups if d.split(":")[0] in {"LC87", "LC116", "LC24", "LC192"}]
+
+
+def test_remissao_a_paragrafo_nao_vira_paragrafo(ativos):
+    """`§ 4º do art. 1º ...`, quebrado pelo HTML no Decreto 9.830, criava um segundo art. 10, § 4º."""
+    assert len(ativos["DEC9830:art.10:par.4"]) == 1
+    assert "necessidade e a adequação" in ativos["DEL4657:art.20:par.unico"][0]["text"]

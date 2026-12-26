@@ -161235,5 +161235,1810 @@
     "text": "Art. 10. Esta Lei Complementar entra em vigor na data de sua publicação.",
     "notes": [],
     "seq": 16865
+  },
+  {
+    "id": "DEL4657:art.1",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 1 o Salvo disposição contrária, a lei começa a vigorar em todo o país quarenta e cinco dias depois de oficialmente publicada.",
+    "notes": [],
+    "seq": 16866
+  },
+  {
+    "id": "DEL4657:art.1:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1 o Nos Estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, se inicia três meses depois de oficialmente publicada. (Vide Lei nº 1.991, de 1953) (Vide Lei nº 2.145, de 1953) (Vide Lei nº 2.410, de 1955) (Vide Lei nº 2.770, de 1956) (Vide Lei nº 3.244, de 1957) (Vide Lei nº 4.966, de 1966) (Vide Decreto-Lei nº 333, de 1967) (Vide Lei nº 2.807, de 1956) (Vide Lei nº 4.820, de 1965)",
+    "notes": [
+      "(Vide Lei nº 1.991, de 1953)",
+      "(Vide Lei nº 2.145, de 1953)",
+      "(Vide Lei nº 2.410, de 1955)",
+      "(Vide Lei nº 2.770, de 1956)",
+      "(Vide Lei nº 3.244, de 1957)",
+      "(Vide Lei nº 4.966, de 1966)",
+      "(Vide Decreto-Lei nº 333, de 1967)",
+      "(Vide Lei nº 2.807, de 1956)",
+      "(Vide Lei nº 4.820, de 1965)"
+    ],
+    "seq": 16867
+  },
+  {
+    "id": "DEL4657:art.1:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2 o (Revogado pela Lei nº 12.036, de 2009).",
+    "notes": [
+      "(Revogado pela Lei nº 12.036, de 2009)"
+    ],
+    "seq": 16868
+  },
+  {
+    "id": "DEL4657:art.1:par.3",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3 o Se, antes de entrar a lei em vigor, ocorrer nova publicação de seu texto, destinada a correção, o prazo deste artigo e dos parágrafos anteriores começará a correr da nova publicação.",
+    "notes": [],
+    "seq": 16869
+  },
+  {
+    "id": "DEL4657:art.1:par.4",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 4 o As correções a texto de lei já em vigor consideram-se lei nova.",
+    "notes": [],
+    "seq": 16870
+  },
+  {
+    "id": "DEL4657:art.2",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 2 o Não se destinando à vigência temporária, a lei terá vigor até que outra a modifique ou revogue.",
+    "notes": [],
+    "seq": 16871
+  },
+  {
+    "id": "DEL4657:art.2:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1 o A lei posterior revoga a anterior quando expressamente o declare, quando seja com ela incompatível ou quando regule inteiramente a matéria de que tratava a lei anterior.",
+    "notes": [],
+    "seq": 16872
+  },
+  {
+    "id": "DEL4657:art.2:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2 o A lei nova, que estabeleça disposições gerais ou especiais a par das já existentes, não revoga nem modifica a lei anterior.",
+    "notes": [],
+    "seq": 16873
+  },
+  {
+    "id": "DEL4657:art.2:par.3",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3 o Salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora perdido a vigência.",
+    "notes": [],
+    "seq": 16874
+  },
+  {
+    "id": "DEL4657:art.3",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 3 o Ninguém se escusa de cumprir a lei, alegando que não a conhece.",
+    "notes": [],
+    "seq": 16875
+  },
+  {
+    "id": "DEL4657:art.4",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 4 o Quando a lei for omissa, o juiz decidirá o caso de acordo com a analogia, os costumes e os princípios gerais de direito.",
+    "notes": [],
+    "seq": 16876
+  },
+  {
+    "id": "DEL4657:art.5",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 5 o Na aplicação da lei, o juiz atenderá aos fins sociais a que ela se dirige e às exigências do bem comum.",
+    "notes": [],
+    "seq": 16877
+  },
+  {
+    "id": "DEL4657:art.6",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 6º A Lei em vigor terá efeito imediato e geral, respeitados o ato jurídico perfeito, o direito adquirido e a coisa julgada. (Redação dada pela Lei nº 3.238, de 1957)",
+    "notes": [
+      "(Redação dada pela Lei nº 3.238, de 1957)"
+    ],
+    "seq": 16878
+  },
+  {
+    "id": "DEL4657:art.6:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º Reputa-se ato jurídico perfeito o já consumado segundo a lei vigente ao tempo em que se efetuou. (Incluído pela Lei nº 3.238, de 1957)",
+    "notes": [
+      "(Incluído pela Lei nº 3.238, de 1957)"
+    ],
+    "seq": 16879
+  },
+  {
+    "id": "DEL4657:art.6:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º Consideram-se adquiridos assim os direitos que o seu titular, ou alguém por êle, possa exercer, como aquêles cujo comêço do exercício tenha têrmo pré-fixo, ou condição pré-estabelecida inalterável, a arbítrio de outrem. (Incluído pela Lei nº 3.238, de 1957)",
+    "notes": [
+      "(Incluído pela Lei nº 3.238, de 1957)"
+    ],
+    "seq": 16880
+  },
+  {
+    "id": "DEL4657:art.6:par.3",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3º Chama-se coisa julgada ou caso julgado a decisão judicial de que já não caiba recurso. (Incluído pela Lei nº 3.238, de 1957)",
+    "notes": [
+      "(Incluído pela Lei nº 3.238, de 1957)"
+    ],
+    "seq": 16881
+  },
+  {
+    "id": "DEL4657:art.7",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 7 o A lei do país em que domiciliada a pessoa determina as regras sobre o começo e o fim da personalidade, o nome, a capacidade e os direitos de família.",
+    "notes": [],
+    "seq": 16882
+  },
+  {
+    "id": "DEL4657:art.7:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1 o Realizando-se o casamento no Brasil, será aplicada a lei brasileira quanto aos impedimentos dirimentes e às formalidades da celebração.",
+    "notes": [],
+    "seq": 16883
+  },
+  {
+    "id": "DEL4657:art.7:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2 o O casamento de estrangeiros poderá celebrar-se perante autoridades diplomáticas ou consulares do país de ambos os nubentes. (Redação dada pela Lei nº 3.238, de 1957)",
+    "notes": [
+      "(Redação dada pela Lei nº 3.238, de 1957)"
+    ],
+    "seq": 16884
+  },
+  {
+    "id": "DEL4657:art.7:par.3",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3 o Tendo os nubentes domicílio diverso, regerá os casos de invalidade do matrimônio a lei do primeiro domicílio conjugal.",
+    "notes": [],
+    "seq": 16885
+  },
+  {
+    "id": "DEL4657:art.7:par.4",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 4 o O regime de bens, legal ou convencional, obedece à lei do país em que tiverem os nubentes domicílio, e, se este for diverso, a do primeiro domicílio conjugal.",
+    "notes": [],
+    "seq": 16886
+  },
+  {
+    "id": "DEL4657:art.7:par.5",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 5º - O estrangeiro casado, que se naturalizar brasileiro, pode, mediante expressa anuência de seu cônjuge, requerer ao juiz, no ato de entrega do decreto de naturalização, se apostile ao mesmo a adoção do regime de comunhão parcial de bens, respeitados os direitos de terceiros e dada esta adoção ao competente registro. (Redação dada pela Lei nº 6.515, de 1977)",
+    "notes": [
+      "(Redação dada pela Lei nº 6.515, de 1977)"
+    ],
+    "seq": 16887
+  },
+  {
+    "id": "DEL4657:art.7:par.6",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 6 O divórcio realizado no estrangeiro, se um ou ambos os cônjuges forem brasileiros, só será reconhecido no Brasil depois de 1 (um) ano da data da sentença, salvo se houver sido antecedida de separação judicial por igual prazo, caso em que a homologação produzirá efeito imediato, obedecidas as condições estabelecidas para a eficácia das sentenças estrangeiras no país. O Superior Tribunal de Justiça, na forma de seu regimento interno, poderá reexaminar, a requerimento do interessado, decisões já proferidas em pedidos de homologação de sentenças estrangeiras de divórcio de brasileiros, a fim de que passem a produzir todos os efeitos legais. (Redação dada pela Lei nº 12.036, de 2009).",
+    "notes": [
+      "(Redação dada pela Lei nº 12.036, de 2009)"
+    ],
+    "seq": 16888
+  },
+  {
+    "id": "DEL4657:art.7:par.7",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 7 o Salvo o caso de abandono, o domicílio do chefe da família estende-se ao outro cônjuge e aos filhos não emancipados, e o do tutor ou curador aos incapazes sob sua guarda.",
+    "notes": [],
+    "seq": 16889
+  },
+  {
+    "id": "DEL4657:art.7:par.8",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 8 o Quando a pessoa não tiver domicílio, considerar-se-á domiciliada no lugar de sua residência ou naquele em que se encontre.",
+    "notes": [],
+    "seq": 16890
+  },
+  {
+    "id": "DEL4657:art.8",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 8 o Para qualificar os bens e regular as relações a eles concernentes, aplicar-se-á a lei do país em que estiverem situados.",
+    "notes": [],
+    "seq": 16891
+  },
+  {
+    "id": "DEL4657:art.8:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1 o Aplicar-se-á a lei do país em que for domiciliado o proprietário, quanto aos bens moveis que ele trouxer ou se destinarem a transporte para outros lugares.",
+    "notes": [],
+    "seq": 16892
+  },
+  {
+    "id": "DEL4657:art.8:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2 o O penhor regula-se pela lei do domicílio que tiver a pessoa, em cuja posse se encontre a coisa apenhada.",
+    "notes": [],
+    "seq": 16893
+  },
+  {
+    "id": "DEL4657:art.9",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 9 o Para qualificar e reger as obrigações, aplicar-se-á a lei do país em que se constituirem.",
+    "notes": [],
+    "seq": 16894
+  },
+  {
+    "id": "DEL4657:art.9:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1 o Destinando-se a obrigação a ser executada no Brasil e dependendo de forma essencial, será esta observada, admitidas as peculiaridades da lei estrangeira quanto aos requisitos extrínsecos do ato.",
+    "notes": [],
+    "seq": 16895
+  },
+  {
+    "id": "DEL4657:art.9:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2 o A obrigação resultante do contrato reputa-se constituida no lugar em que residir o proponente.",
+    "notes": [],
+    "seq": 16896
+  },
+  {
+    "id": "DEL4657:art.10",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 10. A sucessão por morte ou por ausência obedece à lei do país em que domiciliado o defunto ou o desaparecido, qualquer que seja a natureza e a situação dos bens.",
+    "notes": [],
+    "seq": 16897
+  },
+  {
+    "id": "DEL4657:art.10:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º A sucessão de bens de estrangeiros, situados no País, será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, ou de quem os represente, sempre que não lhes seja mais favorável a lei pessoal do de cujus. (Redação dada pela Lei nº 9.047, de 1995)",
+    "notes": [
+      "(Redação dada pela Lei nº 9.047, de 1995)"
+    ],
+    "seq": 16898
+  },
+  {
+    "id": "DEL4657:art.10:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2 o A lei do domicílio do herdeiro ou legatário regula a capacidade para suceder.",
+    "notes": [],
+    "seq": 16899
+  },
+  {
+    "id": "DEL4657:art.11",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 11. As organizações destinadas a fins de interesse coletivo, como as sociedades e as fundações, obedecem à lei do Estado em que se constituirem.",
+    "notes": [],
+    "seq": 16900
+  },
+  {
+    "id": "DEL4657:art.11:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1 o Não poderão, entretanto ter no Brasil filiais, agências ou estabelecimentos antes de serem os atos constitutivos aprovados pelo Governo brasileiro, ficando sujeitas à lei brasileira.",
+    "notes": [],
+    "seq": 16901
+  },
+  {
+    "id": "DEL4657:art.11:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2 o Os Governos estrangeiros, bem como as organizações de qualquer natureza, que eles tenham constituido, dirijam ou hajam investido de funções públicas, não poderão adquirir no Brasil bens imóveis ou susceptiveis de desapropriação.",
+    "notes": [],
+    "seq": 16902
+  },
+  {
+    "id": "DEL4657:art.11:par.3",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3 o Os Governos estrangeiros podem adquirir a propriedade dos prédios necessários à sede dos representantes diplomáticos ou dos agentes consulares. (Vide Lei nº 4.331, de 1964)",
+    "notes": [
+      "(Vide Lei nº 4.331, de 1964)"
+    ],
+    "seq": 16903
+  },
+  {
+    "id": "DEL4657:art.12",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 12. É competente a autoridade judiciária brasileira, quando for o réu domiciliado no Brasil ou aqui tiver de ser cumprida a obrigação.",
+    "notes": [],
+    "seq": 16904
+  },
+  {
+    "id": "DEL4657:art.12:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1 o Só à autoridade judiciária brasileira compete conhecer das ações relativas a imóveis situados no Brasil.",
+    "notes": [],
+    "seq": 16905
+  },
+  {
+    "id": "DEL4657:art.12:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2 o A autoridade judiciária brasileira cumprirá, concedido o exequatur e segundo a forma estabelecida pela lei brasileira, as diligências deprecadas por autoridade estrangeira competente, observando a lei desta, quanto ao objeto das diligências.",
+    "notes": [],
+    "seq": 16906
+  },
+  {
+    "id": "DEL4657:art.13",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 13. A prova dos fatos ocorridos em país estrangeiro rege-se pela lei que nele vigorar, quanto ao ônus e aos meios de produzir-se, não admitindo os tribunais brasileiros provas que a lei brasileira desconheça.",
+    "notes": [],
+    "seq": 16907
+  },
+  {
+    "id": "DEL4657:art.14",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 14. Não conhecendo a lei estrangeira, poderá o juiz exigir de quem a invoca prova do texto e da vigência.",
+    "notes": [],
+    "seq": 16908
+  },
+  {
+    "id": "DEL4657:art.15",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 15. Será executada no Brasil a sentença proferida no estrangeiro, que reuna os seguintes requisitos:",
+    "notes": [],
+    "seq": 16909
+  },
+  {
+    "id": "DEL4657:art.15:par.unico",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "revoked",
+    "text": "Parágrafo único. (Revogado pela Lei nº 12.036, de 2009).",
+    "notes": [
+      "(Revogado pela Lei nº 12.036, de 2009)"
+    ],
+    "seq": 16910
+  },
+  {
+    "id": "DEL4657:art.16",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 16. Quando, nos termos dos artigos precedentes, se houver de aplicar a lei estrangeira, ter-se-á em vista a disposição desta, sem considerar-se qualquer remissão por ela feita a outra lei.",
+    "notes": [],
+    "seq": 16911
+  },
+  {
+    "id": "DEL4657:art.17",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 17. As leis, atos e sentenças de outro país, bem como quaisquer declarações de vontade, não terão eficácia no Brasil, quando ofenderem a soberania nacional, a ordem pública e os bons costumes.",
+    "notes": [],
+    "seq": 16912
+  },
+  {
+    "id": "DEL4657:art.18",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 18. Tratando-se de brasileiros, são competentes as autoridades consulares brasileiras para lhes celebrar o casamento e os mais atos de Registro Civil e de tabelionato, inclusive o registro de nascimento e de óbito dos filhos de brasileiro ou brasileira nascido no país da sede do Consulado. (Redação dada pela Lei nº 3.238, de 1957)",
+    "notes": [
+      "(Redação dada pela Lei nº 3.238, de 1957)"
+    ],
+    "seq": 16913
+  },
+  {
+    "id": "DEL4657:art.18:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º As autoridades consulares brasileiras também poderão celebrar a separação consensual e o divórcio consensual de brasileiros, não havendo filhos menores ou incapazes do casal e observados os requisitos legais quanto aos prazos, devendo constar da respectiva escritura pública as disposições relativas à descrição e à partilha dos bens comuns e à pensão alimentícia e, ainda, ao acordo quanto à retomada pelo cônjuge de seu nome de solteiro ou à manutenção do nome adotado quando se deu o casamento. (Incluído pela Lei nº 12.874, de 2013) Vigência",
+    "notes": [
+      "(Incluído pela Lei nº 12.874, de 2013)"
+    ],
+    "seq": 16914
+  },
+  {
+    "id": "DEL4657:art.18:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2 o É indispensável a assistência de advogado, devidamente constituído, que se dará mediante a subscrição de petição, juntamente com ambas as partes, ou com apenas uma delas, caso a outra constitua advogado próprio, não se fazendo necessário que a assinatura do advogado conste da escritura pública. (Incluído pela Lei nº 12.874, de 2013) Vigência",
+    "notes": [
+      "(Incluído pela Lei nº 12.874, de 2013)"
+    ],
+    "seq": 16915
+  },
+  {
+    "id": "DEL4657:art.19",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 19. Reputam-se válidos todos os atos indicados no artigo anterior e celebrados pelos cônsules brasileiros na vigência do Decreto-lei nº 4.657, de 4 de setembro de 1942 , desde que satisfaçam todos os requisitos legais. (Incluído pela Lei nº 3.238, de 1957)",
+    "notes": [
+      "(Incluído pela Lei nº 3.238, de 1957)"
+    ],
+    "seq": 16916
+  },
+  {
+    "id": "DEL4657:art.19:par.unico",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "Parágrafo único. No caso em que a celebração dêsses atos tiver sido recusada pelas autoridades consulares, com fundamento no artigo 18 do mesmo Decreto-lei, ao interessado é facultado renovar o pedido dentro em 90 (noventa) dias contados da data da publicação desta lei. (Incluído pela Lei nº 3.238, de 1957)",
+    "notes": [
+      "(Incluído pela Lei nº 3.238, de 1957)"
+    ],
+    "seq": 16917
+  },
+  {
+    "id": "DEL4657:art.20",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 20. Nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão. (Incluído pela Lei nº 13.655, de 2018) (Regulamento)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16918
+  },
+  {
+    "id": "DEL4657:art.20:par.unico",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "Parágrafo único. A motivação demonstrará a necessidade e a adequação da medida imposta ou da invalidação de ato, contrato, ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas. (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16919
+  },
+  {
+    "id": "DEL4657:art.21",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 21. A decisão que, nas esferas administrativa, controladora ou judicial, decretar a invalidação de ato, contrato, ajuste, processo ou norma administrativa deverá indicar de modo expresso suas consequências jurídicas e administrativas. (Incluído pela Lei nº 13.655, de 2018) (Regulamento)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16920
+  },
+  {
+    "id": "DEL4657:art.21:par.unico",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "Parágrafo único. A decisão a que se refere o caput deste artigo deverá, quando for o caso, indicar as condições para que a regularização ocorra de modo proporcional e equânime e sem prejuízo aos interesses gerais, não se podendo impor aos sujeitos atingidos ônus ou perdas que, em função das peculiaridades do caso, sejam anormais ou excessivos. (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16921
+  },
+  {
+    "id": "DEL4657:art.22",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 22. Na interpretação de normas sobre gestão pública, serão considerados os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos administrados. (Regulamento)",
+    "notes": [],
+    "seq": 16922
+  },
+  {
+    "id": "DEL4657:art.22:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º Em decisão sobre regularidade de conduta ou validade de ato, contrato, ajuste, processo ou norma administrativa, serão consideradas as circunstâncias práticas que houverem imposto, limitado ou condicionado a ação do agente. (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16923
+  },
+  {
+    "id": "DEL4657:art.22:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º Na aplicação de sanções, serão consideradas a natureza e a gravidade da infração cometida, os danos que dela provierem para a administração pública, as circunstâncias agravantes ou atenuantes e os antecedentes do agente. (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16924
+  },
+  {
+    "id": "DEL4657:art.22:par.3",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3º As sanções aplicadas ao agente serão levadas em conta na dosimetria das demais sanções de mesma natureza e relativas ao mesmo fato. (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16925
+  },
+  {
+    "id": "DEL4657:art.23",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 23. A decisão administrativa, controladora ou judicial que estabelecer interpretação ou orientação nova sobre norma de conteúdo indeterminado, impondo novo dever ou novo condicionamento de direito, deverá prever regime de transição quando indispensável para que o novo dever ou condicionamento de direito seja cumprido de modo proporcional, equânime e eficiente e sem prejuízo aos interesses gerais. (Regulamento)",
+    "notes": [],
+    "seq": 16926
+  },
+  {
+    "id": "DEL4657:art.23:par.unico",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "vetoed",
+    "text": "Parágrafo único. (VETADO). (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(VETADO)",
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16927
+  },
+  {
+    "id": "DEL4657:art.24",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 24. A revisão, nas esferas administrativa, controladora ou judicial, quanto à validade de ato, contrato, ajuste, processo ou norma administrativa cuja produção já se houver completado levará em conta as orientações gerais da época, sendo vedado que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas. (Incluído pela Lei nº 13.655, de 2018) (Regulamento)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16928
+  },
+  {
+    "id": "DEL4657:art.24:par.unico",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "Parágrafo único. Consideram-se orientações gerais as interpretações e especificações contidas em atos públicos de caráter geral ou em jurisprudência judicial ou administrativa majoritária, e ainda as adotadas por prática administrativa reiterada e de amplo conhecimento público. (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16929
+  },
+  {
+    "id": "DEL4657:art.25",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "vetoed",
+    "text": "Art. 25. (VETADO). (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(VETADO)",
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16930
+  },
+  {
+    "id": "DEL4657:art.26",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 26. Para eliminar irregularidade, incerteza jurídica ou situação contenciosa na aplicação do direito público, inclusive no caso de expedição de licença, a autoridade administrativa poderá, após oitiva do órgão jurídico e, quando for o caso, após realização de consulta pública, e presentes razões de relevante interesse geral, celebrar compromisso com os interessados, observada a legislação aplicável, o qual só produzirá efeitos a partir de sua publicação oficial. (Incluído pela Lei nº 13.655, de 2018) (Regulamento)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16931
+  },
+  {
+    "id": "DEL4657:art.26:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º O compromisso referido no caput deste artigo: (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16932
+  },
+  {
+    "id": "DEL4657:art.26:par.1:inc.I",
+    "statute": "DEL4657",
+    "type": "inciso",
+    "status": "active",
+    "text": "I - buscará solução jurídica proporcional, equânime, eficiente e compatível com os interesses gerais; (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16933
+  },
+  {
+    "id": "DEL4657:art.26:par.1:inc.II",
+    "statute": "DEL4657",
+    "type": "inciso",
+    "status": "vetoed",
+    "text": "II – (VETADO); (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(VETADO)",
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16934
+  },
+  {
+    "id": "DEL4657:art.26:par.1:inc.III",
+    "statute": "DEL4657",
+    "type": "inciso",
+    "status": "active",
+    "text": "III - não poderá conferir desoneração permanente de dever ou condicionamento de direito reconhecidos por orientação geral; (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16935
+  },
+  {
+    "id": "DEL4657:art.26:par.1:inc.IV",
+    "statute": "DEL4657",
+    "type": "inciso",
+    "status": "active",
+    "text": "IV - deverá prever com clareza as obrigações das partes, o prazo para seu cumprimento e as sanções aplicáveis em caso de descumprimento. (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16936
+  },
+  {
+    "id": "DEL4657:art.26:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "vetoed",
+    "text": "§ 2º (VETADO). (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(VETADO)",
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16937
+  },
+  {
+    "id": "DEL4657:art.27",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 27. A decisão do processo, nas esferas administrativa, controladora ou judicial, poderá impor compensação por benefícios indevidos ou prejuízos anormais ou injustos resultantes do processo ou da conduta dos envolvidos. (Incluído pela Lei nº 13.655, de 2018) (Regulamento)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16938
+  },
+  {
+    "id": "DEL4657:art.27:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º A decisão sobre a compensação será motivada, ouvidas previamente as partes sobre seu cabimento, sua forma e, se for o caso, seu valor. (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16939
+  },
+  {
+    "id": "DEL4657:art.27:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º Para prevenir ou regular a compensação, poderá ser celebrado compromisso processual entre os envolvidos. (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16940
+  },
+  {
+    "id": "DEL4657:art.28",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 28. O agente público responderá pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou erro grosseiro. (Incluído pela Lei nº 13.655, de 2018) (Regulamento)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16941
+  },
+  {
+    "id": "DEL4657:art.28:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "vetoed",
+    "text": "§ 1º (VETADO). (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(VETADO)",
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16942
+  },
+  {
+    "id": "DEL4657:art.28:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "vetoed",
+    "text": "§ 2º (VETADO). (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(VETADO)",
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16943
+  },
+  {
+    "id": "DEL4657:art.28:par.3",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "vetoed",
+    "text": "§ 3º (VETADO). (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(VETADO)",
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16944
+  },
+  {
+    "id": "DEL4657:art.29",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 29. Em qualquer órgão ou Poder, a edição de atos normativos por autoridade administrativa, salvo os de mera organização interna, poderá ser precedida de consulta pública para manifestação de interessados, preferencialmente por meio eletrônico, a qual será considerada na decisão. (Incluído pela Lei nº 13.655, de 2018) (Vigência) (Regulamento)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)",
+      "(Vigência)"
+    ],
+    "seq": 16945
+  },
+  {
+    "id": "DEL4657:art.29:par.1",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º A convocação conterá a minuta do ato normativo e fixará o prazo e demais condições da consulta pública, observadas as normas legais e regulamentares específicas, se houver. (Incluído pela Lei nº 13.655, de 2018) (Vigência)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)",
+      "(Vigência)"
+    ],
+    "seq": 16946
+  },
+  {
+    "id": "DEL4657:art.29:par.2",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "vetoed",
+    "text": "§ 2º (VETADO). (Incluído pela Lei nº 13.655, de 2018) (Vigência)",
+    "notes": [
+      "(VETADO)",
+      "(Incluído pela Lei nº 13.655, de 2018)",
+      "(Vigência)"
+    ],
+    "seq": 16947
+  },
+  {
+    "id": "DEL4657:art.30",
+    "statute": "DEL4657",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 30. As autoridades públicas devem atuar para aumentar a segurança jurídica na aplicação das normas, inclusive por meio de regulamentos, súmulas administrativas e respostas a consultas. (Incluído pela Lei nº 13.655, de 2018) (Regulamento)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16948
+  },
+  {
+    "id": "DEL4657:art.30:par.unico",
+    "statute": "DEL4657",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "Parágrafo único. Os instrumentos previstos no caput deste artigo terão caráter vinculante em relação ao órgão ou entidade a que se destinam, até ulterior revisão. (Incluído pela Lei nº 13.655, de 2018)",
+    "notes": [
+      "(Incluído pela Lei nº 13.655, de 2018)"
+    ],
+    "seq": 16949
+  },
+  {
+    "id": "DEC9830:art.1",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 1º Este Decreto regulamenta o disposto nos art. 20 ao art. 30 do Decreto-Lei nº 4.657, de 4 de setembro de 1942 , que institui a Lei de Introdução às normas do Direito brasileiro.",
+    "notes": [],
+    "seq": 16950
+  },
+  {
+    "id": "DEC9830:art.2",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 2º A decisão será motivada com a contextualização dos fatos, quando cabível, e com a indicação dos fundamentos de mérito e jurídicos.",
+    "notes": [],
+    "seq": 16951
+  },
+  {
+    "id": "DEC9830:art.2:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º A motivação da decisão conterá os seus fundamentos e apresentará a congruência entre as normas e os fatos que a embasaram, de forma argumentativa.",
+    "notes": [],
+    "seq": 16952
+  },
+  {
+    "id": "DEC9830:art.2:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º A motivação indicará as normas, a interpretação jurídica, a jurisprudência ou a doutrina que a embasaram.",
+    "notes": [],
+    "seq": 16953
+  },
+  {
+    "id": "DEC9830:art.2:par.3",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3º A motivação poderá ser constituída por declaração de concordância com o conteúdo de notas técnicas, pareceres, informações, decisões ou propostas que precederam a decisão.",
+    "notes": [],
+    "seq": 16954
+  },
+  {
+    "id": "DEC9830:art.3",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 3º A decisão que se basear exclusivamente em valores jurídicos abstratos observará o disposto no art. 2º e as consequências práticas da decisão.",
+    "notes": [],
+    "seq": 16955
+  },
+  {
+    "id": "DEC9830:art.3:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º Para fins do disposto neste Decreto, consideram-se valores jurídicos abstratos aqueles previstos em normas jurídicas com alto grau de indeterminação e abstração.",
+    "notes": [],
+    "seq": 16956
+  },
+  {
+    "id": "DEC9830:art.3:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º Na indicação das consequências práticas da decisão, o decisor apresentará apenas aquelas consequências práticas que, no exercício diligente de sua atuação, consiga vislumbrar diante dos fatos e fundamentos de mérito e jurídicos.",
+    "notes": [],
+    "seq": 16957
+  },
+  {
+    "id": "DEC9830:art.3:par.3",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3º A motivação demonstrará a necessidade e a adequação da medida imposta, inclusive consideradas as possíveis alternativas e observados os critérios de adequação, proporcionalidade e de razoabilidade.",
+    "notes": [],
+    "seq": 16958
+  },
+  {
+    "id": "DEC9830:art.4",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 4º A decisão que decretar invalidação de atos, contratos, ajustes, processos ou normas administrativos observará o disposto no art. 2º e indicará, de modo expresso, as suas consequências jurídicas e administrativas.",
+    "notes": [],
+    "seq": 16959
+  },
+  {
+    "id": "DEC9830:art.4:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º A consideração das consequências jurídicas e administrativas é limitada aos fatos e fundamentos de mérito e jurídicos que se espera do decisor no exercício diligente de sua atuação.",
+    "notes": [],
+    "seq": 16960
+  },
+  {
+    "id": "DEC9830:art.4:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º A motivação demonstrará a necessidade e a adequação da medida imposta, consideradas as possíveis alternativas e observados os critérios de proporcionalidade e de razoabilidade.",
+    "notes": [],
+    "seq": 16961
+  },
+  {
+    "id": "DEC9830:art.4:par.3",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3º Quando cabível, a decisão a que se refere o caput indicará, na modulação de seus efeitos, as condições para que a regularização ocorra de forma proporcional e equânime e sem prejuízo aos interesses gerais.",
+    "notes": [],
+    "seq": 16962
+  },
+  {
+    "id": "DEC9830:art.4:par.4",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 4º Na declaração de invalidade de atos, contratos, ajustes, processos ou normas administrativos, o decisor poderá, consideradas as consequências jurídicas e administrativas da decisão para a administração pública e para o administrado:",
+    "notes": [],
+    "seq": 16963
+  },
+  {
+    "id": "DEC9830:art.4:par.4:inc.I",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "I - restringir os efeitos da declaração; ou",
+    "notes": [],
+    "seq": 16964
+  },
+  {
+    "id": "DEC9830:art.4:par.4:inc.II",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "II - decidir que sua eficácia se iniciará em momento posteriormente definido.",
+    "notes": [],
+    "seq": 16965
+  },
+  {
+    "id": "DEC9830:art.4:par.5",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 5º A modulação dos efeitos da decisão buscará a mitigação dos ônus ou das perdas dos administrados ou da administração pública que sejam anormais ou excessivos em função das peculiaridades do caso.",
+    "notes": [],
+    "seq": 16966
+  },
+  {
+    "id": "DEC9830:art.5",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 5º A decisão que determinar a revisão quanto à validade de atos, contratos, ajustes, processos ou normas administrativos cuja produção de efeitos esteja em curso ou que tenha sido concluída levará em consideração as orientações gerais da época.",
+    "notes": [],
+    "seq": 16967
+  },
+  {
+    "id": "DEC9830:art.5:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º É vedado declarar inválida situação plenamente constituída devido à mudança posterior de orientação geral.",
+    "notes": [],
+    "seq": 16968
+  },
+  {
+    "id": "DEC9830:art.5:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º O disposto no § 1º não exclui a possibilidade de suspensão de efeitos futuros de relação em curso.",
+    "notes": [],
+    "seq": 16969
+  },
+  {
+    "id": "DEC9830:art.5:par.3",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3º Para fins do disposto neste artigo, consideram-se orientações gerais as interpretações e as especificações contidas em atos públicos de caráter geral ou em jurisprudência judicial ou administrativa majoritária e as adotadas por prática administrativa reiterada e de amplo conhecimento público.",
+    "notes": [],
+    "seq": 16970
+  },
+  {
+    "id": "DEC9830:art.5:par.4",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 4º A decisão a que se refere o caput será motivada na forma do disposto nos art. 2º, art. 3º ou art. 4º.",
+    "notes": [],
+    "seq": 16971
+  },
+  {
+    "id": "DEC9830:art.6",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 6º A decisão administrativa que estabelecer interpretação ou orientação nova sobre norma de conteúdo indeterminado e impuser novo dever ou novo condicionamento de direito, preverá regime de transição, quando indispensável para que o novo dever ou o novo condicionamento de direito seja cumprido de modo proporcional, equânime e eficiente e sem prejuízo aos interesses gerais.",
+    "notes": [],
+    "seq": 16972
+  },
+  {
+    "id": "DEC9830:art.6:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º A instituição do regime de transição será motivada na forma do disposto nos art. 2º, art. 3º ou art. 4º.",
+    "notes": [],
+    "seq": 16973
+  },
+  {
+    "id": "DEC9830:art.6:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º A motivação considerará as condições e o tempo necessário para o cumprimento proporcional, equânime e eficiente do novo dever ou do novo condicionamento de direito e os eventuais prejuízos aos interesses gerais.",
+    "notes": [],
+    "seq": 16974
+  },
+  {
+    "id": "DEC9830:art.6:par.3",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3º Considera-se nova interpretação ou nova orientação aquela que altera o entendimento anterior consolidado.",
+    "notes": [],
+    "seq": 16975
+  },
+  {
+    "id": "DEC9830:art.7",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 7º Quando cabível, o regime de transição preverá:",
+    "notes": [],
+    "seq": 16976
+  },
+  {
+    "id": "DEC9830:art.7:inc.I",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "I - os órgãos e as entidades da administração pública e os terceiros destinatários;",
+    "notes": [],
+    "seq": 16977
+  },
+  {
+    "id": "DEC9830:art.7:inc.II",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "II - as medidas administrativas a serem adotadas para adequação à interpretação ou à nova orientação sobre norma de conteúdo indeterminado; e",
+    "notes": [],
+    "seq": 16978
+  },
+  {
+    "id": "DEC9830:art.7:inc.III",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "III - o prazo e o modo para que o novo dever ou novo condicionamento de direito seja cumprido.",
+    "notes": [],
+    "seq": 16979
+  },
+  {
+    "id": "DEC9830:art.8",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 8º Na interpretação de normas sobre gestão pública, serão considerados os obstáculos, as dificuldades reais do agente público e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos administrados.",
+    "notes": [],
+    "seq": 16980
+  },
+  {
+    "id": "DEC9830:art.8:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º Na decisão sobre a regularidade de conduta ou a validade de atos, contratos, ajustes, processos ou normas administrativos, serão consideradas as circunstâncias práticas que impuseram, limitaram ou condicionaram a ação do agente público.",
+    "notes": [],
+    "seq": 16981
+  },
+  {
+    "id": "DEC9830:art.8:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º A decisão a que se refere o § 1º observará o disposto nos art. 2º, art. 3º ou art. 4º.",
+    "notes": [],
+    "seq": 16982
+  },
+  {
+    "id": "DEC9830:art.9",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 9º A decisão do processo administrativo poderá impor diretamente à pessoa obrigada compensação por benefícios indevidos ou prejuízos anormais ou injustos resultantes do processo ou da conduta dos envolvidos, com a finalidade de evitar procedimentos contenciosos de ressarcimento de danos.",
+    "notes": [],
+    "seq": 16983
+  },
+  {
+    "id": "DEC9830:art.9:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º A decisão do processo administrativo é de competência da autoridade pública, que poderá exigir compensação por benefícios indevidamente fruídos pelo particular ou por prejuízos resultantes do processo ou da conduta do particular.",
+    "notes": [],
+    "seq": 16984
+  },
+  {
+    "id": "DEC9830:art.9:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º A compensação prevista no caput será motivada na forma do disposto nos art. 2º, art. 3º ou art. 4º e será precedida de manifestação das partes obrigadas sobre seu cabimento, sua forma e, se for o caso, seu valor.",
+    "notes": [],
+    "seq": 16985
+  },
+  {
+    "id": "DEC9830:art.9:par.3",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3º A compensação poderá ser efetivada por meio do compromisso com os interessados a que se refere o art. 10.",
+    "notes": [],
+    "seq": 16986
+  },
+  {
+    "id": "DEC9830:art.10",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 10. Na hipótese de a autoridade entender conveniente para eliminar irregularidade, incerteza jurídica ou situações contenciosas na aplicação do direito público, poderá celebrar compromisso com os interessados, observada a legislação aplicável e as seguintes condições:",
+    "notes": [],
+    "seq": 16987
+  },
+  {
+    "id": "DEC9830:art.10:inc.I",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "I - após oitiva do órgão jurídico;",
+    "notes": [],
+    "seq": 16988
+  },
+  {
+    "id": "DEC9830:art.10:inc.II",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "II - após realização de consulta pública, caso seja cabível; e",
+    "notes": [],
+    "seq": 16989
+  },
+  {
+    "id": "DEC9830:art.10:inc.III",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "III - presença de razões de relevante interesse geral.",
+    "notes": [],
+    "seq": 16990
+  },
+  {
+    "id": "DEC9830:art.10:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º A decisão de celebrar o compromisso a que se refere o caput será motivada na forma do disposto no art. 2º.",
+    "notes": [],
+    "seq": 16991
+  },
+  {
+    "id": "DEC9830:art.10:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º O compromisso:",
+    "notes": [],
+    "seq": 16992
+  },
+  {
+    "id": "DEC9830:art.10:par.2:inc.I",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "I - buscará solução proporcional, equânime, eficiente e compatível com os interesses gerais;",
+    "notes": [],
+    "seq": 16993
+  },
+  {
+    "id": "DEC9830:art.10:par.2:inc.II",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "II - não poderá conferir desoneração permanente de dever ou condicionamento de direito reconhecido por orientação geral; e",
+    "notes": [],
+    "seq": 16994
+  },
+  {
+    "id": "DEC9830:art.10:par.2:inc.III",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "III - preverá:",
+    "notes": [],
+    "seq": 16995
+  },
+  {
+    "id": "DEC9830:art.10:par.2:inc.III:al.a",
+    "statute": "DEC9830",
+    "type": "alinea",
+    "status": "active",
+    "text": "a) as obrigações das partes;",
+    "notes": [],
+    "seq": 16996
+  },
+  {
+    "id": "DEC9830:art.10:par.2:inc.III:al.b",
+    "statute": "DEC9830",
+    "type": "alinea",
+    "status": "active",
+    "text": "b) o prazo e o modo para seu cumprimento;",
+    "notes": [],
+    "seq": 16997
+  },
+  {
+    "id": "DEC9830:art.10:par.2:inc.III:al.c",
+    "statute": "DEC9830",
+    "type": "alinea",
+    "status": "active",
+    "text": "c) a forma de fiscalização quanto a sua observância;",
+    "notes": [],
+    "seq": 16998
+  },
+  {
+    "id": "DEC9830:art.10:par.2:inc.III:al.d",
+    "statute": "DEC9830",
+    "type": "alinea",
+    "status": "active",
+    "text": "d) os fundamentos de fato e de direito;",
+    "notes": [],
+    "seq": 16999
+  },
+  {
+    "id": "DEC9830:art.10:par.2:inc.III:al.e",
+    "statute": "DEC9830",
+    "type": "alinea",
+    "status": "active",
+    "text": "e) a sua eficácia de título executivo extrajudicial; e",
+    "notes": [],
+    "seq": 17000
+  },
+  {
+    "id": "DEC9830:art.10:par.2:inc.III:al.f",
+    "statute": "DEC9830",
+    "type": "alinea",
+    "status": "active",
+    "text": "f) as sanções aplicáveis em caso de descumprimento.",
+    "notes": [],
+    "seq": 17001
+  },
+  {
+    "id": "DEC9830:art.10:par.3",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3º O compromisso firmado somente produzirá efeitos a partir de sua publicação.",
+    "notes": [],
+    "seq": 17002
+  },
+  {
+    "id": "DEC9830:art.10:par.4",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 4º O processo que subsidiar a decisão de celebrar o compromisso será instruído com:",
+    "notes": [],
+    "seq": 17003
+  },
+  {
+    "id": "DEC9830:art.10:par.4:inc.I",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "I - o parecer técnico conclusivo do órgão competente sobre a viabilidade técnica, operacional e, quando for o caso, sobre as obrigações orçamentário-financeiras a serem assumidas;",
+    "notes": [],
+    "seq": 17004
+  },
+  {
+    "id": "DEC9830:art.10:par.4:inc.II",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "II - o parecer conclusivo do órgão jurídico sobre a viabilidade jurídica do compromisso, que conterá a análise da minuta proposta;",
+    "notes": [],
+    "seq": 17005
+  },
+  {
+    "id": "DEC9830:art.10:par.4:inc.III",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "III - a minuta do compromisso, que conterá as alterações decorrentes das análises técnica e jurídica previstas nos incisos I e II; e",
+    "notes": [],
+    "seq": 17006
+  },
+  {
+    "id": "DEC9830:art.10:par.4:inc.IV",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "IV - a cópia de outros documentos que possam auxiliar na decisão de celebrar o compromisso.",
+    "notes": [],
+    "seq": 17007
+  },
+  {
+    "id": "DEC9830:art.10:par.5",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 5º Na hipótese de o compromisso depender de autorização do Advogado-Geral da União e de Ministro de Estado, nos termos do disposto no",
+    "notes": [],
+    "seq": 17008
+  },
+  {
+    "id": "DEC9830:art.10:par.6",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 6º Na hipótese de que trata o § 5º, a decisão final quanto à celebração do compromisso será do Advogado-Geral da União, nos termos do disposto no parágrafo único do",
+    "notes": [],
+    "seq": 17009
+  },
+  {
+    "id": "DEC9830:art.11",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 11. Poderá ser celebrado termo de ajustamento de gestão entre os agentes públicos e os órgãos de controle interno da administração pública com a finalidade de corrigir falhas apontadas em ações de controle, aprimorar procedimentos, assegurar a continuidade da execução do objeto, sempre que possível, e garantir o atendimento do interesse geral.",
+    "notes": [],
+    "seq": 17010
+  },
+  {
+    "id": "DEC9830:art.11:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º A decisão de celebrar o termo de ajustamento de gestão será motivada na forma do disposto no art. 2º.",
+    "notes": [],
+    "seq": 17011
+  },
+  {
+    "id": "DEC9830:art.11:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º Não será celebrado termo de ajustamento de gestão na hipótese de ocorrência de dano ao erário praticado por agentes públicos que agirem com dolo ou erro grosseiro.",
+    "notes": [],
+    "seq": 17012
+  },
+  {
+    "id": "DEC9830:art.11:par.3",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3º A assinatura de termo de ajustamento de gestão será comunicada ao órgão central do sistema de controle interno.",
+    "notes": [],
+    "seq": 17013
+  },
+  {
+    "id": "DEC9830:art.12",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 12. O agente público somente poderá ser responsabilizado por suas decisões ou opiniões técnicas se agir ou se omitir com dolo, direto ou eventual, ou cometer erro grosseiro, no desempenho de suas funções.",
+    "notes": [],
+    "seq": 17014
+  },
+  {
+    "id": "DEC9830:art.12:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º Considera-se erro grosseiro aquele manifesto, evidente e inescusável praticado com culpa grave, caracterizado por ação ou omissão com elevado grau de negligência, imprudência ou imperícia.",
+    "notes": [],
+    "seq": 17015
+  },
+  {
+    "id": "DEC9830:art.12:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º Não será configurado dolo ou erro grosseiro do agente público se não restar comprovada, nos autos do processo de responsabilização, situação ou circunstância fática capaz de caracterizar o dolo ou o erro grosseiro.",
+    "notes": [],
+    "seq": 17016
+  },
+  {
+    "id": "DEC9830:art.12:par.3",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 3º O mero nexo de causalidade entre a conduta e o resultado danoso não implica responsabilização, exceto se comprovado o dolo ou o erro grosseiro do agente público.",
+    "notes": [],
+    "seq": 17017
+  },
+  {
+    "id": "DEC9830:art.12:par.4",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 4º A complexidade da matéria e das atribuições exercidas pelo agente público serão consideradas em eventual responsabilização do agente público.",
+    "notes": [],
+    "seq": 17018
+  },
+  {
+    "id": "DEC9830:art.12:par.5",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 5º O montante do dano ao erário, ainda que expressivo, não poderá, por si só, ser elemento para caracterizar o erro grosseiro ou o dolo.",
+    "notes": [],
+    "seq": 17019
+  },
+  {
+    "id": "DEC9830:art.12:par.6",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 6º A responsabilização pela opinião técnica não se estende de forma automática ao decisor que a adotou como fundamento de decidir e somente se configurará se estiverem presentes elementos suficientes para o decisor aferir o dolo ou o erro grosseiro da opinião técnica ou se houver conluio entre os agentes.",
+    "notes": [],
+    "seq": 17020
+  },
+  {
+    "id": "DEC9830:art.12:par.7",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 7º No exercício do poder hierárquico, só responderá por culpa in vigilando aquele cuja omissão caracterizar erro grosseiro ou dolo.",
+    "notes": [],
+    "seq": 17021
+  },
+  {
+    "id": "DEC9830:art.12:par.8",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 8º O disposto neste artigo não exime o agente público de atuar de forma diligente e eficiente no cumprimento dos seus deveres constitucionais e legais.",
+    "notes": [],
+    "seq": 17022
+  },
+  {
+    "id": "DEC9830:art.13",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 13. A análise da regularidade da decisão não poderá substituir a atribuição do agente público, dos órgãos ou das entidades da administração pública no exercício de suas atribuições e competências, inclusive quanto à definição de políticas públicas.",
+    "notes": [],
+    "seq": 17023
+  },
+  {
+    "id": "DEC9830:art.13:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º A atução de órgãos de controle privilegiará ações de prevenção antes de processos sancionadores.",
+    "notes": [],
+    "seq": 17024
+  },
+  {
+    "id": "DEC9830:art.13:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º A eventual estimativa de prejuízo causado ao erário não poderá ser considerada isolada e exclusivamente como motivação para se concluir pela irregularidade de atos, contratos, ajustes, processos ou normas administrativos.",
+    "notes": [],
+    "seq": 17025
+  },
+  {
+    "id": "DEC9830:art.14",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 14. No âmbito do Poder Executivo federal, o direito de regresso previsto no § 6º do art. 37 da Constituição somente será exercido na hipótese de o agente público ter agido com dolo ou erro grosseiro em suas decisões ou opiniões técnicas, nos termos do disposto no",
+    "notes": [],
+    "seq": 17026
+  },
+  {
+    "id": "DEC9830:art.15",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 15. O agente público federal que tiver que se defender, judicial ou extrajudicialmente, por ato ou conduta praticada no exercício regular de suas atribuições institucionais, poderá solicitar à Advocacia-Geral da União que avalie a verossimilhança de suas alegações e a consequente possibilidade de realizar sua defesa, nos termos do disposto no art. 22 da Lei nº 9.028, de 12 de abril de 1995 , e nas demais normas de regência.",
+    "notes": [],
+    "seq": 17027
+  },
+  {
+    "id": "DEC9830:art.16",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 16. A decisão que impuser sanção ao agente público considerará:",
+    "notes": [],
+    "seq": 17028
+  },
+  {
+    "id": "DEC9830:art.16:inc.I",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "I - a natureza e a gravidade da infração cometida;",
+    "notes": [],
+    "seq": 17029
+  },
+  {
+    "id": "DEC9830:art.16:inc.II",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "II - os danos que dela provierem para a administração pública;",
+    "notes": [],
+    "seq": 17030
+  },
+  {
+    "id": "DEC9830:art.16:inc.III",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "III - as circunstâncias agravantes ou atenuantes;",
+    "notes": [],
+    "seq": 17031
+  },
+  {
+    "id": "DEC9830:art.16:inc.IV",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "IV - os antecedentes do agente;",
+    "notes": [],
+    "seq": 17032
+  },
+  {
+    "id": "DEC9830:art.16:inc.V",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "V - o nexo de causalidade; e",
+    "notes": [],
+    "seq": 17033
+  },
+  {
+    "id": "DEC9830:art.16:inc.VI",
+    "statute": "DEC9830",
+    "type": "inciso",
+    "status": "active",
+    "text": "VI - a culpabilidade do agente.",
+    "notes": [],
+    "seq": 17034
+  },
+  {
+    "id": "DEC9830:art.16:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º A motivação da decisão a que se refere o caput observará o disposto neste Decreto.",
+    "notes": [],
+    "seq": 17035
+  },
+  {
+    "id": "DEC9830:art.16:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º As sanções aplicadas ao agente público serão levadas em conta na dosimetria das demais sanções da mesma natureza e relativas ao mesmo fato.",
+    "notes": [],
+    "seq": 17036
+  },
+  {
+    "id": "DEC9830:art.17",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 17. O disposto no art. 12 não afasta a possibilidade de aplicação de sanções previstas em normas disciplinares, inclusive nos casos de ação ou de omissão culposas de natureza leve.",
+    "notes": [],
+    "seq": 17037
+  },
+  {
+    "id": "DEC9830:art.17:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "superseded",
+    "text": "§ 1º A decisão pela convocação de consulta pública será motivada na forma do disposto no art. 3º.",
+    "notes": [],
+    "seq": 17038
+  },
+  {
+    "id": "DEC9830:art.17:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "superseded",
+    "text": "§ 2º A convocação de consulta pública conterá a minuta do ato normativo, disponibilizará a motivação do ato e fixará o prazo e as demais condições.",
+    "notes": [],
+    "seq": 17039
+  },
+  {
+    "id": "DEC9830:art.17:par.3",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "superseded",
+    "text": "§ 3º A autoridade decisora não será obrigada a comentar ou considerar individualmente as manifestações apresentadas e poderá agrupar manifestações por conexão e eliminar aquelas repetitivas ou de conteúdo não conexo ou irrelevante para a matéria em apreciação.",
+    "notes": [],
+    "seq": 17040
+  },
+  {
+    "id": "DEC9830:art.17:par.4",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "superseded",
+    "text": "§ 4º As propostas de consulta pública que envolverem atos normativos sujeitos a despacho presidencial serão formuladas nos termos do disposto no Decreto nº 9.191, de 1º de novembro de 2017 .",
+    "notes": [],
+    "seq": 17041
+  },
+  {
+    "id": "DEC9830:art.19",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 19. As autoridades públicas atuarão com vistas a aumentar a segurança jurídica na aplicação das normas, inclusive por meio de normas complementares, orientações normativas, súmulas, enunciados e respostas a consultas.",
+    "notes": [],
+    "seq": 17042
+  },
+  {
+    "id": "DEC9830:art.19:par.unico",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "Parágrafo único. Os instrumentos previstos no caput terão caráter vinculante em relação ao órgão ou à entidade da administração pública a que se destinarem, até ulterior revisão.",
+    "notes": [],
+    "seq": 17043
+  },
+  {
+    "id": "DEC9830:art.20",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 20. O parecer do Advogado-Geral da União de que tratam os art. 40 e",
+    "notes": [],
+    "seq": 17044
+  },
+  {
+    "id": "DEC9830:art.20:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º O parecer do Advogado-Geral da União aprovado pelo Presidente da República, mas não publicado, obriga apenas as repartições interessadas, a partir do momento em que dele tenham ciência.",
+    "notes": [],
+    "seq": 17045
+  },
+  {
+    "id": "DEC9830:art.20:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º Os pareceres de que tratam o caput e o § 1º têm prevalência sobre outros mecanismos de uniformização de entendimento.",
+    "notes": [],
+    "seq": 17046
+  },
+  {
+    "id": "DEC9830:art.21",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 21. Os pareceres das consultorias jurídicas e dos órgãos de assessoramento jurídico, de que trata o",
+    "notes": [],
+    "seq": 17047
+  },
+  {
+    "id": "DEC9830:art.22",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 22. A autoridade que representa órgão central de sistema poderá editar orientações normativas ou enunciados que vincularão os órgãos setoriais e seccionais.",
+    "notes": [],
+    "seq": 17048
+  },
+  {
+    "id": "DEC9830:art.22:par.1",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 1º As controvérsias jurídicas sobre a interpretação de norma, instrução ou orientação de órgão central de sistema poderão ser submetidas à Advocacia-Geral da União.",
+    "notes": [],
+    "seq": 17049
+  },
+  {
+    "id": "DEC9830:art.22:par.2",
+    "statute": "DEC9830",
+    "type": "paragrafo",
+    "status": "active",
+    "text": "§ 2º A submissão à Advocacia-Geral da União de que trata o § 1º será instruída com a posição do órgão jurídico do órgão central de sistema, do órgão jurídico que divergiu e dos outros órgãos que se pronunciaram sobre o caso.",
+    "notes": [],
+    "seq": 17050
+  },
+  {
+    "id": "DEC9830:art.23",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 23. A autoridade máxima de órgão ou da entidade da administração pública poderá editar enunciados que vinculem o próprio órgão ou a entidade e os seus órgãos subordinados.",
+    "notes": [],
+    "seq": 17051
+  },
+  {
+    "id": "DEC9830:art.24",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 24. Compete aos órgãos e às entidades da administração pública manter atualizados, em seus sítios eletrônicos, as normas complementares, as orientações normativas, as súmulas e os enunciados a que se referem os art. 19 ao art. 23.",
+    "notes": [],
+    "seq": 17052
+  },
+  {
+    "id": "DEC9830:art.25",
+    "statute": "DEC9830",
+    "type": "artigo",
+    "status": "active",
+    "text": "Art. 25. Este Decreto entra em vigor na data de sua publicação.",
+    "notes": [],
+    "seq": 17053
   }
 ]

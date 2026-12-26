@@ -3,7 +3,7 @@
 **Auditoria formal neuro-simbólica da Reforma Tributária do consumo (LC 214/2025 e normas conexas): texto legal → AST → modelos executáveis e teoremas em Lean 4.**
 
 ![Lean](https://img.shields.io/badge/Lean-v4.16.0-blue)
-![Teoremas](https://img.shields.io/badge/Teoremas-226%20provados%20(0%20sorry)-brightgreen)
+![Teoremas](https://img.shields.io/badge/Teoremas-274%20provados%20(0%20sorry)-brightgreen)
 ![Cenários](https://img.shields.io/badge/Cen%C3%A1rios-~249.000%20simulados-orange)
 ![Base](https://img.shields.io/badge/Base-LC%20214%2F2025%20%26%20Dec.%2012.955%2F2026-lightgrey)
 
@@ -65,8 +65,10 @@ O projeto trata a legislação como código: o texto consolidado do Planalto vir
 | 12 | Lei Complementar 24/1975 | Convênios do ICMS (revogada em 2033 pelo art. 543) |
 | 13 | Decreto-Lei 406/1968 | ISS fixo das sociedades profissionais (art. 9º) |
 | 14 | Lei Complementar 192/2022 | ICMS monofásico de combustíveis |
+| 15 | Decreto-Lei 4.657/1942 (LINDB) | Conflito entre normas, lacuna, sucessão no tempo e interpretação |
+| 16 | Decreto 9.830/2019 | Regulamento da LINDB: motivação das decisões |
 
-Todos os snapshots têm URL, SHA-256 e data em [`data/raw_manifest.json`](data/raw_manifest.json). Os modelos usam os snapshots de 08/12/2026 (normas 1 a 8) e 23/12/2026 (normas 9 a 14). Depois de 08/12, a EC 143/2026 alterou a CF, inclusive o art. 126 do ADCT, e incluiu o art. 126-A; essa versão ainda não foi incorporada.
+Todos os snapshots têm URL, SHA-256 e data em [`data/raw_manifest.json`](data/raw_manifest.json). Os modelos usam os snapshots de 08/12/2026 (normas 1 a 8), 23/12/2026 (normas 9 a 14) e 26/12/2026 (normas 15 e 16). Depois de 08/12, a EC 143/2026 alterou a CF, inclusive o art. 126 do ADCT, e incluiu o art. 126-A; essa versão ainda não foi incorporada.
 
 ---
 
@@ -76,7 +78,7 @@ Todos os snapshots têm URL, SHA-256 e data em [`data/raw_manifest.json`](data/r
 
 A primeira versão deste repositório listava 101 "defeitos" de redação e de registro. A revisão do parser mostrou que eram, quase todos, **artefatos da extração**: HTML malformado no CTN (`<b><p></b>`) apagava os cabeçalhos dos arts. 104, 112, 133, 144, 162, 164, 173 e 187; a regex não capturava o sufixo depois do ordinal (`Art. 7º-A`); e a CF/88 inteira estava rotulada como ADCT. Com o parser corrigido, 94 dos 96 achados de numeração duplicada desaparecem, e os IDs ativos duplicados caem de 291 para 14. O caso entra no artigo como limite de validade: a verificação formal não protege contra erro na extração, e o LLM racionalizou os artefatos como defeitos da lei.
 
-Refeita sobre 14 normas (16.866 nós, 6.259 candidatos, 87 após o pré-filtro), a triagem atribui **1 achado ao texto legal** e 32 a artefatos de extração:
+Refeita sobre as 14 primeiras normas (16.866 nós, 6.259 candidatos, 87 após o pré-filtro; as normas 15 e 16 entraram depois e não foram triadas), a triagem atribui **1 achado ao texto legal** e 32 a artefatos de extração:
 
 | Achado | Dispositivo | Situação |
 |---|---|---|
@@ -101,7 +103,9 @@ Detalhes em [`docs/relatorio_stage1.md`](docs/relatorio_stage1.md); os testes de
 | `ServicosFinanceiros` | 12.458 | 6 | Crédito do tomador > tributo do banco em 358. O achado "art. 192 sem carregamento de base negativa" está suspenso: o art. 301 prevê o carregamento |
 | `TeoremasBrechas` | n/a | 69 | Teoremas T1 a T5, Seção X (art. 39) e fechamento do S6 |
 | `IcmsIss` | 8.804 | 21 | ISS no piso de 2% em 2028 cai abaixo do piso em 2029–2032; base congelada em 2028 (LC) × base corrente (ADCT); dupla redução de benefícios sobretributa; CIAP × ADCT 134 em três leituras |
-| **Total** | **≈ 249.000** | **226** | 220 enunciados distintos (6 teoremas `t1r_*` reexportam `TransicaoPisCofins`); 0 `sorry`; nenhum axioma fora de `propext`, `Quot.sound` e `Classical.choice` (`scripts/check_axioms.py`) |
+| `Lindb` | n/a | 21 | Critérios da LINDB e do CTN para conflito, lacuna, tempo e interpretação; decreto incompatível com a lei perde em qualquer leitura |
+| `ModeloDecisao` | n/a | 27 | Regras, princípios e postulados em um caminho dos fatos à decisão; margem de escolha; auditoria de decisões |
+| **Total** | **≈ 249.000** | **274** | 268 enunciados distintos (6 teoremas `t1r_*` reexportam `TransicaoPisCofins`); 0 `sorry`; nenhum axioma fora de `propext`, `Quot.sound` e `Classical.choice` (`scripts/check_axioms.py`) |
 
 **Os cinco teoremas de brecha** (`TeoremasBrechas.lean`):
 
@@ -137,6 +141,8 @@ Detalhes em [`docs/relatorio_stage1.md`](docs/relatorio_stage1.md); os testes de
 | ISS fixo | Se as "alíquotas fixas" do DL 406 não forem reduzidas, a sociedade profissional paga 40% a mais em 2032 que na leitura proporcional |
 | CIAP | O "saldo pelo prazo remanescente" (ADCT, art. 134, § 3º, I) tem três leituras; a nominal nunca dá menos que a continuação do regime do ICMS |
 
+**LINDB e modelo de decisão** (`Lindb.lean` e `ModeloDecisao.lean`): o julgador informa fatos, conceitos abertos e pesos, e o resultado é calculado. O modelo mostra quais pontos decidem e exige motivo para cada um. Explicação sem Lean em [`docs/modelo_decisao.md`](docs/modelo_decisao.md).
+
 As fichas de revisão jurídica dos teoremas serão publicadas depois da revisão. O cruzamento das remissões entre a transição e as leis de ICMS/ISS está em [`docs/matriz_icms_iss_transicao.md`](docs/matriz_icms_iss_transicao.md), e a auditoria das subtrações em `Nat`, em [`docs/auditoria_nat.md`](docs/auditoria_nat.md).
 
 O detalhamento completo está em [`relatorio_final_lexifina_br.md`](relatorio_final_lexifina_br.md).
@@ -155,7 +161,8 @@ br-tax-lean/
 │   ├── relatorio_stage1.md             # Etapa 1: defeitos formais (refeita)
 │   ├── relatorio_stage2.md             # Etapa 2: simulações e assimetrias
 │   ├── auditoria_nat.md                # subtrações truncadas em Nat nos modelos
-│   └── matriz_icms_iss_transicao.md    # remissões transição × ICMS/ISS
+│   ├── matriz_icms_iss_transicao.md    # remissões transição × ICMS/ISS
+│   └── modelo_decisao.md               # regras, princípios e postulados em um modelo de decisão
 ├── scripts/
 │   ├── planalto_parser.py              # download, manifesto e parser (compartilhado)
 │   ├── 01_parse_planalto.py            # gera o registro (all_nodes.json) e os candidatos
@@ -172,7 +179,7 @@ br-tax-lean/
 │   ├── raw_manifest.json               # URL, SHA-256 e data de cada snapshot
 │   ├── raw_html/                       # HTML do Planalto (gitignored)
 │   └── ast_json/
-│       ├── all_nodes.json              # 16.866 nós (active, superseded, revoked, vetoed)
+│       ├── all_nodes.json              # 17.054 nós (active, superseded, revoked, vetoed)
 │       ├── vigencia.json, remissoes.json, rastreabilidade.json
 │       ├── candidates.json, suspicious_candidates.json, triage_progress.json, registry.txt
 │       ├── *.txt                       # extrações temáticas da LC 214, do Decreto e do ADCT
@@ -189,7 +196,8 @@ br-tax-lean/
         ├── Transicao.lean, TransicaoPisCofins.lean, TeoremasBrechas.lean
         ├── BensImoveis.lean, Combustiveis.lean, PlanosSaude.lean
         ├── ZFM_ALC.lean, ServicosFinanceiros.lean
-        └── IcmsIss.lean                # ICMS e ISS em 2029–2032
+        ├── IcmsIss.lean                # ICMS e ISS em 2029–2032
+        └── Lindb.lean, ModeloDecisao.lean
 ```
 
 ---
@@ -203,7 +211,7 @@ br-tax-lean/
 curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh
 #    Windows (PowerShell): veja as instruções em https://github.com/leanprover/elan
 
-# 2. Compilar os 13 módulos (o elan baixa o Lean v4.16.0 conforme lean/lean-toolchain)
+# 2. Compilar os 15 módulos (o elan baixa o Lean v4.16.0 conforme lean/lean-toolchain)
 cd lean
 lake build
 

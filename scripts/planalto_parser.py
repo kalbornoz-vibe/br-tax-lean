@@ -49,6 +49,9 @@ STATUTES: Dict[str, str] = {
     "LC24": f"{PLANALTO}/leis/lcp/lcp24.htm",
     "DEL406": f"{PLANALTO}/decreto-lei/del0406.htm",
     "LC192": f"{PLANALTO}/leis/lcp/lcp192.htm",
+    # LINDB e seu regulamento, no fim para não renumerar o registro
+    "DEL4657": f"{PLANALTO}/decreto-lei/Del4657compilado.htm",
+    "DEC9830": f"{PLANALTO}/_Ato2019-2022/2019/Decreto/D9830.htm",
 }
 
 HEADERS = {
@@ -65,6 +68,7 @@ RE_ART = re.compile(r'^\s*(["“\']?)\s*(?-i:A\s?rt)\s*\.?\s*' + _NUM + r"\s*\.?
 # Depois do número, `da Lei`, `do Decreto`, `, caput` etc. indicam remissão (ex.: fragmentos do Decreto 12.955).
 # Só minúsculas: o caput começa com maiúscula (`Art. 5º A lei`), a remissão segue com minúscula.
 RE_CITATION_TAIL = re.compile(r"^(?:[,;)]|(?:da|do|das|dos|desta|deste|e|a|ao|até)\s)")
+RE_PAR_REMISSAO = re.compile(r"^d(?:o|a|este|esta)\s+(?:art\b|artigo\b|caput\b)")
 RE_PAR = re.compile(
     r'^\s*(["“\']?)\s*(?:§\s*' + _NUM + r"|Parágrafo\s+único)\s*\.?\s*[\.\-–]?\s*(.*)", re.IGNORECASE
 )
@@ -243,6 +247,9 @@ def parse_statute(code: str, html_path: Path) -> List[dict]:
         if m_art and RE_CITATION_TAIL.match(m_art.group(4)):
             m_art = None
         m_par = RE_PAR.match(text)
+        # `§ 4º do art. 1º ...` no início de um bloco é remissão quebrada pelo HTML (Decreto 9.830, art. 10, § 5º)
+        if m_par and m_par.group(2) and RE_PAR_REMISSAO.match(m_par.group(4)):
+            m_par = None
         m_inc = RE_INC.match(text)
         m_ali = RE_ALI.match(text)
 

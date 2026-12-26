@@ -20,7 +20,7 @@ AST_DIR = Path("data/ast_json")
 LEAN_DIR = Path("lean/BrTaxChecks")
 
 RE_ID = re.compile(
-    r"`((?:CTN|CF88|ADCT|EC132|LCP214|DEC12955|LEI\d+|LC\d+|DEL406):art\.[0-9A-Za-z.\-:]+?)`"
+    r"`((?:CTN|CF88|ADCT|EC132|LCP214|DEC12955|LEI\d+|LC\d+|DEL406|DEL4657|DEC9830):art\.[0-9A-Za-z.\-:]+?)`"
 )
 
 

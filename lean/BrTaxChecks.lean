@@ -11,3 +11,5 @@ import BrTaxChecks.ZFM_ALC
 import BrTaxChecks.PlanosSaude
 import BrTaxChecks.ServicosFinanceiros
 import BrTaxChecks.IcmsIss
+import BrTaxChecks.Lindb
+import BrTaxChecks.ModeloDecisao

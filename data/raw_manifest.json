@@ -20,12 +20,26 @@
     "sha256": "2773a64285b72a21e8ab6eae9248dc3c43b705dd8ad50a50580e600675373567",
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm"
   },
+  "DEC9830": {
+    "bytes": 65559,
+    "file": "data/raw_html/dec9830.html",
+    "retrieved": "2026-12-26",
+    "sha256": "1981ddf6e391f09e5562ed4731119ba2cdefa94d19d32b4f1857a3834a5862b6",
+    "url": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2019/Decreto/D9830.htm"
+  },
   "DEL406": {
     "bytes": 93891,
     "file": "data/raw_html/del406.html",
     "retrieved": "2026-12-23",
     "sha256": "fa4ebea37dc7cd7a7fe23634eec934e988c3cb28581c3bd48857c7348ba38e6c",
     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0406.htm"
+  },
+  "DEL4657": {
+    "bytes": 48971,
+    "file": "data/raw_html/del4657.html",
+    "retrieved": "2026-12-26",
+    "sha256": "b117c18e2c9c9ec3d412d91ab22e1ff8d83d2c8e11addcb254e59d5dc1269ae3",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/Del4657compilado.htm"
   },
   "EC132": {
     "bytes": 510399,

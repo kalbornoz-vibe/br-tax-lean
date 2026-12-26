@@ -25678,5 +25678,35 @@
   "trecho": "e que tratam o caput e o § 1º do art. 9º desta Lei Complementar incidentes sobre a recei",
   "dispositivo": "art.9:par.1",
   "alvo_status": "superseded"
+ },
+ {
+  "origem": "DEC9830:art.1",
+  "origem_seq": 16950,
+  "alvo_norma": "Decreto-Lei 4.657",
+  "alvo_id": null,
+  "resolucao": "fora_do_corpus",
+  "trecho": "disposto nos art. 20 ao art. 30 do Decreto-Lei nº 4.657, de 4 de setembro de 194",
+  "dispositivo": "art.30",
+  "alvo_status": null
+ },
+ {
+  "origem": "DEC9830:art.14",
+  "origem_seq": 17026,
+  "alvo_norma": "CF88",
+  "alvo_id": "CF88:art.37:par.6",
+  "resolucao": "resolvido",
+  "trecho": "de regresso previsto no § 6º do art. 37 da Constituição somente será exercido na",
+  "dispositivo": "art.37:par.6",
+  "alvo_status": "active"
+ },
+ {
+  "origem": "DEC9830:art.15",
+  "origem_seq": 17027,
+  "alvo_norma": "Lei 9.028",
+  "alvo_id": null,
+  "resolucao": "fora_do_corpus",
+  "trecho": "os termos do disposto no art. 22 da Lei nº 9.028, de 12 de abril de 1995",
+  "dispositivo": "art.22",
+  "alvo_status": null
  }
 ]

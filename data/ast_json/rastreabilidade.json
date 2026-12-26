@@ -31,12 +31,165 @@
       "lean/BrTaxChecks/IcmsIss.lean"
     ]
   },
+  "CF88:art.146": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "5cee29b2e919b3d7",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CF88:art.150:inc.I": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "6ff548596ced2248",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
   "CF88:art.155:par.2:inc.VI": {
     "status": "active",
     "versoes": 1,
     "hash": "9c5a72460e57b275",
     "citado_em": [
       "lean/BrTaxChecks/IcmsIss.lean"
+    ]
+  },
+  "CF88:art.5:inc.II": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "02fccd41a16ac680",
+    "citado_em": [
+      "lean/BrTaxChecks/ModeloDecisao.lean"
+    ]
+  },
+  "CTN:art.101": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "1ae056cc5c088096",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.105": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "a4768c2ca797c9f8",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.106:inc.II:al.c": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "01991000a7ad1dcd",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.107": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "226f84d20b290170",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.108": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "cc46426ca4ad3a63",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean",
+      "lean/BrTaxChecks/ModeloDecisao.lean"
+    ]
+  },
+  "CTN:art.108:par.1": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "28d7f7aeef468c8b",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.108:par.2": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "760780e8d3a663bc",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.109": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "8e38b8a0b4730a7e",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.110": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "57deb7453e31079e",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.111": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "0fed71aaf625fdea",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.112": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "18980ee33500bcc3",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.113-A": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "572632bcf29eb1ff",
+    "citado_em": [
+      "lean/BrTaxChecks/ModeloDecisao.lean"
+    ]
+  },
+  "CTN:art.146": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "400403ba0ca11ea8",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.97": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "9f44cc4049c46089",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.97:inc.I": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "56d906fe5b268393",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "CTN:art.99": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "d84a3024e1b77f38",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
     ]
   },
   "DEC12955:art.602": {
@@ -55,12 +208,125 @@
       "lean/BrTaxChecks/TeoremasBrechas.lean"
     ]
   },
+  "DEC9830:art.2:par.2": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "4b7170867a492382",
+    "citado_em": [
+      "lean/BrTaxChecks/ModeloDecisao.lean"
+    ]
+  },
+  "DEC9830:art.3:par.3": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "cac4fef17700cf3f",
+    "citado_em": [
+      "lean/BrTaxChecks/ModeloDecisao.lean"
+    ]
+  },
   "DEL406:art.9:par.1": {
     "status": "active",
     "versoes": 1,
     "hash": "592b707023b87416",
     "citado_em": [
       "lean/BrTaxChecks/IcmsIss.lean"
+    ]
+  },
+  "DEL4657:art.1": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "938e7e73ab9d953f",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "DEL4657:art.1:par.3": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "d7081c1937fee7d1",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "DEL4657:art.1:par.4": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "b84d40434fc5fa7a",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "DEL4657:art.20": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "d3619598f8b3aa37",
+    "citado_em": [
+      "lean/BrTaxChecks/ModeloDecisao.lean"
+    ]
+  },
+  "DEL4657:art.20:par.unico": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "3c2179162a46f248",
+    "citado_em": [
+      "lean/BrTaxChecks/ModeloDecisao.lean"
+    ]
+  },
+  "DEL4657:art.24": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "7941e8dca82873dc",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "DEL4657:art.2:par.1": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "ea11d3a005d9e76c",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "DEL4657:art.2:par.2": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "921ef8ae0615de9c",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "DEL4657:art.2:par.3": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "c46a64027f1ee17c",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "DEL4657:art.4": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "c81caf670d31aece",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean",
+      "lean/BrTaxChecks/ModeloDecisao.lean"
+    ]
+  },
+  "DEL4657:art.5": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "7b6b92ab2703146b",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
+    ]
+  },
+  "DEL4657:art.6": {
+    "status": "active",
+    "versoes": 1,
+    "hash": "2e78d3256394c339",
+    "citado_em": [
+      "lean/BrTaxChecks/Lindb.lean"
     ]
   },
   "LC116:art.8-A": {
