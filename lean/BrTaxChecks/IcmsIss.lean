@@ -3,7 +3,7 @@ namespace BrTaxChecks.IcmsIss
 /-!
 ICMS e ISS na transição 2029–2032: normas gerais federais cruzadas com o ADCT.
 
-Dispositivos (texto em `data/ast_json/icms_iss/` e `all_nodes.json`):
+Dispositivos (texto em `data/ast_json/icms_iss/` e `data/ast_json/nodes/`):
 * `ADCT:art.128` — de 2029 a 2032 as alíquotas de ICMS e ISS "serão fixadas nas seguintes proporções
   das alíquotas fixadas nas respectivas legislações": 9/10, 8/10, 7/10, 6/10; § 1º benefícios não
   alcançados pelo caput reduzidos na mesma proporção; § 3º mantidos os percentuais de benefícios já

@@ -1,0 +1,18 @@
+[
+{"id": "LEI14848:art.1", "statute": "LEI14848", "type": "artigo", "status": "active", "text": "Art. 1º O art. 1º da Lei nº 11.482, de 31 de maio de 2007, passa a vigorar com as seguintes alterações:", "notes": [], "seq": 127588},
+{"id": "LEI14848:art.1:q1.art.1", "statute": "LEI14848", "type": "artigo", "status": "active", "text": "“Art. 1º ..................................................................................", "notes": [], "seq": 127589},
+{"id": "LEI14848:art.1:q1.art.1:inc.X", "statute": "LEI14848", "type": "inciso", "status": "active", "text": "X - a partir do mês de maio do ano-calendário de 2023 até o mês de janeiro do ano-calendário de 2024:", "notes": [], "seq": 127590},
+{"id": "LEI14848:art.1:q1.art.1:inc.XI", "statute": "LEI14848", "type": "inciso", "status": "active", "text": "XI - a partir do mês de fevereiro do ano-calendário de 2024:", "notes": [], "seq": 127591},
+{"id": "LEI14848:art.1:q1.art.1:inc.XI:txt.1", "statute": "LEI14848", "type": "texto", "status": "active", "text": "Tabela Progressiva Mensal", "notes": [], "seq": 127592},
+{"id": "LEI14848:art.1:q1.art.1:inc.XI:lin.1", "statute": "LEI14848", "type": "linha", "status": "active", "text": "Base de Cálculo (R$) | Alíquota (%) | Parcela a Deduzir do IR (R$)", "notes": [], "seq": 127593},
+{"id": "LEI14848:art.1:q1.art.1:inc.XI:lin.2", "statute": "LEI14848", "type": "linha", "status": "active", "text": "Até 2.259,20 | 0 | 0", "notes": [], "seq": 127594},
+{"id": "LEI14848:art.1:q1.art.1:inc.XI:lin.3", "statute": "LEI14848", "type": "linha", "status": "active", "text": "De 2.259,21 até 2.826,65 | 7,5 | 169,44", "notes": [], "seq": 127595},
+{"id": "LEI14848:art.1:q1.art.1:inc.XI:lin.4", "statute": "LEI14848", "type": "linha", "status": "active", "text": "De 2.826,66 até 3.751,05 | 15 | 381,44", "notes": [], "seq": 127596},
+{"id": "LEI14848:art.1:q1.art.1:inc.XI:lin.5", "statute": "LEI14848", "type": "linha", "status": "active", "text": "De 3.751,06 até 4.664,68 | 22,5 | 662,77", "notes": [], "seq": 127597},
+{"id": "LEI14848:art.1:q1.art.1:inc.XI:lin.6", "statute": "LEI14848", "type": "linha", "status": "active", "text": "Acima de 4.664,68 | 27,5 | 896,00", "notes": [], "seq": 127598},
+{"id": "LEI14848:art.2", "statute": "LEI14848", "type": "artigo", "status": "active", "text": "Art. 2º Fica revogada a Medida Provisória nº 1.206, de 6 de fevereiro de 2024.", "notes": [], "seq": 127599},
+{"id": "LEI14848:art.3", "statute": "LEI14848", "type": "artigo", "status": "active", "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.", "notes": [], "seq": 127600},
+{"id": "LEI14848:art.3:txt.1", "statute": "LEI14848", "type": "texto", "status": "active", "text": "Brasília, 1º de maio de 2024; 203o da Independência e 136o da República.", "notes": [], "seq": 127601},
+{"id": "LEI14848:art.3:txt.2", "statute": "LEI14848", "type": "texto", "status": "active", "text": "LUIZ INÁCIO LULA DA SILVA Fernando Haddad Enrique Ricardo Lewandowski", "notes": [], "seq": 127602},
+{"id": "LEI14848:art.3:txt.3", "statute": "LEI14848", "type": "texto", "status": "active", "text": "Este texto não substitui o publicado no DOU de 1º.5.2024 - Edição extra.", "notes": [], "seq": 127603}
+]

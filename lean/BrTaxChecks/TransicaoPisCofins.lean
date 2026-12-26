@@ -8,7 +8,7 @@ open BrTaxChecks.Transicao
 Transição do PIS/COFINS para a CBS em 1º/1/2027: regime não cumulativo (Leis 10.637/2002 e
 10.833/2003) e regime cumulativo (Lei 9.718/1998).
 
-Corpus lido (ids em `data/ast_json/all_nodes.json`, que traz o texto integral que os `.txt` temáticos
+Corpus lido (ids em `data/ast_json/nodes/`, que traz o texto integral que os `.txt` temáticos
 só citam em parte):
 * `LCP214:art.378` a `art.383` (créditos de PIS/COFINS na extinção, devolução em 2027, parcelados,
   estoque de abertura, preferência e prazo de 5 anos); `LCP214:art.384` e `art.385` tratam da

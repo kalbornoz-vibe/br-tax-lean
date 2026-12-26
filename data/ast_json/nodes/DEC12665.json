@@ -1,0 +1,13 @@
+[
+{"id": "DEC12665:art.1", "statute": "DEC12665", "type": "artigo", "status": "active", "text": "Art. 1º Ficam instituídos Ex-Tarifários e suas respectivas alíquotas na Tabela de Incidência do Imposto sobre Produtos Industrializados – TIPI, aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, na forma do Anexo.", "notes": [], "seq": 27146},
+{"id": "DEC12665:art.2", "statute": "DEC12665", "type": "artigo", "status": "active", "text": "Art. 2º Este Decreto entra em vigor na data de sua publicação e produz efeitos a partir do primeiro dia do quarto mês subsequente ao de sua publicação.", "notes": [], "seq": 27147},
+{"id": "DEC12665:art.2:txt.1", "statute": "DEC12665", "type": "texto", "status": "active", "text": "Brasília, 10 de outubro de 2025; 204º da Independência e 137º da República.", "notes": [], "seq": 27148},
+{"id": "DEC12665:art.2:txt.2", "statute": "DEC12665", "type": "texto", "status": "active", "text": "Fernando Haddad", "notes": [], "seq": 27149},
+{"id": "DEC12665:art.2:txt.3", "statute": "DEC12665", "type": "texto", "status": "active", "text": "Este texto não substitui o publicado no DOU de 13.10.2025", "notes": [], "seq": 27150},
+{"id": "DEC12665:anexo.unico", "statute": "DEC12665", "type": "anexo", "status": "active", "text": "ANEXO", "notes": [], "seq": 27151},
+{"id": "DEC12665:anexo.unico:lin.1", "statute": "DEC12665", "type": "linha", "status": "active", "text": "NCM | DESCRIÇÃO | ALÍQUOTA (%)", "notes": [], "seq": 27152},
+{"id": "DEC12665:anexo.unico:lin.2", "statute": "DEC12665", "type": "linha", "status": "active", "text": "3917.32.29 | Ex 01 - Canudos para sorver líquidos, de plástico | 6,75", "notes": [], "seq": 27153},
+{"id": "DEC12665:anexo.unico:lin.3", "statute": "DEC12665", "type": "linha", "status": "active", "text": "3924.10.00 | Ex 01 - Pratos, xícaras, taças, copos e artigos semelhantes, descartáveis, de plástico | 6,75", "notes": [], "seq": 27154},
+{"id": "DEC12665:anexo.unico:lin.4", "statute": "DEC12665", "type": "linha", "status": "active", "text": "4823.69.00 | Ex 01 - Pratos, xícaras, taças, copos e artigos semelhantes, descartáveis, de papel ou cartão | 6,75", "notes": [], "seq": 27155},
+{"id": "DEC12665:anexo.unico:lin.5", "statute": "DEC12665", "type": "linha", "status": "active", "text": "4823.90.99 | Ex 01 - Canudos para sorver líquidos, de papel ou cartão | 6,75", "notes": [], "seq": 27156}
+]

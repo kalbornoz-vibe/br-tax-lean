@@ -23,7 +23,7 @@ Cobertura do corpus: os arts. 499–541 da LC 214 (`lcp214_arts_499_541.txt`) e 
 LC 116, Leis 9.430, 10.637, 10.833, 11.033, LC 123 etc.) e não trazem regra sobre devolução de operação de
 2026 ocorrida em 2027, estorno de crédito presumido, saldo credor de PIS/COFINS/ICMS nem retenção de split
 payment. A omissão que sustenta os Teoremas 2 e 4 foi confirmada nesses dispositivos. O Teorema 1 foi
-revisto: os arts. 378 a 383 da LC 214 e os arts. 602 a 613 do Decreto 12.955 (`all_nodes.json`) regulam a
+revisto: os arts. 378 a 383 da LC 214 e os arts. 602 a 613 do Decreto 12.955 (`data/ast_json/nodes/`) regulam a
 devolução em 2027 de venda de 2026 (art. 379) e não haviam sido lidos (seção `T1 revisto`). O art. 39 não
 fecha a brecha do Teorema 2 nem a do Teorema 4, mas fixa as condições em que ela se atenua (seção
 `Ressarcimento` abaixo).

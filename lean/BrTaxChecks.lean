@@ -13,3 +13,16 @@ import BrTaxChecks.ServicosFinanceiros
 import BrTaxChecks.IcmsIss
 import BrTaxChecks.Lindb
 import BrTaxChecks.ModeloDecisao
+import BrTaxChecks.Aduaneiro
+import BrTaxChecks.Cide
+import BrTaxChecks.Csll
+import BrTaxChecks.ImpostoSeletivo
+import BrTaxChecks.Iof
+import BrTaxChecks.Ipi
+import BrTaxChecks.Irpf
+import BrTaxChecks.Irpj
+import BrTaxChecks.Itr
+import BrTaxChecks.NormasGerais
+import BrTaxChecks.PisCofins
+import BrTaxChecks.Previdenciario
+import BrTaxChecks.SimplesNacional

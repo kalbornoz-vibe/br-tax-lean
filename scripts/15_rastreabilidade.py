@@ -16,12 +16,14 @@ import json
 import re
 from pathlib import Path
 
+from planalto_parser import ANEXOS, STATUTES, load_nodes
+
 AST_DIR = Path("data/ast_json")
 LEAN_DIR = Path("lean/BrTaxChecks")
 
-RE_ID = re.compile(
-    r"`((?:CTN|CF88|ADCT|EC132|LCP214|DEC12955|LEI\d+|LC\d+|DEL406|DEL4657|DEC9830):art\.[0-9A-Za-z.\-:]+?)`"
-)
+# Qualquer estatuto do registro (inclui ADCT, RIR, RPS e `X-ANEXO`), com artigo ou anexo.
+PREFIXOS = sorted(set(STATUTES) | set(ANEXOS.values()) | {"ADCT"} | {f"{c}-ANEXO" for c in STATUTES}, key=len, reverse=True)
+RE_ID = re.compile(r"`((?:" + "|".join(map(re.escape, PREFIXOS)) + r"):(?:art|anexo)\.[0-9A-Za-z.\-:]+?)`")
 
 
 def hash_texto(text: str) -> str:
@@ -61,7 +63,7 @@ def lean_escape(s: str) -> str:
 
 
 def main():
-    nodes = json.loads((AST_DIR / "all_nodes.json").read_text(encoding="utf-8"))
+    nodes = load_nodes()
     t = tabela(nodes)
     (AST_DIR / "rastreabilidade.json").write_text(json.dumps(t, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -72,7 +74,7 @@ def main():
         "Gerado por `scripts/15_rastreabilidade.py`; não editar à mão.",
         "",
         "Dispositivos citados nos modelos, com o hash do texto no registro",
-        "(`data/ast_json/all_nodes.json`). A conferência é feita por `tests/test_rastreabilidade.py`:",
+        "(`data/ast_json/nodes/`). A conferência é feita por `tests/test_rastreabilidade.py`:",
         "se o texto de um dispositivo mudar num novo snapshot, o teste aponta os modelos que o citam.",
         "-/",
         "",

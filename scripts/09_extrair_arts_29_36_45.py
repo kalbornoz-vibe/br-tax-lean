@@ -2,7 +2,9 @@ import json
 import re
 from pathlib import Path
 
-nodes = json.loads(Path("data/ast_json/all_nodes.json").read_text(encoding="utf-8"))
+from planalto_parser import load_nodes
+
+nodes = load_nodes()
 
 # Arts. 29 (restituição de pagamento a maior), 36 (disposições gerais de extinção/recolhimento) e 45 (saldo a recuperar)
 TARGET_LCP214 = {29, 36, 45}

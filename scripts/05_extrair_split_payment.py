@@ -2,7 +2,9 @@ import json
 import re
 from pathlib import Path
 
-nodes = json.loads(Path("data/ast_json/all_nodes.json").read_text(encoding="utf-8"))
+from planalto_parser import load_nodes
+
+nodes = load_nodes()
 
 # Arts. 27 a 35 (Split Payment e Extinção do Crédito) + Art. 53 (Compensação/Ressarcimento) da LC 214/2025
 TARGET_LCP214 = set(range(27, 36)) | {53}

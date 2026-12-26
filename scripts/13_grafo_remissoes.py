@@ -3,10 +3,12 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from planalto_parser import ANEXOS, STATUTES, load_nodes
+
 # Grafo de remissões explícitas entre normas (foco: ICMS/ISS x regras de transição).
 # Só captura remissões com a norma nomeada na mesma frase; só regex, sem inferência.
 
-nodes = json.loads(Path("data/ast_json/all_nodes.json").read_text(encoding="utf-8"))
+nodes = load_nodes()
 vig = json.loads(Path("data/ast_json/vigencia.json").read_text(encoding="utf-8"))
 OUT = Path("data/ast_json/remissoes.json")
 DOC = Path("docs/matriz_icms_iss_transicao.md")
@@ -88,11 +90,16 @@ ANOT_RE = re.compile(
     re.I,
 )
 
-LC_MAP = {"87": "LC87", "116": "LC116", "24": "LC24", "160": "LC160", "192": "LC192", "214": "LCP214"}
-LEI_MAP = {"9.718": "LEI9718", "10.637": "LEI10637", "10.833": "LEI10833", "5.172": "CTN"}
-DEC_MAP = {"12.955": "DEC12955"}
-DL_MAP = {"406": "DEL406"}
-EC_MAP = {"132": "EC132"}
+# Número da norma -> código do registro, para todas as normas do corpus.
+ALIAS = {"LC214": "LCP214", "LEI5172": "CTN", "DEC3048": "RPS", "DEC9580": "RIR"}  # decreto citado = regulamento anexo
+
+
+def codigo(tipo, numero):
+    c = tipo + numero.replace(".", "")
+    c = ALIAS.get(c, c)
+    return c if c in STATUTES or c in ANEXOS.values() else None
+
+
 DEM_MAP = {
     "lei complementar": None, "lei": None, "decreto-lei": None, "decreto": None, "constituição": "CF88",
     "constituicao": "CF88", "emenda constitucional": None, "ato das disposições constitucionais transitórias": "ADCT",
@@ -111,18 +118,18 @@ def classificar(m, ctx):
         return DEM_MAP.get(nome), DEM_MAP.get(nome)
     if g.get("lc"):
         n = g["lcn"].replace(".", "")
-        return LC_MAP.get(n), f"LC {n}"
+        return codigo("LC", n), f"LC {n}"
     if g.get("ec"):
-        return EC_MAP.get(g["ecn"]), f"EC {g['ecn']}"
+        return codigo("EC", g["ecn"]), f"EC {g['ecn']}"
     if g.get("dl"):
         n = g["dln"].replace(".", "")
-        return DL_MAP.get(n), f"Decreto-Lei {g['dln']}"
+        return codigo("DEL", n), f"Decreto-Lei {g['dln']}"
     if g.get("dec"):
-        return DEC_MAP.get(g["decn"]), f"Decreto {g['decn']}"
+        return codigo("DEC", g["decn"]), f"Decreto {g['decn']}"
     if g.get("mp"):
-        return None, f"MP {g['mpn']}"
+        return codigo("MP", g["mpn"]), f"MP {g['mpn']}"
     if g.get("lei"):
-        return LEI_MAP.get(g["lein"]), f"Lei {g['lein']}"
+        return codigo("LEI", g["lein"]), f"Lei {g['lein']}"
     if g.get("cf"):
         return "CF88", "CF88"
     if g.get("adct"):
@@ -141,7 +148,7 @@ CODE_TO_CTX = {}
 
 def contexto_do_no(n):
     """Código da norma a que 'desta Lei' se refere: a própria, ou a emendada se o nó é citação."""
-    m = re.match(r"^([A-Z0-9]+):(art\.[^:]+):q", n["id"])
+    m = re.match(r"^([A-Z0-9-]+):(art\.[^:]+):q", n["id"])
     if not m:
         return n["statute"]
     cab = melhor(f"{m.group(1)}:{m.group(2)}")
@@ -347,7 +354,7 @@ for n in nodes:
     if PLURAL_RE.search(texto):
         cont_amb["plural_leis"] += 1
 
-OUT.write_text(json.dumps(refs, ensure_ascii=False, indent=1), encoding="utf-8")
+OUT.write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in refs) + "\n]\n", encoding="utf-8")
 
 # ---------- resumo ----------
 c = Counter(r["resolucao"] for r in refs)
@@ -364,7 +371,7 @@ CONST = {"CF88", "ADCT", "EC132", "LCP214"}
 
 
 def art_num(id_):
-    m = re.match(r"^[A-Z0-9]+:art\.(\d+)", id_)
+    m = re.match(r"^[A-Z0-9-]+:art\.(\d+)", id_)
     return int(m.group(1)) if m else None
 
 
@@ -402,7 +409,7 @@ def cel(s):
 
 
 def art_origem(id_):
-    m = re.match(r"^([A-Z0-9]+:art\.[^:]+)", id_)
+    m = re.match(r"^([A-Z0-9-]+:art\.[^:]+)", id_)
     return m.group(1) if m else id_
 
 
@@ -477,7 +484,7 @@ C.sort(key=lambda r: (0 if (origem_transicao(r) and r["alvo_norma"] in ICMS_ISS)
                       0 if r["resolucao"] == "sem_destino" else 1, r["origem_seq"]))
 
 L = ["# Matriz de remissões: leis do ICMS/ISS x regras de transição", ""]
-L += ["Gerado por `scripts/13_grafo_remissoes.py` a partir de `data/ast_json/all_nodes.json` e `data/ast_json/vigencia.json`.",
+L += ["Gerado por `scripts/13_grafo_remissoes.py` a partir de `data/ast_json/nodes/` e `data/ast_json/vigencia.json`.",
       "Texto para revisão por tributarista: as hipóteses da seção C são apenas tecnicas (de extração ou de método) e não afirmam defeito jurídico.", ""]
 L += ["## A. Regras de transição que remetem às leis do ICMS/ISS", "",
       "Origens: ADCT arts. 124 a 135, EC 132, LC 214 arts. 342-370, 378-389 e 499-544, Decreto 12.955. "

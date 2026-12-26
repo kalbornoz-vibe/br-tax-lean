@@ -16,3 +16,6 @@ desktop.ini
 *.bak
 *.swp
 *~
+
+# Índice completo dos quadros do Planalto (20 MB, reproduzível via scripts/00_descobrir_corpus.py)
+data/corpus/indice_planalto.json

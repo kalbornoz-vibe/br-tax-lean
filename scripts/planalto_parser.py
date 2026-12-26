@@ -19,6 +19,7 @@ import hashlib
 import html as html_lib
 import json
 import re
+from collections import Counter
 from datetime import date
 from pathlib import Path
 from typing import Dict, List, Optional
@@ -49,10 +50,23 @@ STATUTES: Dict[str, str] = {
     "LC24": f"{PLANALTO}/leis/lcp/lcp24.htm",
     "DEL406": f"{PLANALTO}/decreto-lei/del0406.htm",
     "LC192": f"{PLANALTO}/leis/lcp/lcp192.htm",
-    # LINDB e seu regulamento, no fim para não renumerar o registro
-    "DEL4657": f"{PLANALTO}/decreto-lei/Del4657compilado.htm",
-    "DEC9830": f"{PLANALTO}/_Ato2019-2022/2019/Decreto/D9830.htm",
 }
+
+# Demais normas federais: `data/corpus/corpus.json`, gerado por `00b_baixar_corpus.py`.
+CORPUS = Path("data/corpus/corpus.json")
+if CORPUS.exists():
+    for _cod, _m in json.loads(CORPUS.read_text(encoding="utf-8")).items():
+        STATUTES.setdefault(_cod, _m["url"])
+
+# Acrescentadas em 26/12/2026 (LINDB e seu regulamento). Ficam no fim da ordem de leitura para não renumerar o
+# `seq` das demais normas, usado por `vigencia.json` e `remissoes.json`.
+for _cod in ("DEL4657", "DEC9830"):
+    if _cod in STATUTES:
+        STATUTES[_cod] = STATUTES.pop(_cod)
+
+# Regulamento anexo a um decreto: numeração própria, que recomeça no art. 1º. Sem código aqui, o anexo
+# de uma norma X vira `X-ANEXO`.
+ANEXOS = {"DEC9580": "RIR", "DEC3048": "RPS"}
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
@@ -60,7 +74,7 @@ HEADERS = {
 
 # Número com ordinal opcional (º, °, ou "o" das páginas antigas) e sufixo opcional depois dele.
 # O sufixo é colado à letra maiúscula (`7º-A`, `8 o -A`), para não confundir com `Art. 1º - A União`.
-_NUM = r"(\d+)(?:\s?[º°]|\s?o(?![a-zà-ú]))?(?:\s?-(?-i:([A-Z]{1,2}))(?![A-Za-zà-ú]))?"
+_NUM = r"(\d{1,3}(?:\.\d{3})+|\d+)(?:\s?[º°]|\s?o(?![a-zà-ú]))?(?:\s?-(?-i:([A-Z]{1,2}))(?![A-Za-zà-ú]))?"
 
 # `Art` em maiúscula: `art. 1º da Lei nº ...` no início de um bloco é remissão, não cabeçalho.
 # `Art<b>. </b> 2º` (LC 214) vira `Art . 2º` depois de tirar as tags.
@@ -74,6 +88,12 @@ RE_PAR = re.compile(
 )
 RE_INC = re.compile(r'^\s*(["“\']?)\s*([IVXLCDM]+(?:-[A-Z])?)\s*[-–—]\s*(.*)')
 RE_ALI = re.compile(r'^\s*(["“\']?)\s*([a-z](?:-[A-Z])?)\)\s*(.*)')
+
+RE_ITEM = re.compile(r'^\s*(["“\']?)\s*(\d{1,2})\s*(?:[.)]|[-–—])\s*(?=[^\d\s])(.*)')
+# Títulos de anexo e de regulamento aprovado por decreto; o que vem depois não pertence ao último artigo.
+RE_ANEXO = re.compile(r"^(?:ANEXO|Anexo)(?:\s+([IVXLC]+(?:-[A-Z])?|[ÚU]NICO|único|\d+))?\b(?!\s+(?:a|à|ao|d[aeo]s?|que|desta|deste)\s+(?:[a-z]|est))")
+RE_REGULAMENTO = re.compile(r"^(?:REGULAMENTO|ESTATUTO|REGIMENTO|CONVENÇÃO)\b[^a-z]*$")
+RE_RUBRICA = re.compile(r"^(?:(?:LIVRO|PARTE|T[ÍI]TULO|CAP[ÍI]TULO|Cap[íi]tulo|T[íi]tulo|Se[çc][ãa]o|SE[ÇC][ÃA]O|Subse[çc][ãa]o|SUBSE[ÇC][ÃA]O)\b|[^a-z]{1,120}$)")
 
 RE_ADCT_TITLE = re.compile(r"^ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS\b")
 
@@ -90,10 +110,11 @@ RE_NOTE = re.compile(
     re.IGNORECASE,
 )
 
-STRIKE_OPEN, STRIKE_CLOSE = "\x01", "\x02"
+STRIKE_OPEN, STRIKE_CLOSE, ROW = "\x01", "\x02", "\x03"
 
 
 def _num_label(num: str, suffix: Optional[str]) -> str:
+    num = num.replace(".", "")
     return f"{num}-{suffix.upper()}" if suffix else num
 
 
@@ -142,7 +163,6 @@ def fetch(code: str, refresh: bool = False) -> Path:
             f"{dest} não confere com o hash do manifesto ({entry['retrieved']}). "
             "Restaure o snapshot ou rode com --refresh para registrar um novo."
         )
-    print(f"Using cached {dest} ({dest.stat().st_size:,} bytes)")
     return dest
 
 
@@ -150,13 +170,38 @@ def fetch(code: str, refresh: bool = False) -> Path:
 
 
 def decode(raw: bytes) -> str:
+    """UTF-8 primeiro: uma página UTF-8 quase sempre também decodifica em windows-1252, só que como
+    mojibake (`Ã§`). O contrário não ocorre: texto acentuado em windows-1252 não é UTF-8 válido."""
     try:
-        return raw.decode("windows-1252")
+        return raw.decode("utf-8")
     except UnicodeDecodeError:
-        return raw.decode("utf-8", errors="replace")
+        return raw.decode("windows-1252", errors="replace")
 
 
-def html_to_blocks(html_text: str) -> List[dict]:
+def _juntar_linhas_de_tabela(soup) -> None:
+    """Uma linha de tabela de dados vira um bloco só (`célula | célula`), marcado com ROW. Tabelas de
+    leiaute, com dispositivos dentro das células, ficam como estão."""
+    for tr in soup.find_all("tr"):
+        if tr.find(["tr", "table"]):
+            continue
+        cels = [re.sub(r"\s+", " ", c.get_text(" ")).strip() for c in tr.find_all(["td", "th"], recursive=False)]
+        visiveis = [c.strip(STRIKE_OPEN + STRIKE_CLOSE + " ") for c in cels]
+        if sum(bool(v) for v in visiveis) < 2 or any(len(v) > 1500 for v in visiveis):
+            continue
+        if any(r.match(v) for v in visiveis for r in (RE_ART, RE_PAR, RE_INC, RE_ALI)):
+            continue
+        tr.clear()
+        tr.append(ROW + " | ".join(cels))
+
+
+# Primeiras normas do registro: extraídas trocando toda tag por espaço, o que às vezes parte palavras
+# (`A rt. 109`). Mantido nelas para não mudar os hashes citados pelos modelos; nas demais, tag de
+# formatação não vira espaço, como no navegador.
+TAG_VIRA_ESPACO = {"CTN", "CF88", "EC132", "LCP214", "DEC12955", "LEI9718", "LEI10637", "LEI10833",
+                   "LC87", "LC116", "LC160", "LC24", "DEL406", "LC192"}
+
+
+def html_to_blocks(html_text: str, tag_vira_espaco: bool = True) -> List[dict]:
     """Corta o documento em blocos de texto. Cada bloco traz o texto ativo (sem trechos riscados)
     e se estava inteiramente riscado."""
     soup = BeautifulSoup(html_text, "html.parser")
@@ -169,10 +214,17 @@ def html_to_blocks(html_text: str) -> List[dict]:
         tag.insert(0, STRIKE_OPEN)
         tag.append(STRIKE_CLOSE)
 
+    _juntar_linhas_de_tabela(soup)
+
     s = re.sub(r"\s+", " ", str(soup))
     s = re.sub(r"(?i)<\s*/?\s*(?:p|div|h[1-6]|tr|li|table)\b[^>]*>", "\n", s)
-    s = re.sub(r"<[^>]+>", " ", s)
-    s = html_lib.unescape(s)
+    if not tag_vira_espaco:
+        s = re.sub(r"(?i)<\s*/?\s*(?:br|td|th|hr)\b[^>]*>", " ", s)
+        s = re.sub(r"<[^>]+>", "", s)
+        s = html_lib.unescape(s).translate({0xAD: "-", 0x2010: "-", 0x2011: "-", 0x200B: None})
+    else:
+        s = re.sub(r"<[^>]+>", " ", s)
+        s = html_lib.unescape(s)
 
     blocks = []
     depth = 0
@@ -190,41 +242,54 @@ def html_to_blocks(html_text: str) -> List[dict]:
                     active.append(ch)
                     if not ch.isspace():
                         all_struck = False
-        full_text = " ".join("".join(full).split())
+        row = ROW in full
+        full_text = " ".join("".join(full).replace(ROW, "").split())
         if not full_text:
             continue
+        # Dispositivo riscado com a nota fora do risco (`<strike>Art. 1º ...</strike> (Revogado pela ...)`):
+        # o texto ativo seria só a nota, e o dispositivo sumiria do registro.
+        revogado = False
+        if not all_struck and len(active) < len(full):
+            resto = RE_NOTE.sub("", "".join(active))
+            if not re.search(r"\w", resto) and re.search(r"\w", RE_NOTE.sub("", full_text)):
+                all_struck = True
+                revogado = bool(re.search(r"\(\s*Revogad", "".join(active), re.IGNORECASE))
         blocks.append(
             {
-                "text": " ".join("".join(active).split()) if not all_struck else full_text,
+                "revogado": revogado,
+                "text": " ".join("".join(active).replace(ROW, "").split()) if not all_struck else full_text,
                 "struck": all_struck,
+                "row": row,
             }
         )
     return blocks
 
 
+RE_ROTULO = re.compile(
+    r"^(?:A\s?rts?\.?\s*\d+[\dº°oª.\-A-Z]*|§+\s*\d+[\dº°oª.\-A-Z]*|Parágrafo\s+único|[IVXLCDM]+(?:-[A-Z])?(?![A-Za-z])|[a-z]{1,2}\)|\d+\s*[.\-–)])"
+    r"(?:\s*(?:,|e|a|ao)\s*\d+[\dº°oª.\-A-Z]*)*"
+)
+RE_INATIVO = re.compile(r"\b(revogad[oa]s?|vetad[oa]s?|suprimid[oa]s?)\b|vig[êe]ncia\s+encerrada", re.IGNORECASE)
+
+
 def inactive_status(text: str) -> Optional[str]:
-    """`revoked`/`vetoed` quando o bloco é só o rótulo do dispositivo seguido de revogação ou veto."""
-    cleaned = re.sub(r"\([^)]*\)", "", text).strip(" .;-–—\"“”'")
-    label_only = re.match(
-        r"^(?:A\s?rt\.?\s*\d+\S*|§\s*\d+\S*|Parágrafo\s+único|[IVXLCDM]+(?:-[A-Z])?|[a-z]\))"
-        r"\s*[\.\-–]?\s*(?:revogad[oa]|vetad[oa]|suprimid[oa])?\.?$",
-        cleaned,
-        re.IGNORECASE,
-    )
-    if not label_only:
+    """`revoked`/`vetoed` quando o bloco é só o rótulo do dispositivo seguido de revogação, veto ou fim de vigência."""
+    if not RE_INATIVO.search(text):
         return None
-    if re.search(r"\bvetad[oa]\b", text, re.IGNORECASE):
-        return "vetoed"
-    if re.search(r"\b(?:revogad[oa]|suprimid[oa])\b", text, re.IGNORECASE):
-        return "revoked"
-    return None
+    resto = re.sub(r"\([^)]*\)", " ", text).strip(" .;-–—\"“”'")
+    resto = RE_ROTULO.sub("", resto, count=1)
+    resto = RE_INATIVO.sub(" ", resto)
+    resto = re.sub(r"(?i)vig[êe]ncia|produç[ãa]o de efeitos?", " ", resto)
+    if re.search(r"\w{2}", resto):
+        return None
+    return "vetoed" if re.search(r"\bvetad[oa]s?\b", text, re.IGNORECASE) else "revoked"
 
 
 # --- blocos -> dispositivos -----------------------------------------------------------------
 
 
 def parse_statute(code: str, html_path: Path) -> List[dict]:
-    blocks = html_to_blocks(decode(html_path.read_bytes()))
+    blocks = html_to_blocks(decode(html_path.read_bytes()), code in TAG_VIRA_ESPACO)
     nodes: List[dict] = []
 
     curr_statute = code
@@ -233,9 +298,31 @@ def parse_statute(code: str, html_path: Path) -> List[dict]:
     curr_inc: Optional[str] = None
     in_quoted_block = False
     quoted_seq = 0
+    base_ctx: Optional[str] = None  # último dispositivo, a que se prendem itens, linhas e continuações
+    cont: Counter = Counter()
+    vez: Counter = Counter()
+    anexo_pendente = False
 
     for b in blocks:
         text = b["text"]
+
+        if not b["row"] and base_ctx and not b["struck"] and len(text) < 220 and not in_quoted_block:
+            m_anexo = RE_ANEXO.match(text)
+            if m_anexo or RE_REGULAMENTO.match(text):
+                anexo_pendente = True
+                curr_art = curr_par = curr_inc = None
+                rot = (m_anexo.group(1) if m_anexo else None) or "unico"
+                base_ctx = f"{curr_statute}:anexo.{rot.upper() if rot != 'unico' else rot}"
+                vez[base_ctx] += 1
+                if vez[base_ctx] > 1:  # o mesmo anexo em mais de uma redação na página
+                    base_ctx += f".v{vez[base_ctx]}"
+                nodes.append({"id": base_ctx, "statute": curr_statute, "type": "anexo", "status": "active",
+                              "text": text, "notes": RE_NOTE.findall(text)})
+                continue
+        if nodes and nodes[-1]["type"] == "anexo" and RE_NOTE.fullmatch(text):
+            nodes[-1]["text"] += " " + text  # vigência e redação do anexo vêm logo abaixo do título
+            nodes[-1]["notes"].append(text)
+            continue
 
         if code == "CF88" and RE_ADCT_TITLE.match(text):
             curr_statute = "ADCT"
@@ -265,6 +352,9 @@ def parse_statute(code: str, html_path: Path) -> List[dict]:
                 curr_art = f"{parent_art}:q{quoted_seq}.{art_label}"
             else:
                 in_quoted_block = False
+                if anexo_pendente and art_label == "art.1" and code != "CF88" and not b["struck"]:
+                    curr_statute = ANEXOS.get(code, f"{code}-ANEXO")
+                anexo_pendente = False
                 curr_art = art_label
             curr_par = curr_inc = None
             node_type = "artigo"
@@ -291,14 +381,38 @@ def parse_statute(code: str, html_path: Path) -> List[dict]:
             base = f"{curr_statute}:{curr_art}" + (f":{curr_par}" if curr_par else "")
             node_id = f"{base}:{curr_inc}"
 
-        elif m_ali and curr_art and curr_inc:
+        elif m_ali and curr_art:
             node_type = "alinea"
-            base = f"{curr_statute}:{curr_art}" + (f":{curr_par}" if curr_par else "") + f":{curr_inc}"
+            base = f"{curr_statute}:{curr_art}" + (f":{curr_par}" if curr_par else "") + (f":{curr_inc}" if curr_inc else "")
             node_id = f"{base}:al.{m_ali.group(2)}"
 
         if node_id:
+            base_ctx = node_id
+        elif base_ctx and re.search(r"\w", text) and not RE_NOTE.fullmatch(text):
+            # Conteúdo que não abre dispositivo: linha de tabela, item numerado ou continuação do texto
+            m_item = RE_ITEM.match(text)
+            if b["row"]:
+                node_type, rot = "linha", "lin"
+            elif RE_RUBRICA.match(text) and re.search(r"[A-Za-zÀ-ú]", text) and not re.search(r"\d+[.,]\d", text):
+                node_type = None
+            elif m_item and ":anexo." not in base_ctx:
+                node_type, node_id = "item", f"{base_ctx}:item.{m_item.group(2)}"
+            elif (nodes and nodes[-1]["id"].startswith(base_ctx) and nodes[-1]["type"] != "linha" and not b["struck"]
+                  and nodes[-1]["status"] == "active" and re.match(r"[a-zà-ú(,;]", text)
+                  and not re.search(r"""[.;:)”"…]\s*$""", nodes[-1]["text"])):
+                # Frase cortada pelo HTML (`... o imposto previsto no` / `art. 156-A da ...`): mesma frase, mesmo nó
+                nodes[-1]["text"] += " " + text
+                nodes[-1]["notes"] = RE_NOTE.findall(nodes[-1]["text"])
+                node_type = None
+            else:
+                node_type, rot = "texto", "txt"
+            if node_type in ("linha", "texto"):
+                cont[(base_ctx, rot)] += 1
+                node_id = f"{base_ctx}:{rot}.{cont[(base_ctx, rot)]}"
+
+        if node_id:
             if b["struck"]:
-                status = "superseded"
+                status = "revoked" if b["revogado"] else "superseded"
             else:
                 status = inactive_status(text) or "active"
             nodes.append(
@@ -312,7 +426,24 @@ def parse_statute(code: str, html_path: Path) -> List[dict]:
                 }
             )
 
+    # Mais de um dispositivo ativo com o mesmo ID (redação antiga não riscada, texto alterador sem aspas,
+    # republicação na mesma página): quem lê precisa conferir qual vale.
+    rep = Counter(n["id"] for n in nodes if n["status"] == "active")
+    for n in nodes:
+        if n["status"] == "active" and rep[n["id"]] > 1:
+            n["ambiguo"] = True
     return nodes
+
+
+NODES_DIR = AST_DIR / "nodes"
+
+
+def load_nodes(statutes=None) -> List[dict]:
+    """Registro inteiro, ou só das normas pedidas (código do snapshot: `CF88` traz também o ADCT)."""
+    out = []
+    for f in [NODES_DIR / f"{c}.json" for c in statutes] if statutes else sorted(NODES_DIR.glob("*.json")):
+        out.extend(json.loads(f.read_text(encoding="utf-8")))
+    return sorted(out, key=lambda n: n["seq"])
 
 
 def extract_candidates(all_nodes: List[dict]) -> List[dict]:

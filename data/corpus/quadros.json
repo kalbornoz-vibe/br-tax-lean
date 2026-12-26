@@ -1,0 +1,567 @@
+[
+ {
+  "tipo": "LC",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/quadro_lcp.htm",
+  "atos": 244
+ },
+ {
+  "tipo": "EC",
+  "url": "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/quadro_emc.htm",
+  "atos": 143
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/Lei/_leis2026.htm",
+  "atos": 277
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/_leis2025.htm",
+  "atos": 239
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2024/Lei/_leis2024.htm",
+  "atos": 291
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2023/Lei/_leis2023.htm",
+  "atos": 275
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2022/Lei/_leis2022.htm",
+  "atos": 228
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/_leis2021.htm",
+  "atos": 172
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2020/Lei/_leis2020.htm",
+  "atos": 143
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2019/Lei/_leis2019.htm",
+  "atos": 185
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2018/Lei/_leis2018.htm",
+  "atos": 202
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Lei/_leis2017.htm",
+  "atos": 173
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Lei/_leis2016.htm",
+  "atos": 171
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2015/Lei/_leis2015.htm",
+  "atos": 163
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2014/Lei/_leis2014.htm",
+  "atos": 128
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Lei/_leis2013.htm",
+  "atos": 172
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2012/Lei/_leis2012.htm",
+  "atos": 193
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2011/Lei/_leis2011.htm",
+  "atos": 208
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2010/Lei/_leis2010.htm",
+  "atos": 191
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2009/Lei/_leis2009.htm",
+  "atos": 290
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2008/Lei/_leis2008.htm",
+  "atos": 259
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2007/Lei/_leis2007.htm",
+  "atos": 198
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2006/Lei/_quadro2006.htm",
+  "atos": 178
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2005/Lei/_quadro.htm",
+  "atos": 176
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2004/Lei/_quadro.htm",
+  "atos": 252
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/_Quadro-2003.htm",
+  "atos": 197
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/_Quadro-2002.htm",
+  "atos": 237
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/LEIS_2001/_Quadro-2001.htm",
+  "atos": 230
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/2000.htm",
+  "atos": 218
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1999.htm",
+  "atos": 175
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1998.htm",
+  "atos": 178
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1997.htm",
+  "atos": 169
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1996.htm",
+  "atos": 177
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1995.htm",
+  "atos": 280
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1994.htm",
+  "atos": 131
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1993.htm",
+  "atos": 225
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1992.htm",
+  "atos": 222
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1991.htm",
+  "atos": 190
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1990.htm",
+  "atos": 166
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1989.htm",
+  "atos": 159
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1988.htm",
+  "atos": 20
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1981-1987.htm",
+  "atos": 750
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/1960-1980.htm",
+  "atos": 3170
+ },
+ {
+  "tipo": "LEI",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/QUADRO/anterior_1960.htm",
+  "atos": 2835
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/DNN/quadro/_Dnn_ano.htm",
+  "atos": 0
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/Alvara/Alvara-quadro.htm",
+  "atos": 0
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/Projetos/Quadros/principal.htm",
+  "atos": 0
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/Carta_Lei/cartalei-quadro.htm",
+  "atos": 0
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/Carta_Regia/cartaregia-quadro.htm",
+  "atos": 0
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/Portaria/quadro_portaria.htm",
+  "atos": 291
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/Decreto/_decretos2026.htm",
+  "atos": 410
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Decreto/_decretos2025.htm",
+  "atos": 463
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2024/Decreto/_decretos2024.htm",
+  "atos": 472
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2023/Decreto/_decretos2023.htm",
+  "atos": 550
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2022/Decreto/_decretos2022.htm",
+  "atos": 398
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Decreto/_decretos2021.htm",
+  "atos": 332
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2020/Decreto/_decretos2020.htm",
+  "atos": 398
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2019/Decreto/_decretos2019.htm",
+  "atos": 537
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2018/Decreto/_decretos2018.htm",
+  "atos": 367
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2017/Decreto/_decretos2017.htm",
+  "atos": 310
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Decreto/_decretos2016.htm",
+  "atos": 318
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2015/Decreto/_decretos2015.htm",
+  "atos": 245
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2014/Decreto/_decretos2014.htm",
+  "atos": 207
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Decreto/_decretos2013.htm",
+  "atos": 297
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2012/Decreto/_decretos2012.htm",
+  "atos": 220
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2011/Decreto/_decretos2011.htm",
+  "atos": 240
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2010/Decreto/_decretos2010.htm",
+  "atos": 362
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2009/Decreto/_decretos2009.htm",
+  "atos": 338
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2008/Decreto/_decretos2008.htm",
+  "atos": 385
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2007/Decreto/_decretos2007.htm",
+  "atos": 330
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2006/Decreto/_quadro.htm",
+  "atos": 351
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2005/Decreto/_quadro.htm",
+  "atos": 328
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2004/Decreto/_quadro.htm",
+  "atos": 383
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/2003/Quadro_2003.htm",
+  "atos": 383
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/2002/_Quadro_2002.htm",
+  "atos": 485
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/2001/Quadro_2001.htm",
+  "atos": 356
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/2000.htm",
+  "atos": 387
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1999.htm",
+  "atos": 404
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1998.htm",
+  "atos": 472
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1997.htm",
+  "atos": 337
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1996.htm",
+  "atos": 345
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1995.htm",
+  "atos": 408
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1994.htm",
+  "atos": 325
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1993.htm",
+  "atos": 320
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1992.htm",
+  "atos": 305
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1991.htm",
+  "atos": 440
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1990.htm",
+  "atos": 1187
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1989.htm",
+  "atos": 1358
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1988.htm",
+  "atos": 1845
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1987.htm",
+  "atos": 1690
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1986.htm",
+  "atos": 1626
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1985.htm",
+  "atos": 1129
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1984.htm",
+  "atos": 549
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1983.htm",
+  "atos": 338
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1982.htm",
+  "atos": 300
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1981.htm",
+  "atos": 259
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1980.htm",
+  "atos": 351
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1970-1979.htm",
+  "atos": 2329
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/1960-1969.htm",
+  "atos": 2386
+ },
+ {
+  "tipo": "DEC",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/Quadros/anteriores_a_1960.htm",
+  "atos": 4658
+ },
+ {
+  "tipo": "MP",
+  "url": "https://www.planalto.gov.br/ccivil_03/mpv/Quadro/_Quadro2023-2026.htm",
+  "atos": 253
+ },
+ {
+  "tipo": "MP",
+  "url": "https://www.planalto.gov.br/ccivil_03/mpv/Quadro/_Quadro2019-2022.htm",
+  "atos": 284
+ },
+ {
+  "tipo": "MP",
+  "url": "https://www.planalto.gov.br/ccivil_03/mpv/Quadro/_Quadro2015-2018.htm",
+  "atos": 59
+ },
+ {
+  "tipo": "MP",
+  "url": "https://www.planalto.gov.br/ccivil_03/mpv/Quadro/_Quadro2011-2014.htm",
+  "atos": 145
+ },
+ {
+  "tipo": "MP",
+  "url": "https://www.planalto.gov.br/ccivil_03/mpv/Quadro/_Quadro2007-2010.htm",
+  "atos": 179
+ },
+ {
+  "tipo": "MP",
+  "url": "https://www.planalto.gov.br/ccivil_03/mpv/Quadro/_Quadro2003-2006.htm",
+  "atos": 240
+ },
+ {
+  "tipo": "MP",
+  "url": "https://www.planalto.gov.br/ccivil_03/mpv/Quadro/_Quadro2001-2002.htm",
+  "atos": 102
+ },
+ {
+  "tipo": "MP",
+  "url": "https://www.planalto.gov.br/ccivil_03/mpv/Quadro/QuadroANT2000-2001.htm",
+  "atos": 135
+ },
+ {
+  "tipo": "MP",
+  "url": "https://www.planalto.gov.br/ccivil_03/mpv/Quadro/QuadroANT1996-1999.htm",
+  "atos": 133
+ },
+ {
+  "tipo": "MP",
+  "url": "https://www.planalto.gov.br/ccivil_03/mpv/Quadro/QuadroANT1992-1995.htm",
+  "atos": 137
+ },
+ {
+  "tipo": "MP",
+  "url": "https://www.planalto.gov.br/ccivil_03/mpv/Quadro/QuadroANT1988-1991.htm",
+  "atos": 209
+ },
+ {
+  "tipo": "DEL",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/_quadro.htm",
+  "atos": 2469
+ },
+ {
+  "tipo": "DEL",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/_quadro.htm",
+  "atos": 1328
+ }
+]

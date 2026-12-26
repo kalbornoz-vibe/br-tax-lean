@@ -2,7 +2,9 @@ import json
 import re
 from pathlib import Path
 
-nodes = json.loads(Path("data/ast_json/all_nodes.json").read_text(encoding="utf-8"))
+from planalto_parser import load_nodes
+
+nodes = load_nodes()
 
 TARGET_LCP214 = set(range(47, 57)) | set(range(168, 172))
 

@@ -3,6 +3,8 @@ import shutil
 import subprocess
 from pathlib import Path
 
+from planalto_parser import load_nodes
+
 AST_DIR = Path("data/ast_json")
 
 BATCH_SIZE = 25
@@ -75,7 +77,7 @@ CANDIDATES:
 
 def main():
     claude_bin = get_claude_bin()
-    nodes = json.loads((AST_DIR / "all_nodes.json").read_text(encoding="utf-8"))
+    nodes = load_nodes()
     candidates = json.loads(
         (AST_DIR / "suspicious_candidates.json").read_text(encoding="utf-8")
     )

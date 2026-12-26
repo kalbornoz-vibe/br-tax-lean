@@ -1,8 +1,9 @@
+import re
 from collections import Counter
 
 import pytest
 
-from planalto_parser import RE_ART, RE_CITATION_TAIL, RE_PAR
+from planalto_parser import RE_ART, RE_CITATION_TAIL, RE_PAR, html_to_blocks
 
 
 @pytest.mark.parametrize(
@@ -58,12 +59,53 @@ def test_status_validos(nodes):
     assert all(n["text"].strip() for n in nodes)
 
 
+PRIMEIRAS = {"CTN", "CF88", "ADCT", "EC132", "LCP214", "DEC12955", "LEI9718", "LEI10637", "LEI10833", "LC87", "LC116", "LC160",
+             "LC24", "DEL406", "LC192"}
+
+
 def test_duplicatas_ativas(nodes):
-    """Eram 291 com o parser antigo. Os 14 restantes estão em análise (ver docs/relatorio_stage1.md)."""
-    c = Counter(n["id"] for n in nodes if n["status"] == "active")
-    dups = [k for k, v in c.items() if v > 1]
-    assert len(dups) <= 14
+    """Nas 14 primeiras normas eram 291 com o parser antigo e restam até 14. Nas demais, todo ID ativo
+    repetido precisa estar marcado como `ambiguo`, para quem modela conferir qual redação vale."""
+    c = Counter(n["id"] for n in nodes if n["status"] == "active" and n["type"] in {"artigo", "paragrafo", "inciso", "alinea"})
+    dups = {k for k, v in c.items() if v > 1}
+    assert len({d for d in dups if d.split(":")[0] in PRIMEIRAS}) <= 14
     assert not [d for d in dups if d.split(":")[0] in {"LC87", "LC116", "LC24", "LC192"}]
+    assert all(n.get("ambiguo") for n in nodes if n["id"] in dups and n["status"] == "active")
+
+
+def test_artigo_acima_de_mil():
+    """`Art. 1.003` virava `art.1` e pendurava os parágrafos no artigo errado (RIR/2018)."""
+    m = RE_ART.match("Art. 1.003. Serão aplicadas as seguintes penalidades")
+    assert (m.group(2), m.group(4)[:5]) == ("1.003", "Serão")
+
+
+def test_regulamento_anexo_tem_numeracao_propria(ativos):
+    """O art. 1º do decreto e o art. 1º do regulamento anexo não podem colidir."""
+    assert "aprovado o Regulamento" in ativos["DEC9580:art.1"][0]["text"]
+    assert "RIR:art.1003" in ativos and "RPS:art.1" in ativos
+
+
+def test_sem_mojibake(nodes):
+    assert not [n["id"] for n in nodes if re.search("Ã[§£©¡³]|\ufffd", n["text"])]
+
+
+def test_tabela_vira_linha():
+    b = html_to_blocks("<table><tr><td>1ª Faixa</td><td>4,00%</td></tr></table><p>Art. 1º Texto</p>")
+    assert [(x["text"], x["row"]) for x in b] == [("1ª Faixa | 4,00%", True), ("Art. 1º Texto", False)]
+
+
+def test_revogado_com_nota_fora_do_risco():
+    """`<strike>Art. 1º ...</strike> (Revogado pela ...)` sumia do registro (Lei 14.790)."""
+    b = html_to_blocks("<p><strike>Art. 1º Esta Lei dispõe</strike> (Revogado pela Lei nº 1, de 2026)</p>")[0]
+    assert b["struck"] and b["revogado"] and "Esta Lei dispõe" in b["text"]
+
+
+def test_frase_cortada_fica_no_mesmo_no(ativos):
+    assert "será cobrado à alíquota estadual" in ativos["ADCT:art.127"][0]["text"]
+
+
+def test_alinea_sem_inciso(ativos):
+    assert any(re.search(r":art\.\d+[^:]*:al\.a$", k) for k in ativos)
 
 
 def test_remissao_a_paragrafo_nao_vira_paragrafo(ativos):

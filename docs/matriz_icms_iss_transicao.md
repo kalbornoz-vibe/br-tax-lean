@@ -1,6 +1,6 @@
 # Matriz de remissões: leis do ICMS/ISS x regras de transição
 
-Gerado por `scripts/13_grafo_remissoes.py` a partir de `data/ast_json/all_nodes.json` e `data/ast_json/vigencia.json`.
+Gerado por `scripts/13_grafo_remissoes.py` a partir de `data/ast_json/nodes/` e `data/ast_json/vigencia.json`.
 Texto para revisão por tributarista: as hipóteses da seção C são apenas tecnicas (de extração ou de método) e não afirmam defeito jurídico.
 
 ## A. Regras de transição que remetem às leis do ICMS/ISS
@@ -36,6 +36,8 @@ Origens: LC 87, LC 116, LC 24, LC 160, LC 192 e DL 406 (nós ativos).
 | LC160:art.1:inc.I | CF88:art.155:par.2:inc.XII:al.g | resolvido | — | acordo com o disposto na alínea “g” do inciso XII do § 2º do art. 155 da Constituição Federal por legislação estadual |
 | LC160:art.9:q1.art.30:par.4 | CF88:art.155:inc.II | resolvido | — | s ao imposto previsto no inciso II do caput do art. 155 da Constituição Federal , concedidos pelos Estad |
 | LC160:art.10 | CF88:art.155:par.2:inc.XII | resolvido | — | isposto na alínea ‘g’ do inciso XII do § 2º do art. 155 da Constituição Federal por legislação estadual |
+| LC160:art.11:txt.7 | CF88:art.155:par.2:inc.XII | resolvido | — | isposto na alínea ‘g’ do inciso XII do § 2º do art. 155 da Constituição Federal e a reinstituição das re |
+| LC160:art.11:txt.8 | CF88:art.66 | resolvido | — | ermos do parágrafo 5º do art. 66 da Constituição Federal, as seguintes partes vet |
 | LC160:art.11:q2.art.9:par.4 | CF88:art.155:inc.II | resolvido | — | s ao imposto previsto no inciso II do caput do art. 155 da Constituição Federal , concedidos pelos Estad |
 | LC160:art.10 | CF88:art.155:par.2:inc.XII | resolvido | — | isposto na alínea ‘g’ do inciso XII do § 2º do art. 155 da Constituição Federal por legislação estadual |
 | LC24:art.8:par.unico | CF88:art.21:inc.VIII | resolvido | — | s impostos referidos nos itens VIII e IX do art. 21 da Constituição federal. |
@@ -51,14 +53,11 @@ Origens: LC 87, LC 116, LC 24, LC 160, LC 192 e DL 406 (nós ativos).
 
 ## C. Remissões sem destino ou com destino parcial
 
-Total: 14 (sem_destino 13, destino_parcial 1). Inclui remissões envolvendo as leis do ICMS/ISS ou as disposições de transição. A coluna 'hipótese' lista apenas possibilidades técnicas a verificar na fonte; não indica defeito da norma.
+Total: 16 (sem_destino 10, destino_parcial 6). Inclui remissões envolvendo as leis do ICMS/ISS ou as disposições de transição. A coluna 'hipótese' lista apenas possibilidades técnicas a verificar na fonte; não indica defeito da norma.
 
 | origem | alvo citado | resolução | alvo parcial | trecho literal | hipótese |
 |---|---|---|---|---|---|
 | DEL406:art.2:par.10 | CF88:art.23:par.6 | destino_parcial | CF88:art.23 | na forma do disposto no § 6º do art. 23 da Constituição federal. (Incluído pela Lei Comp | parágrafo, inciso ou alínea não extraído ou inexistente na versão extraída?; remissão a texto constitucional anterior à CF/88 ou a redação anterior? |
-| LC116:art.10 | DEL406:art.8 | sem_destino | — | Ficam revogados os arts. 8º , 10 , 11 e 12 do Decreto-Lei nº 406, de 31 de dezembro de 19 | extração incompleta do dispositivo alvo?; dispositivo revogado ou retirado da versão consolidada?; numeração/OCR divergente no texto de origem? |
-| LC116:art.10 | DEL406:art.10 | sem_destino | — | Ficam revogados os arts. 8º , 10 , 11 e 12 do Decreto-Lei nº 406, de 31 de dezembro de 19 | extração incompleta do dispositivo alvo?; dispositivo revogado ou retirado da versão consolidada?; numeração/OCR divergente no texto de origem? |
-| LC116:art.10 | DEL406:art.12 | sem_destino | — | Ficam revogados os arts. 8º , 10 , 11 e 12 do Decreto-Lei nº 406, de 31 de dezembro de 19 | extração incompleta do dispositivo alvo?; dispositivo revogado ou retirado da versão consolidada?; numeração/OCR divergente no texto de origem? |
 | DEL406:art.13 | CTN:art.52 | sem_destino | — | Revogam-se os artigos 52 , 53 , 54 , 55 , 56 , 57 , 58 , 71 , 72 e 73 da Lei nº 5.172, de 25 de outubro de 196 | extração incompleta do dispositivo alvo?; dispositivo revogado ou retirado da versão consolidada?; numeração/OCR divergente no texto de origem? |
 | DEL406:art.13 | CTN:art.53 | sem_destino | — | Revogam-se os artigos 52 , 53 , 54 , 55 , 56 , 57 , 58 , 71 , 72 e 73 da Lei nº 5.172, de 25 de outubro de 196 | extração incompleta do dispositivo alvo?; dispositivo revogado ou retirado da versão consolidada?; numeração/OCR divergente no texto de origem? |
 | DEL406:art.13 | CTN:art.54 | sem_destino | — | Revogam-se os artigos 52 , 53 , 54 , 55 , 56 , 57 , 58 , 71 , 72 e 73 da Lei nº 5.172, de 25 de outubro de 196 | extração incompleta do dispositivo alvo?; dispositivo revogado ou retirado da versão consolidada?; numeração/OCR divergente no texto de origem? |
@@ -69,12 +68,17 @@ Total: 14 (sem_destino 13, destino_parcial 1). Inclui remissões envolvendo as l
 | DEL406:art.13 | CTN:art.71 | sem_destino | — | Revogam-se os artigos 52 , 53 , 54 , 55 , 56 , 57 , 58 , 71 , 72 e 73 da Lei nº 5.172, de 25 de outubro de 196 | extração incompleta do dispositivo alvo?; dispositivo revogado ou retirado da versão consolidada?; numeração/OCR divergente no texto de origem? |
 | DEL406:art.13 | CTN:art.72 | sem_destino | — | Revogam-se os artigos 52 , 53 , 54 , 55 , 56 , 57 , 58 , 71 , 72 e 73 da Lei nº 5.172, de 25 de outubro de 196 | extração incompleta do dispositivo alvo?; dispositivo revogado ou retirado da versão consolidada?; numeração/OCR divergente no texto de origem? |
 | DEL406:art.13 | CTN:art.73 | sem_destino | — | Revogam-se os artigos 52 , 53 , 54 , 55 , 56 , 57 , 58 , 71 , 72 e 73 da Lei nº 5.172, de 25 de outubro de 196 | extração incompleta do dispositivo alvo?; dispositivo revogado ou retirado da versão consolidada?; numeração/OCR divergente no texto de origem? |
+| LC116:art.10 | DEL834:art.3:inc.III | destino_parcial | DEL834:art.3 | de dezembro de 1968 ; os incisos III , IV , V e VII do art. 3º do Decreto-Lei nº 834, de 8 de setembro de 196 | parágrafo, inciso ou alínea não extraído ou inexistente na versão extraída? |
+| LC116:art.10 | DEL834:art.3:inc.IV | destino_parcial | DEL834:art.3 | de dezembro de 1968 ; os incisos III , IV , V e VII do art. 3º do Decreto-Lei nº 834, de 8 de setembro de 196 | parágrafo, inciso ou alínea não extraído ou inexistente na versão extraída? |
+| LC116:art.10 | DEL834:art.3:inc.V | destino_parcial | DEL834:art.3 | de dezembro de 1968 ; os incisos III , IV , V e VII do art. 3º do Decreto-Lei nº 834, de 8 de setembro de 196 | parágrafo, inciso ou alínea não extraído ou inexistente na versão extraída? |
+| LC116:art.10 | DEL834:art.3:inc.VII | destino_parcial | DEL834:art.3 | de dezembro de 1968 ; os incisos III , IV , V e VII do art. 3º do Decreto-Lei nº 834, de 8 de setembro de 196 | parágrafo, inciso ou alínea não extraído ou inexistente na versão extraída? |
+| LC204:art.2 | LC87:art.13:par.4 | destino_parcial | LC87:art.13 | Fica revogado o § 4º do art. 13 da Lei Complementar nº 87, de 13 de setembro de 19 | parágrafo, inciso ou alínea não extraído ou inexistente na versão extraída? |
 
 ## D. Estatísticas e limites do método
 
-- Remissões extraídas: 2571 (resolvido 2221, destino_parcial 4, sem_destino 17, fora_do_corpus 329).
-- Seção A: 13 remissões; seção B: 19; seção C: 14.
-- Frases ambíguas ignoradas: 46 (sem_artigo 12, multiplos_artigos_com_subdispositivo 1, demonstrativo_nao_resolvivel 13, conectivo_entre_niveis 12, componentes_repetidos 7, plural_leis 1); anotações de redação do tipo '(Incluído pelo art. ... da Lei ...)' ignoradas: 16.
+- Remissões extraídas: 17789 (resolvido 15483, destino_parcial 166, sem_destino 235, fora_do_corpus 1905).
+- Seção A: 13 remissões; seção B: 21; seção C: 16.
+- Frases ambíguas ignoradas: 354 (sem_artigo 50, multiplos_artigos_com_subdispositivo 6, demonstrativo_nao_resolvivel 137, conectivo_entre_niveis 34, componentes_repetidos 31, plural_leis 92, expansao_grande 4); anotações de redação do tipo '(Incluído pelo art. ... da Lei ...)' ignoradas: 54.
 - Método: expressões regulares sobre o texto dos nós ativos. Só remissões explícitas com a norma nomeada na mesma frase; remissões sem norma ('art. 5º') não entram.
 - 'Desta Lei' dentro de bloco citado é lida como a norma alterada, conforme o cabeçalho do artigo alterador.
 - Não se verifica o conteúdo do dispositivo alvo, apenas sua existência no registro; a redação citada pode ser a de outra época.

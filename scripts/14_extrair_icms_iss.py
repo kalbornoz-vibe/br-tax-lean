@@ -2,7 +2,9 @@ import json
 import re
 from pathlib import Path
 
-nodes = json.loads(Path("data/ast_json/all_nodes.json").read_text(encoding="utf-8"))
+from planalto_parser import load_nodes
+
+nodes = load_nodes()
 OUT_DIR = Path("data/ast_json/icms_iss")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 

@@ -1,0 +1,17 @@
+[
+{"id": "DEC12307:art.1", "statute": "DEC12307", "type": "artigo", "status": "active", "text": "Art. 1º Os valores da taxa de autorização de que trata o art. 50, § 1º, da Medida Provisória nº 2.158-35, de 24 de agosto de 2001, passam a vigorar na forma do Anexo.", "notes": [], "seq": 26273},
+{"id": "DEC12307:art.2", "statute": "DEC12307", "type": "artigo", "status": "active", "text": "Art. 2º Este Decreto entra em vigor em 1º de janeiro de 2025.", "notes": [], "seq": 26274},
+{"id": "DEC12307:art.2:txt.1", "statute": "DEC12307", "type": "texto", "status": "active", "text": "Brasília, 11 de dezembro de 2024; 203º da Independência e 136º da República.", "notes": [], "seq": 26275},
+{"id": "DEC12307:art.2:txt.2", "statute": "DEC12307", "type": "texto", "status": "active", "text": "LUIZ INÁCIO LULA DA SILVA Fernando Haddad", "notes": [], "seq": 26276},
+{"id": "DEC12307:art.2:txt.3", "statute": "DEC12307", "type": "texto", "status": "active", "text": "Este texto não substitui o publicado no DOU de 12.12.2024", "notes": [], "seq": 26277},
+{"id": "DEC12307:anexo.unico", "statute": "DEC12307", "type": "anexo", "status": "active", "text": "ANEXO", "notes": [], "seq": 26278},
+{"id": "DEC12307:anexo.unico:lin.1", "statute": "DEC12307", "type": "linha", "status": "active", "text": "Valor da promoção comercial | Valor da taxa de autorização", "notes": [], "seq": 26279},
+{"id": "DEC12307:anexo.unico:lin.2", "statute": "DEC12307", "type": "linha", "status": "active", "text": "Até R$ 1.000,00 | R$ 34,00", "notes": [], "seq": 26280},
+{"id": "DEC12307:anexo.unico:lin.3", "statute": "DEC12307", "type": "linha", "status": "active", "text": "de R$ 1.000,01 a R$ 5.000,00 | R$ 166,00", "notes": [], "seq": 26281},
+{"id": "DEC12307:anexo.unico:lin.4", "statute": "DEC12307", "type": "linha", "status": "active", "text": "de R$ 5.000,01 a R$ 10.000,00 | R$ 334,00", "notes": [], "seq": 26282},
+{"id": "DEC12307:anexo.unico:lin.5", "statute": "DEC12307", "type": "linha", "status": "active", "text": "de R$ 10.000,01 a R$ 50.000,00 | R$ 1.666,00", "notes": [], "seq": 26283},
+{"id": "DEC12307:anexo.unico:lin.6", "statute": "DEC12307", "type": "linha", "status": "active", "text": "de R$ 50.000,01 a 100.000,00 | R$ 4.166,00", "notes": [], "seq": 26284},
+{"id": "DEC12307:anexo.unico:lin.7", "statute": "DEC12307", "type": "linha", "status": "active", "text": "de R$ 100.000,01 a 500.000,00 | R$ 13.334,00", "notes": [], "seq": 26285},
+{"id": "DEC12307:anexo.unico:lin.8", "statute": "DEC12307", "type": "linha", "status": "active", "text": "de R$ 500.000,01 a R$ 1.667.000,00 | R$ 41.666,00", "notes": [], "seq": 26286},
+{"id": "DEC12307:anexo.unico:lin.9", "statute": "DEC12307", "type": "linha", "status": "active", "text": "Igual ou superior a R$ 1.667.000,01 | R$ 83.334,00", "notes": [], "seq": 26287}
+]

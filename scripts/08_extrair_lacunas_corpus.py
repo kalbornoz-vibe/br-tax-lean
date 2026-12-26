@@ -1,9 +1,11 @@
 import json
 import re
 from pathlib import Path
+
+from planalto_parser import load_nodes
 from bs4 import BeautifulSoup
 
-nodes = json.loads(Path("data/ast_json/all_nodes.json").read_text(encoding="utf-8"))
+nodes = load_nodes()
 
 # 1. Extrair arts. 499 a 541 da LC 214/2025 do AST limpo
 arts_499_541 = []

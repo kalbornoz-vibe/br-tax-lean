@@ -2,10 +2,12 @@ import json
 from collections import Counter
 from pathlib import Path
 
+from planalto_parser import load_nodes
+
 AST_DIR = Path("data/ast_json")
 
 progress = json.loads((AST_DIR / "triage_progress.json").read_text(encoding="utf-8"))
-nodes = json.loads((AST_DIR / "all_nodes.json").read_text(encoding="utf-8"))
+nodes = load_nodes()
 candidates = json.loads((AST_DIR / "candidates.json").read_text(encoding="utf-8"))
 suspicious = json.loads((AST_DIR / "suspicious_candidates.json").read_text(encoding="utf-8"))
 

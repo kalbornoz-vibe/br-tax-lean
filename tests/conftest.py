@@ -1,4 +1,4 @@
-import json
+import os
 import sys
 from pathlib import Path
 
@@ -7,10 +7,13 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from planalto_parser import load_nodes  # noqa: E402
+
 
 @pytest.fixture(scope="session")
 def nodes():
-    return json.loads((ROOT / "data/ast_json/all_nodes.json").read_text(encoding="utf-8"))
+    os.chdir(ROOT)
+    return load_nodes()
 
 
 @pytest.fixture(scope="session")

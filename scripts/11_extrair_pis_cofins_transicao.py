@@ -2,6 +2,8 @@ import json
 import re
 from pathlib import Path
 
+from planalto_parser import load_nodes
+
 AST_DIR = Path("data/ast_json")
 
 # As Leis 9.718, 10.637 e 10.833 são baixadas e parseadas por 01_parse_planalto.py (planalto_parser.STATUTES).
@@ -9,7 +11,7 @@ PIS_COFINS_LAWS = {"LEI9718", "LEI10637", "LEI10833"}
 
 
 def main():
-    existing = json.loads((AST_DIR / "all_nodes.json").read_text(encoding="utf-8"))
+    existing = load_nodes()
     pc_nodes = [n for n in existing if n["statute"] in PIS_COFINS_LAWS and n["status"] == "active"]
 
     # Dispositivos centrais:

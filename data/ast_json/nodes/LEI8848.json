@@ -1,0 +1,22 @@
+[
+{"id": "LEI8848:art.1", "statute": "LEI8848", "type": "artigo", "status": "active", "text": "Art. 1° No ano-calendário de 1994, o imposto de renda incidente sobre os rendimentos de que tratam os arts. 7°, 8° e 12, da Lei n° 7.713, de 22 de dezembro de 1988, será calculado de acordo com a seguinte tabela progressiva:", "notes": [], "seq": 146241},
+{"id": "LEI8848:art.1:lin.1", "statute": "LEI8848", "type": "linha", "status": "active", "text": "BASE DE CÁLCULO | PARCELA A DEDUZIR |", "notes": [], "seq": 146242},
+{"id": "LEI8848:art.1:lin.2", "statute": "LEI8848", "type": "linha", "status": "active", "text": "(EM UFIR) | DA BASE DE CÁLCULO | ALÍQUOTA", "notes": [], "seq": 146243},
+{"id": "LEI8848:art.1:lin.3", "statute": "LEI8848", "type": "linha", "status": "active", "text": "Até 1.000 | | isento", "notes": [], "seq": 146244},
+{"id": "LEI8848:art.1:lin.4", "statute": "LEI8848", "type": "linha", "status": "active", "text": "Acima de 1.000 até 1 950 | 1.000 | 15,0%", "notes": [], "seq": 146245},
+{"id": "LEI8848:art.1:lin.5", "statute": "LEI8848", "type": "linha", "status": "active", "text": "Acima de 1.950 até 18.000 | 1.415 | 26,6%", "notes": [], "seq": 146246},
+{"id": "LEI8848:art.1:lin.6", "statute": "LEI8848", "type": "linha", "status": "active", "text": "Acima de 18.000 | 5.395 | 35,0%", "notes": [], "seq": 146247},
+{"id": "LEI8848:art.1:par.unico", "statute": "LEI8848", "type": "paragrafo", "status": "active", "text": "Parágrafo único. O imposto de que trata este artigo será calculado sobre os rendimentos efetivamente recebidos em cada mês.", "notes": [], "seq": 146248},
+{"id": "LEI8848:art.2", "statute": "LEI8848", "type": "artigo", "status": "active", "text": "Art. 2º O imposto de renda progressivo de que trata o art. 16 da Lei nº 8.383, de 30 de dezembro de 1991, será calculado de acordo com a seguinte tabela, para fins da declaração de ajuste anual a ser apresentada no ano de 1995.", "notes": [], "seq": 146249},
+{"id": "LEI8848:art.2:lin.1", "statute": "LEI8848", "type": "linha", "status": "active", "text": "BASE DE CÁLCULO | PARCELA A DEDUZIR |", "notes": [], "seq": 146250},
+{"id": "LEI8848:art.2:lin.2", "statute": "LEI8848", "type": "linha", "status": "active", "text": "(EM UFIR) | DA BASE DE CÁLCULO | ALÍQUOTA", "notes": [], "seq": 146251},
+{"id": "LEI8848:art.2:txt.1", "statute": "LEI8848", "type": "texto", "status": "active", "text": "(Em UFIR)", "notes": [], "seq": 146252},
+{"id": "LEI8848:art.2:lin.3", "statute": "LEI8848", "type": "linha", "status": "active", "text": "Até 12.000 | | isento", "notes": [], "seq": 146253},
+{"id": "LEI8848:art.2:lin.4", "statute": "LEI8848", "type": "linha", "status": "active", "text": "Acima de 12.000 até 23.400 | 12.000 | 15,0%", "notes": [], "seq": 146254},
+{"id": "LEI8848:art.2:lin.5", "statute": "LEI8848", "type": "linha", "status": "active", "text": "Acima de 23.400 até 216.000 | 16.980 | 26,6%", "notes": [], "seq": 146255},
+{"id": "LEI8848:art.2:lin.6", "statute": "LEI8848", "type": "linha", "status": "active", "text": "Acima de 216.000 | 64.740 | 35,0%", "notes": [], "seq": 146256},
+{"id": "LEI8848:art.3", "statute": "LEI8848", "type": "artigo", "status": "active", "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.", "notes": [], "seq": 146257},
+{"id": "LEI8848:art.3:txt.1", "statute": "LEI8848", "type": "texto", "status": "active", "text": "SENADO FEDERAL, 28 de janeiro de 1994; 173º da Independência e 106º da República.", "notes": [], "seq": 146258},
+{"id": "LEI8848:art.3:txt.2", "statute": "LEI8848", "type": "texto", "status": "active", "text": "SENADOR CHAGAS RODRIGUES 1º Vice-Presidente, no exercício da Presidência", "notes": [], "seq": 146259},
+{"id": "LEI8848:art.3:txt.3", "statute": "LEI8848", "type": "texto", "status": "active", "text": "Este texto não substitui o publicado no D.O.U. de 29.1.1994", "notes": [], "seq": 146260}
+]

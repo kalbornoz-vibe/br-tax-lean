@@ -19,6 +19,8 @@ from collections import defaultdict
 from datetime import date, timedelta
 from pathlib import Path
 
+from planalto_parser import load_nodes
+
 AST_DIR = Path("data/ast_json")
 
 # LC 214, art. 544: artigos da própria LC 214 com início de efeitos diferente da regra geral (inciso VI).
@@ -98,7 +100,7 @@ def art_base(node_id: str):
 
 
 def main():
-    nodes = json.loads((AST_DIR / "all_nodes.json").read_text(encoding="utf-8"))
+    nodes = load_nodes()
 
     # Blocos citados nos artigos alteradores: (norma alterada, caminho do dispositivo) -> artigo alterador
     alterador_de = {}

@@ -1,0 +1,21 @@
+[
+{"id": "LEI15191:art.1", "statute": "LEI15191", "type": "artigo", "status": "active", "text": "Art. 1º Esta Lei altera o art. 1º da Lei nº 11.482, de 31 de maio de 2007, a fim de modificar os valores da tabela progressiva mensal do Imposto sobre a Renda da Pessoa Física (IRPF), para ampliar, a partir de maio de 2025, o limite da primeira faixa da referida tabela, e revoga a Medida Provisória nº 1.294, de 11 de abril de 2025.", "notes": [], "seq": 129443},
+{"id": "LEI15191:art.2", "statute": "LEI15191", "type": "artigo", "status": "active", "text": "Art. 2º O art. 1º da Lei nº 11.482, de 31 de maio de 2007, passa a vigorar com as seguintes alterações:", "notes": [], "seq": 129444},
+{"id": "LEI15191:art.2:q1.art.1", "statute": "LEI15191", "type": "artigo", "status": "active", "text": "“Art. 1º ...................................................................................................................................", "notes": [], "seq": 129445},
+{"id": "LEI15191:art.2:q1.art.1:inc.XI", "statute": "LEI15191", "type": "inciso", "status": "active", "text": "XI – a partir do mês de fevereiro do ano-calendário de 2024 até o mês de abril do ano-calendário de 2025:", "notes": [], "seq": 129446},
+{"id": "LEI15191:art.2:q1.art.1:inc.XII", "statute": "LEI15191", "type": "inciso", "status": "active", "text": "XII – a partir do mês de maio do ano-calendário de 2025:", "notes": [], "seq": 129447},
+{"id": "LEI15191:art.2:q1.art.1:inc.XII:txt.1", "statute": "LEI15191", "type": "texto", "status": "active", "text": "Tabela Progressiva Mensal", "notes": [], "seq": 129448},
+{"id": "LEI15191:art.2:q1.art.1:inc.XII:lin.1", "statute": "LEI15191", "type": "linha", "status": "active", "text": "Base de Cá l culo ( R $) | Alíquota ( %) | Parcela a D e duzir do IR (R$)", "notes": [], "seq": 129449},
+{"id": "LEI15191:art.2:q1.art.1:inc.XII:lin.2", "statute": "LEI15191", "type": "linha", "status": "active", "text": "Até 2.428 , 80 | 0 | 0", "notes": [], "seq": 129450},
+{"id": "LEI15191:art.2:q1.art.1:inc.XII:lin.3", "statute": "LEI15191", "type": "linha", "status": "active", "text": "De 2.428, 8 1 até 2. 8 26 , 65 | 7,5 | 182,16", "notes": [], "seq": 129451},
+{"id": "LEI15191:art.2:q1.art.1:inc.XII:lin.4", "statute": "LEI15191", "type": "linha", "status": "active", "text": "De 2.826, 6 6 até 3. 7 51 , 05 | 15 | 394,16", "notes": [], "seq": 129452},
+{"id": "LEI15191:art.2:q1.art.1:inc.XII:lin.5", "statute": "LEI15191", "type": "linha", "status": "active", "text": "De 3.751, 0 6 até 4. 6 64 , 68 | 22,5 | 675,49", "notes": [], "seq": 129453},
+{"id": "LEI15191:art.2:q1.art.1:inc.XII:lin.6", "statute": "LEI15191", "type": "linha", "status": "active", "text": "Acima de 4 . 664,68 | 27,5 | 908,73", "notes": [], "seq": 129454},
+{"id": "LEI15191:art.2:q1.art.1:inc.XII:txt.2", "statute": "LEI15191", "type": "texto", "status": "active", "text": "..................................................................................................................................................... ” (NR)", "notes": [], "seq": 129455},
+{"id": "LEI15191:art.3", "statute": "LEI15191", "type": "artigo", "status": "active", "text": "Art. 3º Fica revogada a Medida Provisória nº 1.294, de 11 de abril de 2025.", "notes": [], "seq": 129456},
+{"id": "LEI15191:art.4", "statute": "LEI15191", "type": "artigo", "status": "active", "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.", "notes": [], "seq": 129457},
+{"id": "LEI15191:art.4:txt.1", "statute": "LEI15191", "type": "texto", "status": "active", "text": "Brasília, 11 de agosto de 2025; 204º da Independência e 137º da República.", "notes": [], "seq": 129458},
+{"id": "LEI15191:art.4:txt.2", "statute": "LEI15191", "type": "texto", "status": "active", "text": "Fernando Haddad", "notes": [], "seq": 129459},
+{"id": "LEI15191:art.4:txt.3", "statute": "LEI15191", "type": "texto", "status": "active", "text": "Este texto não substitui o publicado no DOU de 11.8.2025", "notes": [], "seq": 129460},
+{"id": "LEI15191:art.4:txt.4", "statute": "LEI15191", "type": "texto", "status": "active", "text": "- Edição extra", "notes": [], "seq": 129461}
+]

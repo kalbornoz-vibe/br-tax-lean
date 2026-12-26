@@ -1,0 +1,21 @@
+[
+{"id": "DEC11764:art.1", "statute": "DEC11764", "type": "artigo", "status": "active", "text": "Art. 1º Ficam alteradas, na forma do Anexo, as alíquotas do Imposto sobre Produtos Industrializados - IPI constantes da Tabela de Incidência do Imposto sobre Produtos Industrializados - TIPI, aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, incidentes sobre os produtos classificados nos códigos relacionados no referido Anexo.", "notes": [], "seq": 26193},
+{"id": "DEC11764:art.2", "statute": "DEC11764", "type": "artigo", "status": "active", "text": "Art. 2º Este Decreto entra em vigor na data de sua publicação e produz efeitos a partir do primeiro dia do quarto mês subsequente ao de sua publicação.", "notes": [], "seq": 26194},
+{"id": "DEC11764:art.2:txt.1", "statute": "DEC11764", "type": "texto", "status": "active", "text": "Brasília, 31 de outubro de 2023; 202º da Independência e 135º da República.", "notes": [], "seq": 26195},
+{"id": "DEC11764:art.2:txt.2", "statute": "DEC11764", "type": "texto", "status": "active", "text": "LUIZ INÁCIO LULA DA SILVA Fernando Haddad", "notes": [], "seq": 26196},
+{"id": "DEC11764:art.2:txt.3", "statute": "DEC11764", "type": "texto", "status": "active", "text": "Este texto não substitui o publicado no DOU de 31.10.2023 - Edição extra", "notes": [], "seq": 26197},
+{"id": "DEC11764:anexo.unico", "statute": "DEC11764", "type": "anexo", "status": "active", "text": "ANEXO", "notes": [], "seq": 26198},
+{"id": "DEC11764:anexo.unico:lin.1", "statute": "DEC11764", "type": "linha", "status": "active", "text": "NCM | DESCRIÇÃO | ALÍQUOTA (%)", "notes": [], "seq": 26199},
+{"id": "DEC11764:anexo.unico:lin.2", "statute": "DEC11764", "type": "linha", "status": "active", "text": "9302.00.00 | - Revólveres e pistolas, exceto os das posições 93.03 ou 93.04. | 55", "notes": [], "seq": 26200},
+{"id": "DEC11764:anexo.unico:lin.3", "statute": "DEC11764", "type": "linha", "status": "active", "text": "9303.10.00 | - Armas de fogo carregáveis exclusivamente pela boca | 55", "notes": [], "seq": 26201},
+{"id": "DEC11764:anexo.unico:lin.4", "statute": "DEC11764", "type": "linha", "status": "active", "text": "9303.20.00 | - Outras espingardas e carabinas de caça ou de tiro ao alvo, com pelo menos um cano liso | 55", "notes": [], "seq": 26202},
+{"id": "DEC11764:anexo.unico:lin.5", "statute": "DEC11764", "type": "linha", "status": "active", "text": "9303.30.00 | - Outras espingardas e carabinas de caça ou de tiro ao alvo | 55", "notes": [], "seq": 26203},
+{"id": "DEC11764:anexo.unico:lin.6", "statute": "DEC11764", "type": "linha", "status": "active", "text": "9303.90.10 | - Lançadores do tipo utilizado com cartuchos dos itens 9306.21.10, 9306.21.20 ou 9306.21.30 | 55", "notes": [], "seq": 26204},
+{"id": "DEC11764:anexo.unico:lin.7", "statute": "DEC11764", "type": "linha", "status": "active", "text": "9303.90.90 | - Outros | 55", "notes": [], "seq": 26205},
+{"id": "DEC11764:anexo.unico:lin.8", "statute": "DEC11764", "type": "linha", "status": "active", "text": "9304.00.10 | - Recipientes do tipo aerossol que contenham produtos químicos ou oleorresina de Capsicum , com fins irritantes | 55", "notes": [], "seq": 26206},
+{"id": "DEC11764:anexo.unico:lin.9", "statute": "DEC11764", "type": "linha", "status": "active", "text": "9304.00.90 | - Outras | 55", "notes": [], "seq": 26207},
+{"id": "DEC11764:anexo.unico:lin.10", "statute": "DEC11764", "type": "linha", "status": "active", "text": "9306.21.90 | - Outros | 25", "notes": [], "seq": 26208},
+{"id": "DEC11764:anexo.unico:lin.11", "statute": "DEC11764", "type": "linha", "status": "active", "text": "9306.29.00 | - Outros | 55", "notes": [], "seq": 26209},
+{"id": "DEC11764:anexo.unico:lin.12", "statute": "DEC11764", "type": "linha", "status": "active", "text": "9306.30.00 | - Outros cartuchos e suas partes | 25", "notes": [], "seq": 26210},
+{"id": "DEC11764:anexo.unico:lin.13", "statute": "DEC11764", "type": "linha", "status": "active", "text": "9306.90.90 | - Outros | 55", "notes": [], "seq": 26211}
+]
